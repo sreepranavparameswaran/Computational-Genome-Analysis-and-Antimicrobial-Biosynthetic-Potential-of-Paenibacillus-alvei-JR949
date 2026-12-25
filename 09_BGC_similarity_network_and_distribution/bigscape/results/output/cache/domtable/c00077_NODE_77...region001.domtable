@@ -1,0 +1,26 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+AMP-binding          PF00501.28   423 c00077_NODE_77...region001_ORF1:gid::pid::loc:2:1625:strand:+ -            540     1e-32  113.3   0.1   1   1   3.2e-36   1.4e-32  112.8   0.1   316   423     1   114     1   114 0.91 AMP-binding enzyme
+Thioesterase         PF00975.20   231 c00077_NODE_77...region001_ORF1:gid::pid::loc:2:1625:strand:+ -            540   9.4e-29  101.2   0.0   1   1   3.6e-32   1.6e-28  100.4   0.0     3   229   310   521   309   523 0.83 Thioesterase domain
+PP-binding           PF00550.25    67 c00077_NODE_77...region001_ORF1:gid::pid::loc:2:1625:strand:+ -            540   1.1e-12   48.1   0.0   1   1   7.7e-16   3.4e-12   46.5   0.0     3    64   225   284   224   284 0.94 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 c00077_NODE_77...region001_ORF1:gid::pid::loc:2:1625:strand:+ -            540   1.4e-10   42.0   0.1   1   1   1.1e-13   4.8e-10   40.3   0.0     1    76   122   195   122   195 0.90 AMP-binding enzyme C-terminal domain
+ABC_membrane         PF00664.23   274 c00077_NODE_77...region001_ORF2:gid::pid::loc:1614:3441:strand:+ -            608   3.1e-35  122.2   6.3   1   1   4.5e-39     4e-35  121.8   6.3     6   272    45   312    42   314 0.96 ABC transporter transmembrane region
+ABC_tran             PF00005.27   137 c00077_NODE_77...region001_ORF2:gid::pid::loc:1614:3441:strand:+ -            608   1.4e-28  100.1   0.0   1   1   3.3e-32   2.9e-28   99.1   0.0     1   137   374   525   374   525 0.93 ABC transporter
+ABC_tran             PF00005.27   137 c00077_NODE_77...region001_ORF3:gid::pid::loc:3437:5171:strand:+ -            577   1.8e-36  125.7   0.0   1   1   7.6e-40   3.4e-36  124.8   0.0     3   137   362   509   360   509 0.92 ABC transporter
+ABC_membrane         PF00664.23   274 c00077_NODE_77...region001_ORF3:gid::pid::loc:3437:5171:strand:+ -            577   1.4e-25   90.5  19.8   1   1   4.6e-29   2.1e-25   89.9  19.8     5   268    33   292    29   298 0.95 ABC transporter transmembrane region
+Condensation         PF00668.20   457 c00077_NODE_77...region001_ORF4:gid::pid::loc:5431:10063:strand:+ -           1544  1.5e-202  673.3  15.9   1   2     5e-82   2.2e-78  264.0   7.1     3   456     7   445     5   446 0.91 Condensation domain
+Condensation         PF00668.20   457 c00077_NODE_77...region001_ORF4:gid::pid::loc:5431:10063:strand:+ -           1544  1.5e-202  673.3  15.9   2   2  8.5e-128  3.8e-124  414.8   1.4     3   456  1070  1501  1068  1502 0.95 Condensation domain
+AMP-binding          PF00501.28   423 c00077_NODE_77...region001_ORF4:gid::pid::loc:5431:10063:strand:+ -           1544  3.3e-103  345.5   0.0   1   1    2e-106  8.8e-103  344.1   0.0     7   423   473   879   466   879 0.88 AMP-binding enzyme
+PP-binding           PF00550.25    67 c00077_NODE_77...region001_ORF4:gid::pid::loc:5431:10063:strand:+ -           1544     2e-16   60.1   0.4   1   1   1.9e-19   8.3e-16   58.1   0.0     3    67   990  1052   988  1052 0.94 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 c00077_NODE_77...region001_ORF4:gid::pid::loc:5431:10063:strand:+ -           1544   3.7e-11   43.9   0.0   1   1   2.9e-14   1.3e-10   42.1   0.0     1    76   887   960   887   960 0.91 AMP-binding enzyme C-terminal domain
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/c00077_NODE_77...region001.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/c00077_NODE_77...region001.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/c00077_NODE_77...region001.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:24:01 2020
+# [ok]

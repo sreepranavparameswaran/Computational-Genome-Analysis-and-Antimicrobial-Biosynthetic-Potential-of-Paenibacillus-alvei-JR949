@@ -1,0 +1,37 @@
+var bigscape_results = [
+    {
+        "label":"2020-02-04_16-53-56_hybrids_glocal_c0.30",
+        "networks":[
+            {
+                "css":"Others",
+                "label":"Others",
+                "name":"Others"
+            },
+            {
+                "css":"RiPPs",
+                "label":"RiPPs",
+                "name":"RiPPs"
+            },
+            {
+                "css":"NRPS",
+                "label":"NRPS",
+                "name":"NRPS"
+            },
+            {
+                "css":"PKS-NRP_Hybrids",
+                "label":"PKS-NRP_Hybrids",
+                "name":"PKS-NRP_Hybrids"
+            },
+            {
+                "css":"PKSother",
+                "label":"PKSother",
+                "name":"PKSother"
+            },
+            {
+                "css":"PKSI",
+                "label":"PKSI",
+                "name":"PKSI"
+            }
+        ]
+    }
+];

@@ -1,0 +1,2872 @@
+LOCUS       c00039_NODE_39..       37806 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  NODE_39_length_47719_cov_4.70569.
+ACCESSION   c00039_NODE_39..
+VERSION     c00039_NODE_39..
+KEYWORDS    .
+SOURCE      
+  ORGANISM  
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version      :: 5.1.0
+            Run date     :: 2020-01-10 11:19:03
+            Original ID  :: NODE_39_length_47719_cov_4.70569
+            NOTE: This is a single cluster extracted from a larger record!
+            Orig. start  :: 9913
+            Orig. end    :: 47719
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     protocluster    1..37806
+                     /aStool="rule-based-clusters"
+                     /contig_edge="True"
+                     /core_location="[29913:44369]"
+                     /cutoff="20000"
+                     /detection_rule="(cds(Condensation and (AMP-binding or
+                     A-OX)) or (Condensation and AMP-binding))"
+                     /neighbourhood="20000"
+                     /product="NRPS"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      20001..34456
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(cds(Condensation and (AMP-binding or
+                     A-OX)) or (Condensation and AMP-binding))"
+                     /neighbourhood="20000"
+                     /product="NRPS"
+                     /protocluster_number="1"
+     cand_cluster    1..37806
+                     /SMILES="CC(=O)NC(C(O)C)C(=O)NC(CC(C)C)C(=O)O"
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(cds(Condensation and (AMP-binding or
+                     A-OX)) or (Condensation and AMP-binding))"
+                     /detection_rules="cds(PKS_AT and (PKS_KS or ene_KS or
+                     mod_KS or hyb_KS or itr_KS or tra_KS))"
+                     /kind="chemical_hybrid"
+                     /product="NRPS"
+                     /product="T1PKS"
+                     /protoclusters="1"
+                     /protoclusters="2"
+                     /tool="antismash"
+     region          1..37806
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="NRPS"
+                     /product="T1PKS"
+                     /region_number="1"
+                     /rules="(cds(Condensation and (AMP-binding or A-OX)) or
+                     (Condensation and AMP-binding))"
+                     /rules="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS or
+                     hyb_KS or itr_KS or tra_KS))"
+                     /tool="antismash"
+     CDS             complement(233..433)
+                     /locus_tag="ctg39_15"
+                     /transl_table=11
+                     /translation="LNNQLATHEVLEVHELMNFKNTCMNKTASMYNLVSCEQLKKLMET
+                     DVQNSAQAIADYKNILSRIQQ"
+     CDS             733..1149
+                     /locus_tag="ctg39_16"
+                     /transl_table=11
+                     /translation="MANVKVSPTFRRLCNRFAAILGGEHEIDPGPVCFVSRARNLRATI
+                     LGRRTTSPLVRYQLFSFESLDKQGRALCLGETAVFQNQANRLIRNLQRNGIKVTALHNH
+                     WLNDNPRLMYIHWESIDNPIAFAQKTKRSIAFLG"
+     PFAM_domain     778..1134
+                     /aSDomain="DUF1529"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF07485.10"
+                     /description="Domain of Unknown Function (DUF1259)"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_16_0001"
+                     /evalue="7.90E-34"
+                     /label="ctg39_16"
+                     /locus_tag="ctg39_16"
+                     /protein_end="134"
+                     /protein_start="15"
+                     /score="116.1"
+                     /tool="antismash"
+                     /translation="RFAAILGGEHEIDPGPVCFVSRARNLRATILGRRTTSPLVRYQLF
+                     SFESLDKQGRALCLGETAVFQNQANRLIRNLQRNGIKVTALHNHWLNDNPRLMYIHWES
+                     IDNPIAFAQKTKRSIA"
+     CDS             complement(1246..1923)
+                     /locus_tag="ctg39_17"
+                     /transl_table=11
+                     /translation="MFRTTALRILFSGKRAIGVEFLKDGKCVCAFSRKKVIISAGINSP
+                     QLLMLSGIGPAKVLKKAGIPIVVDNPNVGQRLKNHTADEGFLTDPDDMEAIKRIYRIYI
+                     RNIAQELARIDSSYKLLSPTLDIIDNDDRLEQFIKDNFDHNHHQQEFLRMAPLSKGGVV
+                     NRRGEVHGVQNLIVEDASIVPFTVDGNTSSAAYLIGYTIANQLCKKPIRKKNQQAYMEW
+                     EGE"
+     PFAM_domain     complement(1321..1683)
+                     /aSDomain="GMC_oxred_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF05199.12"
+                     /db_xref="GO:0016614"
+                     /db_xref="GO:0055114"
+                     /description="GMC oxidoreductase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_17_0003"
+                     /evalue="5.30E-17"
+                     /gene_ontologies="GO:0016614: oxidoreductase activity,
+                     acting on CH-OH group of donors"
+                     /gene_ontologies="GO:0055114: oxidation-reduction process"
+                     /label="ctg39_17"
+                     /locus_tag="ctg39_17"
+                     /protein_end="201"
+                     /protein_start="80"
+                     /score="62.6"
+                     /tool="antismash"
+                     /translation="TADEGFLTDPDDMEAIKRIYRIYIRNIAQELARIDSSYKLLSPTL
+                     DIIDNDDRLEQFIKDNFDHNHHQQEFLRMAPLSKGGVVNRRGEVHGVQNLIVEDASIVP
+                     FTVDGNTSSAAYLIGYTI"
+     PFAM_domain     complement(1681..1917)
+                     /aSDomain="GMC_oxred_N"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00732.18"
+                     /db_xref="GO:0016614"
+                     /db_xref="GO:0050660"
+                     /db_xref="GO:0055114"
+                     /description="GMC oxidoreductase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_17_0002"
+                     /evalue="6.00E-19"
+                     /gene_ontologies="GO:0016614: oxidoreductase activity,
+                     acting on CH-OH group of donors"
+                     /gene_ontologies="GO:0050660: flavin adenine dinucleotide
+                     binding"
+                     /gene_ontologies="GO:0055114: oxidation-reduction process"
+                     /label="ctg39_17"
+                     /locus_tag="ctg39_17"
+                     /protein_end="81"
+                     /protein_start="2"
+                     /score="68.4"
+                     /tool="antismash"
+                     /translation="RTTALRILFSGKRAIGVEFLKDGKCVCAFSRKKVIISAGINSPQL
+                     LMLSGIGPAKVLKKAGIPIVVDNPNVGQRLKNHTA"
+     CDS             complement(2121..2438)
+                     /locus_tag="ctg39_18"
+                     /transl_table=11
+                     /translation="MRKNLTYDYIVVGTGPAGAVIAKTLTDDRQTSVLVLESGGNHDKD
+                     APIMDSTFAPELEENFFPNYFWQGEGVPQEGIDDRSFEWTTGRLLGGGSSINGEQYVRA
+                     S"
+     PFAM_domain     complement(2127..2420)
+                     /aSDomain="GMC_oxred_N"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00732.18"
+                     /db_xref="GO:0016614"
+                     /db_xref="GO:0050660"
+                     /db_xref="GO:0055114"
+                     /description="GMC oxidoreductase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_18_0004"
+                     /evalue="6.30E-18"
+                     /gene_ontologies="GO:0016614: oxidoreductase activity,
+                     acting on CH-OH group of donors"
+                     /gene_ontologies="GO:0050660: flavin adenine dinucleotide
+                     binding"
+                     /gene_ontologies="GO:0055114: oxidation-reduction process"
+                     /label="ctg39_18"
+                     /locus_tag="ctg39_18"
+                     /protein_end="104"
+                     /protein_start="6"
+                     /score="65.1"
+                     /tool="antismash"
+                     /translation="YDYIVVGTGPAGAVIAKTLTDDRQTSVLVLESGGNHDKDAPIMDS
+                     TFAPELEENFFPNYFWQGEGVPQEGIDDRSFEWTTGRLLGGGSSINGEQYVRAS"
+     CDS             2636..3031
+                     /locus_tag="ctg39_19"
+                     /transl_table=11
+                     /translation="MEIPISGFIYESEEKNKHHSHKLYITSWNGRPVHVHDFSGITSVD
+                     IGHRHEYAGTTEPAPNDVQHTHEYYAETTFNDGHTHVISGRTGSAIPVPQGGHIHLFQG
+                     VTTVNGRIPHAHHYKGQTGIEINRRAF"
+     PFAM_domain     2735..3001
+                     /aSDomain="YmaF"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF12788.6"
+                     /description="YmaF family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_19_0005"
+                     /evalue="2.90E-16"
+                     /label="ctg39_19"
+                     /locus_tag="ctg39_19"
+                     /protein_end="122"
+                     /protein_start="33"
+                     /score="59.7"
+                     /tool="antismash"
+                     /translation="HVHDFSGITSVDIGHRHEYAGTTEPAPNDVQHTHEYYAETTFNDG
+                     HTHVISGRTGSAIPVPQGGHIHLFQGVTTVNGRIPHAHHYKGQTG"
+     CDS             3343..4479
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1103:FAD dependent oxidoreductase (Score: 316.2;
+                     E-value: 5.5e-96)"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg39_20"
+                     /transl_table=11
+                     /translation="MKKVIVVGAGILGASTAYQLAKLGADVLIVDRNDSGQATDAAAGI
+                     ICPWLSQRRNQAWYRLAREGARYYPKLIQELTSEGETDTGYARVGALCIHDDVDKLRKM
+                     EERAYSRKEEAPEVGNITPLNETETRKRFPLLARGYHSVHISGAARVDGRALRDALLRS
+                     AQRNGAVMIQGDAVLQYKSKRVTGVMVGDESFASDIVIVCAGAWANPLFKPLSLHFQIS
+                     YQKAQIMHLHVPDQQDTGSWPLIMPPTDQYMLAFNQQKIVIGATHENEVEGYDTRVTAG
+                     GMQEVLNKGLTLAPALANSTVQEVRVGFRPFTPGYLPVIGAVPGWEGLLTANGLGSSGL
+                     TAGPYLGSQLARMALNMELDINLDDYDIRKAISENEIK"
+     PFAM_domain     3349..4398
+                     /aSDomain="DAO"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF01266.23"
+                     /db_xref="GO:0016491"
+                     /db_xref="GO:0055114"
+                     /description="FAD dependent oxidoreductase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_20_0006"
+                     /evalue="1.60E-54"
+                     /gene_ontologies="GO:0016491: oxidoreductase activity"
+                     /gene_ontologies="GO:0055114: oxidation-reduction process"
+                     /label="ctg39_20"
+                     /locus_tag="ctg39_20"
+                     /protein_end="352"
+                     /protein_start="2"
+                     /score="185.7"
+                     /tool="antismash"
+                     /translation="KVIVVGAGILGASTAYQLAKLGADVLIVDRNDSGQATDAAAGIIC
+                     PWLSQRRNQAWYRLAREGARYYPKLIQELTSEGETDTGYARVGALCIHDDVDKLRKMEE
+                     RAYSRKEEAPEVGNITPLNETETRKRFPLLARGYHSVHISGAARVDGRALRDALLRSAQ
+                     RNGAVMIQGDAVLQYKSKRVTGVMVGDESFASDIVIVCAGAWANPLFKPLSLHFQISYQ
+                     KAQIMHLHVPDQQDTGSWPLIMPPTDQYMLAFNQQKIVIGATHENEVEGYDTRVTAGGM
+                     QEVLNKGLTLAPALANSTVQEVRVGFRPFTPGYLPVIGAVPGWEGLLTANGLGSSGLTA
+                     GPYLGSQLARM"
+     PFAM_domain     3352..3969
+                     /aSDomain="FAD_binding_2"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00890.23"
+                     /description="FAD binding domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_20_0007"
+                     /evalue="1.40E-09"
+                     /label="ctg39_20"
+                     /locus_tag="ctg39_20"
+                     /protein_end="209"
+                     /protein_start="3"
+                     /score="37.5"
+                     /tool="antismash"
+                     /translation="VIVVGAGILGASTAYQLAKLGADVLIVDRNDSGQATDAAAGIICP
+                     WLSQRRNQAWYRLAREGARYYPKLIQELTSEGETDTGYARVGALCIHDDVDKLRKMEER
+                     AYSRKEEAPEVGNITPLNETETRKRFPLLARGYHSVHISGAARVDGRALRDALLRSAQR
+                     NGAVMIQGDAVLQYKSKRVTGVMVGDESFASDIVIVCAGAWANP"
+     PFAM_domain     3358..3444
+                     /aSDomain="NAD_binding_8"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13450.5"
+                     /description="NAD(P)-binding Rossmann-like domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_20_0008"
+                     /evalue="6.80E-06"
+                     /label="ctg39_20"
+                     /locus_tag="ctg39_20"
+                     /protein_end="34"
+                     /protein_start="5"
+                     /score="26.1"
+                     /tool="antismash"
+                     /translation="VVGAGILGASTAYQLAKLGADVLIVDRNDS"
+     CDS             4836..5534
+                     /gene_functions="regulatory (smcogs) SMCOG1008:response
+                     regulator (Score: 217.1; E-value: 3.7e-66)"
+                     /gene_kind="regulatory"
+                     /locus_tag="ctg39_21"
+                     /transl_table=11
+                     /translation="MDKPKILIVEDEEKIARVLELELAYEGYEVSKALDGLEGFRMFQE
+                     QYWDLVLLDVMLPGISGIELLRRIRSHDPHIMVVMLSAKDSVEDKVSGLDLGANDYVTK
+                     PFQMEELLARIRASLRMRRKTPAAEIQPEWITVADLSLSELTHEVKRGEDRIELTPREF
+                     DLLAYLMKHARQVLSREQLLDGVWGYGYYGDTNIVDVYIRYVRHKVDKPYHTTLIHTVR
+                     GVGYVLRDLG"
+     PFAM_domain     4851..5183
+                     /aSDomain="Response_reg"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00072.23"
+                     /db_xref="GO:0000160"
+                     /description="Response regulator receiver domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_21_0009"
+                     /evalue="1.20E-30"
+                     /gene_ontologies="GO:0000160: phosphorelay signal
+                     transduction system"
+                     /label="ctg39_21"
+                     /locus_tag="ctg39_21"
+                     /protein_end="116"
+                     /protein_start="5"
+                     /score="105.8"
+                     /tool="antismash"
+                     /translation="ILIVEDEEKIARVLELELAYEGYEVSKALDGLEGFRMFQEQYWDL
+                     VLLDVMLPGISGIELLRRIRSHDPHIMVVMLSAKDSVEDKVSGLDLGANDYVTKPFQME
+                     ELLARIRA"
+     PFAM_domain     5295..5519
+                     /aSDomain="Trans_reg_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00486.27"
+                     /db_xref="GO:0000160"
+                     /db_xref="GO:0003677"
+                     /db_xref="GO:0006355"
+                     /description="Transcriptional regulatory protein, C
+                     terminal"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_21_0010"
+                     /evalue="4.30E-28"
+                     /gene_ontologies="GO:0000160: phosphorelay signal
+                     transduction system"
+                     /gene_ontologies="GO:0003677: DNA binding"
+                     /gene_ontologies="GO:0006355: regulation of transcription,
+                     DNA-templated"
+                     /label="ctg39_21"
+                     /locus_tag="ctg39_21"
+                     /protein_end="228"
+                     /protein_start="153"
+                     /score="97.1"
+                     /tool="antismash"
+                     /translation="DRIELTPREFDLLAYLMKHARQVLSREQLLDGVWGYGYYGDTNIV
+                     DVYIRYVRHKVDKPYHTTLIHTVRGVGYVLR"
+     protocluster    5442..37806
+                     /aStool="rule-based-clusters"
+                     /contig_edge="True"
+                     /core_location="[35354:44369](-)"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="2"
+                     /tool="antismash"
+     proto_core      complement(25442..34456)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="2"
+     CDS             5531..6883
+                     /gene_functions="regulatory (smcogs) SMCOG1003:sensor
+                     histidine kinase (Score: 189.5; E-value: 2.2e-57)"
+                     /gene_kind="regulatory"
+                     /locus_tag="ctg39_22"
+                     /transl_table=11
+                     /translation="MKLRNKINLYTAVLFIVLILIVNAAIYYIFSNMILDSEANRVAGE
+                     AQQALTGINQTGNSIPPDDLLRAYVPLRGILQIVNADGSRGAAVAPPELKELREFPVAY
+                     YRQEERSIVDIQGIPHVFVSLPIVWQGGEVANLQVMESLKSTADMLHILRVVLILVSGV
+                     AFLPVLISSKLLSNFITRPISSMIATMRDIQQSGRFKRIPLPKKSKDELYQMGITFNRM
+                     MDLLEVNYEKQGQFISNASHELKTPLTIIESYASLLKRRGKEQPELFDESVEAIHSEAI
+                     RMKDLTQQLLLLAKHDEMWTVTVETIDLGQMIEEWIRAFQKAYQRDISLQRESDIIVET
+                     DVQKCKQLFYIVMDNARKYSEGSIGISVTKAGTKAVVEVSDSGIGIPADSLDKIFDRFY
+                     RVDKARTRATGGFGLGLSLAKEIVEVLEADIHIESMEGRGTKVQISFKQAQ"
+     PFAM_domain     6065..6208
+                     /aSDomain="HAMP"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00672.24"
+                     /db_xref="GO:0004871"
+                     /db_xref="GO:0007165"
+                     /db_xref="GO:0016021"
+                     /description="HAMP domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_22_0013"
+                     /evalue="7.00E-07"
+                     /gene_ontologies="GO:0004871: signal transducer activity"
+                     /gene_ontologies="GO:0007165: signal transduction"
+                     /gene_ontologies="GO:0016021: integral component of
+                     membrane"
+                     /label="ctg39_22"
+                     /locus_tag="ctg39_22"
+                     /protein_end="226"
+                     /protein_start="178"
+                     /score="29.5"
+                     /tool="antismash"
+                     /translation="ITRPISSMIATMRDIQQSGRFKRIPLPKKSKDELYQMGITFNRMM
+                     DLLE"
+     PFAM_domain     6227..6421
+                     /aSDomain="HisKA"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00512.24"
+                     /db_xref="GO:0000155"
+                     /db_xref="GO:0007165"
+                     /description="His Kinase A (phospho-acceptor) domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_22_0012"
+                     /evalue="1.10E-15"
+                     /gene_ontologies="GO:0000155: phosphorelay sensor kinase
+                     activity"
+                     /gene_ontologies="GO:0007165: signal transduction"
+                     /label="ctg39_22"
+                     /locus_tag="ctg39_22"
+                     /protein_end="297"
+                     /protein_start="232"
+                     /score="57.3"
+                     /tool="antismash"
+                     /translation="QGQFISNASHELKTPLTIIESYASLLKRRGKEQPELFDESVEAIH
+                     SEAIRMKDLTQQLLLLAKHDE"
+     PFAM_domain     6551..6874
+                     /aSDomain="HATPase_c"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF02518.25"
+                     /description="Histidine kinase-, DNA gyrase B-, and
+                     HSP90-like ATPase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_22_0011"
+                     /evalue="3.20E-22"
+                     /label="ctg39_22"
+                     /locus_tag="ctg39_22"
+                     /protein_end="448"
+                     /protein_start="340"
+                     /score="79.1"
+                     /tool="antismash"
+                     /translation="DVQKCKQLFYIVMDNARKYSEGSIGISVTKAGTKAVVEVSDSGIG
+                     IPADSLDKIFDRFYRVDKARTRATGGFGLGLSLAKEIVEVLEADIHIESMEGRGTKVQI
+                     SFKQA"
+     CDS             6983..7525
+                     /locus_tag="ctg39_23"
+                     /transl_table=11
+                     /translation="LKKAWLGTAVIAFFAIVIWQLVRLLSFAEPLSAVEAASKVKNMYK
+                     GEIAGVVELSSAYRVTMVLDTGTYVVSIEKNNGKIKGMARTKKTALKPEAKPPAVQSDK
+                     QKPPTAAKPEPKKRISEEEAMAIALKTVNGKVDDIDLIQSGGIAYYLIEIDQEDGADGT
+                     VQINAITGEVKSVTWDD"
+     PFAM_domain     7337..7501
+                     /aSDomain="PepSY"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF03413.18"
+                     /description="Peptidase propeptide and YPEB domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_23_0014"
+                     /evalue="1.30E-10"
+                     /label="ctg39_23"
+                     /locus_tag="ctg39_23"
+                     /protein_end="173"
+                     /protein_start="118"
+                     /score="41.5"
+                     /tool="antismash"
+                     /translation="ISEEEAMAIALKTVNGKVDDIDLIQSGGIAYYLIEIDQEDGADGT
+                     VQINAITGEVK"
+     CDS             7638..8213
+                     /locus_tag="ctg39_24"
+                     /transl_table=11
+                     /translation="MKRKIIAGVASLLLVGGAVGAAAAAGTANGSMKDPSHGSQQLLTS
+                     KQAEEIALRQVNGDVRSVELKKENGRMLFEVEIRTAGSQDDDEVTLDAVSGKVLKVERD
+                     EDNDANVRENVRRQTQNRQAAISKEQAVAIALQETPGKVTEIDSDKNVYEIEIRNGNRE
+                     VEYKIDKYTGKIVEKEADDADEHEWDND"
+     PFAM_domain     7764..7943
+                     /aSDomain="PepSY"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF03413.18"
+                     /description="Peptidase propeptide and YPEB domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_24_0015"
+                     /evalue="9.90E-10"
+                     /label="ctg39_24"
+                     /locus_tag="ctg39_24"
+                     /protein_end="102"
+                     /protein_start="42"
+                     /score="38.7"
+                     /tool="antismash"
+                     /translation="LTSKQAEEIALRQVNGDVRSVELKKENGRMLFEVEIRTAGSQDDD
+                     EVTLDAVSGKVLKVER"
+     PFAM_domain     7989..8174
+                     /aSDomain="PepSY_2"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13670.5"
+                     /description="Peptidase propeptide and YPEB domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_24_0017"
+                     /evalue="4.80E-08"
+                     /label="ctg39_24"
+                     /locus_tag="ctg39_24"
+                     /protein_end="179"
+                     /protein_start="117"
+                     /score="32.8"
+                     /tool="antismash"
+                     /translation="QTQNRQAAISKEQAVAIALQETPGKVTEIDSDKNVYEIEIRNGNR
+                     EVEYKIDKYTGKIVEKEA"
+     PFAM_domain     8010..8174
+                     /aSDomain="PepSY"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF03413.18"
+                     /description="Peptidase propeptide and YPEB domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_24_0016"
+                     /evalue="2.10E-13"
+                     /label="ctg39_24"
+                     /locus_tag="ctg39_24"
+                     /protein_end="179"
+                     /protein_start="124"
+                     /score="50.5"
+                     /tool="antismash"
+                     /translation="AISKEQAVAIALQETPGKVTEIDSDKNVYEIEIRNGNREVEYKID
+                     KYTGKIVEKEA"
+     CDS             complement(8784..9581)
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1207:inositol monophosphatase (Score: 153.8; E-value:
+                     1.2e-46)"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg39_25"
+                     /transl_table=11
+                     /translation="MTSIDIHFCGELLKSAGAALYEILKRGERAYSAVELFKQFEFANN
+                     QAANQIRNELADKYPDIQWSASEFETQKQQKAEFEGEYWICDAIDGAVQFLQGIYSYAM
+                     SLCLIRNGAPVLSFVYDPSHDELFHAIAGGGAFLNGKPIRVAAKKELGEAIISTTPPSF
+                     PAKAVDVTELTIKGLTRMIPRAFAVRMLGSISLQLAYTACGRMDGYYEFGDEFYNWMAG
+                     SLLVQEAGGVVSDQSGNEFTWGTIGIIAANPALHRIMKDEIFV"
+     PFAM_domain     complement(8814..9455)
+                     /aSDomain="Inositol_P"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00459.24"
+                     /db_xref="GO:0046854"
+                     /description="Inositol monophosphatase family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_25_0018"
+                     /evalue="1.20E-38"
+                     /gene_ontologies="GO:0046854: phosphatidylinositol
+                     phosphorylation"
+                     /label="ctg39_25"
+                     /locus_tag="ctg39_25"
+                     /protein_end="256"
+                     /protein_start="42"
+                     /score="133.1"
+                     /tool="antismash"
+                     /translation="ANNQAANQIRNELADKYPDIQWSASEFETQKQQKAEFEGEYWICD
+                     AIDGAVQFLQGIYSYAMSLCLIRNGAPVLSFVYDPSHDELFHAIAGGGAFLNGKPIRVA
+                     AKKELGEAIISTTPPSFPAKAVDVTELTIKGLTRMIPRAFAVRMLGSISLQLAYTACGR
+                     MDGYYEFGDEFYNWMAGSLLVQEAGGVVSDQSGNEFTWGTIGIIAANPALHR"
+     CDS             9678..10520
+                     /locus_tag="ctg39_26"
+                     /transl_table=11
+                     /translation="LILHFKNSSIYKYHYKKRVYSLINELRKIGLSELEAKCYLVLHQE
+                     PRISGYEVAKRVSVSRTNVYAALRSLTDKGICRMIESDPVMYDAVPIDQLVKLLQSEFE
+                     HTSHLLLEQLSLPPQSPPSFYSWKGGSAIESAIRRLAANATKSIVVDVWAEDIHWVENA
+                     LIKAEQRGVAVTLISIGAVNSSLKNVLVHKRNDEWINVESRKFSMLCDNSAALLGSFGQ
+                     QFAPSLLETNHPSLTELLQNAFYHDIVMERIELDFNRELSQKYGEHYEQILRIYKSYF"
+     PFAM_domain     9753..9953
+                     /aSDomain="TrmB"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF01978.18"
+                     /description="Sugar-specific transcriptional regulator
+                     TrmB"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_26_0019"
+                     /evalue="4.20E-16"
+                     /label="ctg39_26"
+                     /locus_tag="ctg39_26"
+                     /protein_end="92"
+                     /protein_start="25"
+                     /score="58.5"
+                     /tool="antismash"
+                     /translation="LRKIGLSELEAKCYLVLHQEPRISGYEVAKRVSVSRTNVYAALRS
+                     LTDKGICRMIESDPVMYDAVPID"
+     CDS             10626..13070
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1182:Polyprenyl synthetase (Score: 225.9; E-value:
+                     1e-68)"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg39_27"
+                     /transl_table=11
+                     /translation="MIIIVKSCILNNLIKVEGRHLMNEAIIDHANAAYQHAEEKSAQYF
+                     AVLHEQLKKKTYITSLSEDIRLWKKNHFPRHSWLSIFSKTKKKPSTKEYHRYIQWLDQS
+                     GKLENYLHRSVSYMYMRDLGKTLDSPDTQAKISRFVEDIKQQLTKPIRNREEIQPELMS
+                     AARLYRWAQKEGIEEEIIWVINKLDAVSSHIPKEMNAEHAQRKLIKIIIGVVLHVKDNM
+                     DDNTPALERSKQLGEAIRLGYSYGLTYPYIDDLLDSGALTTEEQEQYSNMIREALLTGV
+                     VPDIGEWQGKHNEIIYFIHSELREAFKYIKEYQSPLTESHFFEQSYVFFCAQNIDRVKN
+                     LANANYTNEELYIPVILKSSSSRLIVRSVIRAPEDAGFEQRTFYYGIYNQLADDFADML
+                     DDLQEGAVTPYTYYVKYRQQRPDLINPFELYWTVISHIIHYVHHSDTATREVILDRAIN
+                     SLKRCKERVGAAKYEEIMNIFAVGDSAFHLLIQQMVQQADDVDFFDKLLRDQLVLQLAN
+                     NRKEKEHFQALIATIRKEIDSILHLSKPSSLPIEDPLFDAANYSLNGDGKRIRPILTWV
+                     MGVNEYGLQPTALVPLLRSLEFMHTASLIFDDLPSQDNAATRRGRATLHCVYDSATAEL
+                     TALLLIQKAIQEQSSLDNFDAATVLKLIQYSARKAEELCRGQSMDLQSKGMRLTLEQMN
+                     AICYYKTGVAFEASLVMPAILAKAPEGEVAVLKKFAYHAGIAFQIKDDLLDIEGDMNVL
+                     GKPVGQDMENNNSNFVSILGANEARKMMWEHYCLAAEALHELPRNIAFLKHLLHYLVNR
+                     LR"
+     PFAM_domain     12285..12980
+                     /aSDomain="polyprenyl_synt"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00348.16"
+                     /db_xref="GO:0008299"
+                     /description="Polyprenyl synthetase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_27_0020"
+                     /evalue="9.90E-44"
+                     /gene_ontologies="GO:0008299: isoprenoid biosynthetic
+                     process"
+                     /label="ctg39_27"
+                     /locus_tag="ctg39_27"
+                     /protein_end="785"
+                     /protein_start="553"
+                     /score="149.2"
+                     /tool="antismash"
+                     /translation="LFDAANYSLNGDGKRIRPILTWVMGVNEYGLQPTALVPLLRSLEF
+                     MHTASLIFDDLPSQDNAATRRGRATLHCVYDSATAELTALLLIQKAIQEQSSLDNFDAA
+                     TVLKLIQYSARKAEELCRGQSMDLQSKGMRLTLEQMNAICYYKTGVAFEASLVMPAILA
+                     KAPEGEVAVLKKFAYHAGIAFQIKDDLLDIEGDMNVLGKPVGQDMENNNSNFVSILGAN
+                     EARKMMWEHYC"
+     CDS             complement(13179..15092)
+                     /locus_tag="ctg39_28"
+                     /transl_table=11
+                     /translation="LKLLHTIQWRKLSLTLAVASLATAGFTPALPVPFNAVPSVYAEQD
+                     MSNSLQQAFESAAKEFGVPVDILMSVSYNLTRWEHHNGEPSTSGGFGIMHLTDVPKQQP
+                     EEQNRTADQGSTLESFDDSSHHTLPKAAQLLKINPIFLKKDPVENIRGGAALLAKYAKD
+                     IAGKLPVSDSDWYGAIAKYSGSEELYYAQDFADQVYHSIQQGLSRKTPEGQSLRMPARN
+                     VKPNVETIQTLHLRSTITKNADCPRLLPCRSIPAAYQQIGIDPSDYSNYDLADRPKFGP
+                     AIRYIVIHDTEETYRDTIGIFANPKKSVAAHYVVRSFDGDVTQMVNNKDIPWHAGNYYF
+                     NMHSIGIEHEGYAMEGATWFTERLYRSSAALVHYLGEKYDIPLDRAHIIGHNEIPGLTP
+                     KRTSAMHQDPGPFWDWEHYMELVGAPLGTVHRLKDIVTIKPNFKSNLPLVKDAPLQPTN
+                     FVYLYKEPKFDADLLDDPALAVQDKKDGLSIGAKATTGQTFSFAGELGNWTAIWYGGQK
+                     AWFYNPSGSNAVAGIGELITPKAGAASIPVYGAAYPEAAAYPADMKPNELAPLQYSIAQ
+                     GQSYVAVDKVNGDYYDAPVFTKDPYATNKHIKGKEMFYRIYFNHRFAFVKASDVEKVAS
+                     AQ"
+     PFAM_domain     complement(13860..14249)
+                     /aSDomain="Amidase_2"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF01510.24"
+                     /db_xref="GO:0008745"
+                     /db_xref="GO:0009253"
+                     /description="N-acetylmuramoyl-L-alanine amidase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_28_0021"
+                     /evalue="2.20E-24"
+                     /gene_ontologies="GO:0008745: N-acetylmuramoyl-L-alanine
+                     amidase activity"
+                     /gene_ontologies="GO:0009253: peptidoglycan catabolic
+                     process"
+                     /label="ctg39_28"
+                     /locus_tag="ctg39_28"
+                     /protein_end="411"
+                     /protein_start="281"
+                     /score="86.2"
+                     /tool="antismash"
+                     /translation="AIRYIVIHDTEETYRDTIGIFANPKKSVAAHYVVRSFDGDVTQMV
+                     NNKDIPWHAGNYYFNMHSIGIEHEGYAMEGATWFTERLYRSSAALVHYLGEKYDIPLDR
+                     AHIIGHNEIPGLTPKRTSAMHQDPGPF"
+     CDS             15505..15837
+                     /gene_functions="regulatory (smcogs) SMCOG1136:GntR family
+                     transcriptional regulator (Score: 67.8; E-value: 1.8e-20)"
+                     /gene_kind="regulatory"
+                     /locus_tag="ctg39_29"
+                     /transl_table=11
+                     /translation="LNQIRQSILSGELRAGDSLPSIRQLAKDLQVSVITTKRVYEELEK
+                     EKLIDSVVGKGSFVSGANKDFIREQRMKQLEEKMIEIIRESKELSMSQQDVIDHIKLLF
+                     EEEHTP"
+     PFAM_domain     15511..15681
+                     /aSDomain="GntR"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00392.20"
+                     /db_xref="GO:0003700"
+                     /db_xref="GO:0006355"
+                     /description="Bacterial regulatory proteins, gntR family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_29_0022"
+                     /evalue="4.00E-14"
+                     /gene_ontologies="GO:0003700: DNA binding transcription
+                     factor activity"
+                     /gene_ontologies="GO:0006355: regulation of transcription,
+                     DNA-templated"
+                     /label="ctg39_29"
+                     /locus_tag="ctg39_29"
+                     /protein_end="59"
+                     /protein_start="2"
+                     /score="51.9"
+                     /tool="antismash"
+                     /translation="QIRQSILSGELRAGDSLPSIRQLAKDLQVSVITTKRVYEELEKEK
+                     LIDSVVGKGSFVS"
+     CDS             15834..16700
+                     /gene_functions="transport (smcogs) SMCOG1000:ABC
+                     transporter ATP-binding protein (Score: 160.1; E-value:
+                     1.2e-48)"
+                     /gene_kind="transport"
+                     /locus_tag="ctg39_30"
+                     /transl_table=11
+                     /translation="MNAIEICNLSKSYPHFTVDQISLDVKQGYITGLIGPNGVGKSTLI
+                     KMMLGMIRPDSGSVKILGCKMPRQEIEIKQRIGIVSDDCFYYEHLTIHDMKKMIAPFYK
+                     KWNEQKFNSYLEQFELSPKKKIEQLSKGMKVKCSLAFALSHDAELLIMDEPTSGLDPIF
+                     RREMLDLLAEMMQNERNSIIFSTHITTDLDRIADYIAFINRGKLVFNEAKDTVFERYAI
+                     VKGDLELLDSDIRNKFIGIRETSVGFEGLVDNRTEAEHLFGNYALLDKPTLEDIMYFTA
+                     KGGCVHA"
+     PFAM_domain     15888..16304
+                     /aSDomain="ABC_tran"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00005.26"
+                     /db_xref="GO:0005524"
+                     /db_xref="GO:0016887"
+                     /description="ABC transporter"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_30_0023"
+                     /evalue="6.00E-27"
+                     /gene_ontologies="GO:0005524: ATP binding"
+                     /gene_ontologies="GO:0016887: ATPase activity"
+                     /label="ctg39_30"
+                     /locus_tag="ctg39_30"
+                     /protein_end="157"
+                     /protein_start="18"
+                     /score="94.7"
+                     /tool="antismash"
+                     /translation="DQISLDVKQGYITGLIGPNGVGKSTLIKMMLGMIRPDSGSVKILG
+                     CKMPRQEIEIKQRIGIVSDDCFYYEHLTIHDMKKMIAPFYKKWNEQKFNSYLEQFELSP
+                     KKKIEQLSKGMKVKCSLAFALSHDAELLIMDEPTSG"
+     PFAM_domain     16113..16397
+                     /aSDomain="AAA_21"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13304.5"
+                     /db_xref="GO:0005524"
+                     /description="AAA domain, putative AbiEii toxin, Type IV TA
+                     system"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_30_0024"
+                     /evalue="8.00E-08"
+                     /gene_ontologies="GO:0005524: ATP binding"
+                     /label="ctg39_30"
+                     /locus_tag="ctg39_30"
+                     /protein_end="188"
+                     /protein_start="93"
+                     /score="32.3"
+                     /tool="antismash"
+                     /translation="DMKKMIAPFYKKWNEQKFNSYLEQFELSPKKKIEQLSKGMKVKCS
+                     LAFALSHDAELLIMDEPTSGLDPIFRREMLDLLAEMMQNERNSIIFSTHIT"
+     CDS             16693..17319
+                     /locus_tag="ctg39_31"
+                     /transl_table=11
+                     /translation="MLNLLRKDFIALKSSLWTTLMYLVVFSVVFIPKHSSSIHLVGIYT
+                     AFGTLSLATMIDIKNHNHNFLVTLPVSRKQIIKAKYITAIICTLFGVIASYSIHSLVQM
+                     TYPGLNKPDLTVMDILGPAAIVIAMTAIYLPLFYTLSKKGTSIINGVFFLILIFIAQPT
+                     ALMMNMIHDNGLQSNPTLYLILTGILLLFIASYFLTAAMFTRKDL"
+     PFAM_domain     16699..17301
+                     /aSDomain="ABC2_membrane_5"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13346.5"
+                     /description="ABC-2 family transporter protein"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_31_0025"
+                     /evalue="3.30E-26"
+                     /label="ctg39_31"
+                     /locus_tag="ctg39_31"
+                     /protein_end="203"
+                     /protein_start="2"
+                     /score="92.0"
+                     /tool="antismash"
+                     /translation="NLLRKDFIALKSSLWTTLMYLVVFSVVFIPKHSSSIHLVGIYTAF
+                     GTLSLATMIDIKNHNHNFLVTLPVSRKQIIKAKYITAIICTLFGVIASYSIHSLVQMTY
+                     PGLNKPDLTVMDILGPAAIVIAMTAIYLPLFYTLSKKGTSIINGVFFLILIFIAQPTAL
+                     MMNMIHDNGLQSNPTLYLILTGILLLFIASYFLTAAMFT"
+     CDS             17467..18366
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Abi"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg39_32"
+                     /sec_met_domain="Abi (E-value: 4.4e-11, bitscore: 34.6,
+                     seeds: 823, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MHARENQTRKWLGLLLAGWATVVAALFLASSSGDVTLQLFGPSMH
+                     AQYVVKGLVMSGLVVPIILYLYQYVYRMTGMKPQTPVYAWRRGYHFITGGLLAIALAAL
+                     SLIIASAQGWIVFEKWQAPDQWFVALLINALYAFLYEALPEELGLRGFLYDVLRHRFPA
+                     WLSVLFQTLLFVSVTTAVALIQAFIGLAPGVSLDIFYIVIIFCFGIGLQLLRLWTGSLW
+                     ASIGFHLTYLEIMRFVFLPDAYRVPPILTYQESEPGLGALFAIATLQFGSIIISLVIRS
+                     TIHIIRKKHITRTGELSK"
+     PFAM_domain     17854..18156
+                     /aSDomain="Abi"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF02517.15"
+                     /db_xref="GO:0016020"
+                     /description="CAAX protease self-immunity"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_32_0026"
+                     /evalue="1.80E-08"
+                     /gene_ontologies="GO:0016020: membrane"
+                     /label="ctg39_32"
+                     /locus_tag="ctg39_32"
+                     /protein_end="230"
+                     /protein_start="129"
+                     /score="34.6"
+                     /tool="antismash"
+                     /translation="LLINALYAFLYEALPEELGLRGFLYDVLRHRFPAWLSVLFQTLLF
+                     VSVTTAVALIQAFIGLAPGVSLDIFYIVIIFCFGIGLQLLRLWTGSLWASIGFHLTY"
+     CDS             complement(18478..19617)
+                     /locus_tag="ctg39_33"
+                     /transl_table=11
+                     /translation="MISIVTRSMIFLLLLTYFSDSSMIVRADYKAPSTEMIISVRTSPS
+                     ATYEHKMVLKSKEAIRLWQDSMEEKTEHRPIYSDIYVTITENNRTRNFRMERSGVLWNE
+                     AESTRLILTSKAAKQLLAHADSLRERHYGTIIPWNEAKALLPRKSMFSIIDMEKGLKFR
+                     VQRRAGSRHADVQPLTKEDTKTMKQVYDDHWSWNRKAIVVVTDDNKKIAASMNGMPHGG
+                     DGIPDNGFSGHFCVHFLGSSTHRSFHPDLLHQVMVYTAAGKIEDFLRSLPPERLSEVFI
+                     EALSQRDFNLLTAVSEGAHSETVNYFLQEMESGTTYRMMKRKESPDTDNRDLLTAVLEL
+                     PVLIKKKNLSEKGVAIRFEFARESVFSPWKIRNVSPRKK"
+     CDS             complement(20001..25445)
+                     /NRPS_PKS="Domain: Condensation_LCL (45-344). E-value:
+                     9.6e-107. Score: 348.1. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_Condensation_LCL.1"
+                     /NRPS_PKS="Domain: AMP-binding (512-908). E-value:
+                     1.9e-103. Score: 337.9. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_AMP-binding.1"
+                     /NRPS_PKS="Domain: PCP (1017-1083). E-value: 1.9e-23.
+                     Score: 74.2. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_PCP.1"
+                     /NRPS_PKS="Domain: Epimerization (1099-1401). E-value:
+                     9.2e-137. Score: 448.6. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_Epimerization.1"
+                     /NRPS_PKS="Domain: TIGR01720 (1406-1542). E-value: 3e-38.
+                     Score: 122.8. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_TIGR01720.1"
+                     /NRPS_PKS="Domain: Thioesterase (1576-1800). E-value:
+                     1.7e-46. Score: 151.2. Matches aSDomain:
+                     nrpspksdomains_ctg39_34_Thioesterase.1"
+                     /NRPS_PKS="type: NRPS"
+                     /gene_functions="biosynthetic (rule-based-clusters) NRPS:
+                     Condensation"
+                     /gene_functions="biosynthetic (rule-based-clusters) NRPS:
+                     AMP-binding"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) PP-binding"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Abhydrolase_6"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1002:AMP-dependent synthetase and ligase (Score: 354;
+                     E-value: 1.8e-107)"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg39_34"
+                     /sec_met_domain="Condensation (E-value: 1.3e-74, bitscore:
+                     242.3, seeds: 42, tool: rule-based-clusters)"
+                     /sec_met_domain="AMP-binding (E-value: 9.8e-114, bitscore:
+                     371.4, seeds: 400, tool: rule-based-clusters)"
+                     /sec_met_domain="PP-binding (E-value: 2.4e-13, bitscore:
+                     41.9, seeds: 164, tool: rule-based-clusters)"
+                     /sec_met_domain="Abhydrolase_6 (E-value: 2.7e-13, bitscore:
+                     42.4, seeds: 455, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MTDLRDRLASLTPEQQRVLADRLAKDKTPRKPPIKPQSRNLAGSV
+                     MSFAQQRLWLLYQLEPGMNHYHIPLAFEFIGELDIPALQRAWIEVIRRHESLRTRFAAM
+                     ENAPVQIIEPIDAVQPMRECDLYADDRAVDKYREARRMIDEEAFRPFDLEHGPPCRGLL
+                     IKAGKWENFLLFAFHHIVFDGWSLGVFQRELLTLYSCYSQGKTSPLPEIPFQYADYAIW
+                     QRNWLTEEELDKQLQYWLKTLHHAPSALELPTDRPRSATQTFRGDAAKLCILEAVVQPL
+                     LQLSRREGSTLFMTLLAAFQALLYRYSGQHDFCIGTPIANRGMSEIEGMIGFFVNTLVI
+                     RSDLSSNPTFRELMQQTKKQVLGAYEHQDLPFDQLVQALQPDRETSHSPLFQVMFAMND
+                     DSFQHMVQSDGLQIKLFPIVDKTSKYDLSLTISHIRDQGLIAELEYNTDLFDSQTIERM
+                     LEHFQHLLESIVLNPDLSVSSLEIMGECERQLLLSTWNRTEAAYASDMCIHEIVEKQAS
+                     LFPNAIAVTSGAEQFTYRDVNIRANRMARHLQRLGIGPEVLVGLLADRSAEQMIGLLAI
+                     LKSGGAYVPIDPAYPDERIAYMIEDAQIHVLLTQERHAERVRHTNLTVLLLDGFGIIPQ
+                     DDDQLAPDSGAAPGNLAYVVYTSGSTGRPKGVEIEHRSLLNLVSWHQSAYRLSSSDRAT
+                     MLAGPAFDASVWELWPYLASGASIHIPDEETRLDPERLRDWLVNERITVSFLPTPLAEA
+                     VVSLNWPDACSLRCMLTGGDRLRYFPPETLPFLLFNHYGPSEGTVVTTSCQVPAKSRSS
+                     AELTAPTIGRPIANMRIYLLDRQHHPVPVGVVGELYIAGHGLARGYLRRPELTAQQFGY
+                     APSLPGERMYRTGDLARFLPDGSIEFMGRADDQIKIRGYRIEPGEIEAALTLHPAVEQA
+                     IVAVKEHQPEEKRLIAYVIPSANTTHGLDLNELRLHVQTRLPKYMVPAAFVVMEALPMT
+                     PNGKVDRNALPSPNFTDKEEYVPPRTRTEKKLADIWSQVLGIEPISIHDNYFSLGGDSI
+                     LSTQIAGKVRQVGLEMRPKYLFQYQSIAELAPVLEALKSPDPRDCGQREVAGSLPLTPI
+                     QRWLFEEMSVPEHFNQSLILSVNSQISYEVLQRALAHVVAHHDALRLRFTMGRSGWEQA
+                     YAAFTDVSPLKRIDLCNQPASLQADAFAAAISEAQTCFDLSEGMLLRAIYFDCGAGQAG
+                     KLALIIHHLAIDGVSWRILLDDLYTSCQQLIAGESVSLPAKTASYRDWARSLAAFADTD
+                     QLRAELEYWLHQVNSPLPLIPLDCPDGANTTASMAVAVSNLSSDETRILLKEAPSAFGA
+                     QIDAILLAALGRAVSGWSGERKLFIHMEGHGREELVTDIDISRTVGWFTNMYPFMLEVK
+                     ESADINADIQAVKERLHRIPHRGIGYGLLRYMTENDGISNQLRKLPRPMMSFNYLGQFN
+                     VERSKREEALFTLVADTAGQDIAPDSERVHYIDVAAMVTSGCLHISLSYSENVHHKQTI
+                     ENLARRFEGELRTLIGLCQQSKCHTSVNELKMNDASAFDTSSKWFVRKKENPQAAIRLF
+                     CLPYAGGNASIFRSWHEYVPAFAEVCAVQYPGRGARLREPAHTSMPSLLEAVSHAMRPL
+                     LDKPYILFGYSMGALLAYELSILLSRSLNRPPLKLIVAGLNAPFVQSPVSPIHDLPEEE
+                     FRKRLRLNGGMPEELIDDEELLDLLSPSLRADFSVCETYEYTRGTVPCPIVALGGQDDE
+                     FLSKQSLTSWRILTNADFSSKLLPGGHFFLHAHPEQLLSTIRKEIECVNTETIYASKT"
+     aSDomain        complement(20046..20717)
+                     /ASF="active site serine inconclusive"
+                     /aSDomain="Thioesterase"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_Thioesterase.1"
+                     /evalue="1.70E-46"
+                     /label="ctg39_34_Thioesterase.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1800"
+                     /protein_start="1576"
+                     /score="151.2"
+                     /tool="antismash"
+                     /translation="RLFCLPYAGGNASIFRSWHEYVPAFAEVCAVQYPGRGARLREPAH
+                     TSMPSLLEAVSHAMRPLLDKPYILFGYSMGALLAYELSILLSRSLNRPPLKLIVAGLNA
+                     PFVQSPVSPIHDLPEEEFRKRLRLNGGMPEELIDDEELLDLLSPSLRADFSVCETYEYT
+                     RGTVPCPIVALGGQDDEFLSKQSLTSWRILTNADFSSKLLPGGHFFLHAHPEQLLSTIR
+                     KEI"
+     aSModule        20046..20717
+                     /domains="nrpspksdomains_ctg39_34_Thioesterase.1"
+                     /final_module
+                     /incomplete
+                     /locus_tags="ctg39_34"
+                     /tool="antismash"
+                     /type="unknown"
+     PFAM_domain     complement(20049..20717)
+                     /aSDomain="Thioesterase"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00975.19"
+                     /db_xref="GO:0009058"
+                     /db_xref="GO:0016788"
+                     /description="Thioesterase domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0030"
+                     /evalue="2.60E-40"
+                     /gene_ontologies="GO:0009058: biosynthetic process"
+                     /gene_ontologies="GO:0016788: hydrolase activity, acting on
+                     ester bonds"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1799"
+                     /protein_start="1576"
+                     /score="138.9"
+                     /tool="antismash"
+                     /translation="RLFCLPYAGGNASIFRSWHEYVPAFAEVCAVQYPGRGARLREPAH
+                     TSMPSLLEAVSHAMRPLLDKPYILFGYSMGALLAYELSILLSRSLNRPPLKLIVAGLNA
+                     PFVQSPVSPIHDLPEEEFRKRLRLNGGMPEELIDDEELLDLLSPSLRADFSVCETYEYT
+                     RGTVPCPIVALGGQDDEFLSKQSLTSWRILTNADFSSKLLPGGHFFLHAHPEQLLSTIR
+                     KE"
+     PFAM_domain     complement(20067..20690)
+                     /aSDomain="Abhydrolase_6"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF12697.6"
+                     /description="Alpha/beta hydrolase family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0033"
+                     /evalue="1.10E-10"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1793"
+                     /protein_start="1585"
+                     /score="42.4"
+                     /tool="antismash"
+                     /translation="GNASIFRSWHEYVPAFAEVCAVQYPGRGARLREPAHTSMPSLLEA
+                     VSHAMRPLLDKPYILFGYSMGALLAYELSILLSRSLNRPPLKLIVAGLNAPFVQSPVSP
+                     IHDLPEEEFRKRLRLNGGMPEELIDDEELLDLLSPSLRADFSVCETYEYTRGTVPCPIV
+                     ALGGQDDEFLSKQSLTSWRILTNADFSSKLLPGGHFFLHAHPEQLL"
+     CDS_motif       complement(20469..20525)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0015"
+                     /evalue="4.20E-07"
+                     /label="NRPS-te1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1659"
+                     /protein_start="1640"
+                     /score="22.5"
+                     /tool="antismash"
+                     /translation="KPYILFGYSMGALLAYELSI"
+     aSDomain        complement(20820..21227)
+                     /aSDomain="TIGR01720"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_TIGR01720.1"
+                     /evalue="3.00E-38"
+                     /label="ctg39_34_TIGR01720.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1542"
+                     /protein_start="1406"
+                     /score="122.8"
+                     /tool="antismash"
+                     /translation="INADIQAVKERLHRIPHRGIGYGLLRYMTENDGISNQLRKLPRPM
+                     MSFNYLGQFNVERSKREEALFTLVADTAGQDIAPDSERVHYIDVAAMVTSGCLHISLSY
+                     SENVHHKQTIENLARRFEGELRTLIGLCQQSKC"
+     PFAM_domain     complement(20820..22151)
+                     /aSDomain="Condensation"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00668.19"
+                     /description="Condensation domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0028"
+                     /evalue="4.00E-79"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1542"
+                     /protein_start="1098"
+                     /score="266.3"
+                     /tool="antismash"
+                     /translation="AGSLPLTPIQRWLFEEMSVPEHFNQSLILSVNSQISYEVLQRALA
+                     HVVAHHDALRLRFTMGRSGWEQAYAAFTDVSPLKRIDLCNQPASLQADAFAAAISEAQT
+                     CFDLSEGMLLRAIYFDCGAGQAGKLALIIHHLAIDGVSWRILLDDLYTSCQQLIAGESV
+                     SLPAKTASYRDWARSLAAFADTDQLRAELEYWLHQVNSPLPLIPLDCPDGANTTASMAV
+                     AVSNLSSDETRILLKEAPSAFGAQIDAILLAALGRAVSGWSGERKLFIHMEGHGREELV
+                     TDIDISRTVGWFTNMYPFMLEVKESADINADIQAVKERLHRIPHRGIGYGLLRYMTEND
+                     GISNQLRKLPRPMMSFNYLGQFNVERSKREEALFTLVADTAGQDIAPDSERVHYIDVAA
+                     MVTSGCLHISLSYSENVHHKQTIENLARRFEGELRTLIGLCQQSKC"
+     CDS_motif       complement(21144..21206)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0014"
+                     /evalue="3.60E-10"
+                     /label="NRPS-E6"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1434"
+                     /protein_start="1413"
+                     /score="32.0"
+                     /tool="antismash"
+                     /translation="VKERLHRIPHRGIGYGLLRYMT"
+     aSDomain        complement(21243..22148)
+                     /aSDomain="Epimerization"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_Epimerization.1"
+                     /evalue="9.20E-137"
+                     /label="ctg39_34_Epimerization.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1401"
+                     /protein_start="1099"
+                     /score="448.6"
+                     /tool="antismash"
+                     /translation="GSLPLTPIQRWLFEEMSVPEHFNQSLILSVNSQISYEVLQRALAH
+                     VVAHHDALRLRFTMGRSGWEQAYAAFTDVSPLKRIDLCNQPASLQADAFAAAISEAQTC
+                     FDLSEGMLLRAIYFDCGAGQAGKLALIIHHLAIDGVSWRILLDDLYTSCQQLIAGESVS
+                     LPAKTASYRDWARSLAAFADTDQLRAELEYWLHQVNSPLPLIPLDCPDGANTTASMAVA
+                     VSNLSSDETRILLKEAPSAFGAQIDAILLAALGRAVSGWSGERKLFIHMEGHGREELVT
+                     DIDISRTVGWFTNMYPFMLEVK"
+     aSModule        21243..25310
+                     /complete
+                     /domains="nrpspksdomains_ctg39_34_Condensation_LCL.1"
+                     /domains="nrpspksdomains_ctg39_34_AMP-binding.1"
+                     /domains="nrpspksdomains_ctg39_34_PCP.1"
+                     /domains="nrpspksdomains_ctg39_34_Epimerization.1"
+                     /locus_tags="ctg39_34"
+                     /monomer_pairings="leu -> D-leu"
+                     /tool="antismash"
+                     /type="nrps"
+     CDS_motif       complement(21249..21299)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0013"
+                     /evalue="2.30E-08"
+                     /label="NRPS-E5"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1399"
+                     /protein_start="1382"
+                     /score="26.1"
+                     /tool="antismash"
+                     /translation="DISRTVGWFTNMYPFMLE"
+     CDS_motif       complement(21702..21767)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0012"
+                     /evalue="1.40E-10"
+                     /label="NRPS-E2"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1248"
+                     /protein_start="1226"
+                     /score="33.4"
+                     /tool="antismash"
+                     /translation="LALIIHHLAIDGVSWRILLDDLY"
+     CDS_motif       complement(21975..22043)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0011"
+                     /evalue="2.90E-07"
+                     /label="C2_starter_024-063"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1157"
+                     /protein_start="1134"
+                     /score="23.2"
+                     /tool="antismash"
+                     /translation="YEVLQRALAHVVAHHDALRLRFTM"
+     CDS_motif       complement(22107..22136)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0010"
+                     /evalue="7.40E-04"
+                     /label="NRPS-E1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1113"
+                     /protein_start="1103"
+                     /score="12.5"
+                     /tool="antismash"
+                     /translation="LTPIQRWLFEE"
+     aSDomain        complement(22197..22394)
+                     /aSDomain="PCP"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_PCP.1"
+                     /evalue="1.90E-23"
+                     /label="ctg39_34_PCP.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1083"
+                     /protein_start="1017"
+                     /score="74.2"
+                     /tool="antismash"
+                     /translation="EKKLADIWSQVLGIEPISIHDNYFSLGGDSILSTQIAGKVRQVGL
+                     EMRPKYLFQYQSIAELAPVLEA"
+     PFAM_domain     complement(22209..22388)
+                     /aSDomain="PP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00550.24"
+                     /description="Phosphopantetheine attachment site"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0032"
+                     /evalue="1.50E-10"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="1079"
+                     /protein_start="1019"
+                     /score="41.2"
+                     /tool="antismash"
+                     /translation="KLADIWSQVLGIEPISIHDNYFSLGGDSILSTQIAGKVRQVGLEM
+                     RPKYLFQYQSIAELAP"
+     PFAM_domain     complement(22467..22700)
+                     /aSDomain="AMP-binding_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13193.5"
+                     /description="AMP-binding enzyme C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0031"
+                     /evalue="5.90E-15"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="993"
+                     /protein_start="915"
+                     /score="55.9"
+                     /tool="antismash"
+                     /translation="EIEAALTLHPAVEQAIVAVKEHQPEEKRLIAYVIPSANTTHGLDL
+                     NELRLHVQTRLPKYMVPAAFVVMEALPMTPNGKV"
+     CDS_motif       complement(22692..22757)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0009"
+                     /evalue="1.30E-12"
+                     /label="NRPS-A_a8"
+                     /locus_tag="ctg39_34"
+                     /protein_end="918"
+                     /protein_start="896"
+                     /score="39.5"
+                     /tool="antismash"
+                     /translation="FMGRADDQIKIRGYRIEPGEIEA"
+     aSDomain        complement(22722..23909)
+                     /aSDomain="AMP-binding"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_AMP-binding.1"
+                     /evalue="1.90E-103"
+                     /label="ctg39_34_AMP-binding.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="908"
+                     /protein_start="512"
+                     /score="337.9"
+                     /specificity="consensus: leu"
+                     /tool="antismash"
+                     /translation="EKQASLFPNAIAVTSGAEQFTYRDVNIRANRMARHLQRLGIGPEV
+                     LVGLLADRSAEQMIGLLAILKSGGAYVPIDPAYPDERIAYMIEDAQIHVLLTQERHAER
+                     VRHTNLTVLLLDGFGIIPQDDDQLAPDSGAAPGNLAYVVYTSGSTGRPKGVEIEHRSLL
+                     NLVSWHQSAYRLSSSDRATMLAGPAFDASVWELWPYLASGASIHIPDEETRLDPERLRD
+                     WLVNERITVSFLPTPLAEAVVSLNWPDACSLRCMLTGGDRLRYFPPETLPFLLFNHYGP
+                     SEGTVVTTSCQVPAKSRSSAELTAPTIGRPIANMRIYLLDRQHHPVPVGVVGELYIAGH
+                     GLARGYLRRPELTAQQFGYAPSLPGERMYRTGDLARFLPDGSIEFMGRADDQIKIRG"
+     PFAM_domain     complement(22722..23909)
+                     /aSDomain="AMP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00501.27"
+                     /db_xref="GO:0003824"
+                     /db_xref="GO:0008152"
+                     /description="AMP-binding enzyme"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0029"
+                     /evalue="1.30E-92"
+                     /gene_ontologies="GO:0003824: catalytic activity"
+                     /gene_ontologies="GO:0008152: metabolic process"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="908"
+                     /protein_start="512"
+                     /score="310.6"
+                     /tool="antismash"
+                     /translation="EKQASLFPNAIAVTSGAEQFTYRDVNIRANRMARHLQRLGIGPEV
+                     LVGLLADRSAEQMIGLLAILKSGGAYVPIDPAYPDERIAYMIEDAQIHVLLTQERHAER
+                     VRHTNLTVLLLDGFGIIPQDDDQLAPDSGAAPGNLAYVVYTSGSTGRPKGVEIEHRSLL
+                     NLVSWHQSAYRLSSSDRATMLAGPAFDASVWELWPYLASGASIHIPDEETRLDPERLRD
+                     WLVNERITVSFLPTPLAEAVVSLNWPDACSLRCMLTGGDRLRYFPPETLPFLLFNHYGP
+                     SEGTVVTTSCQVPAKSRSSAELTAPTIGRPIANMRIYLLDRQHHPVPVGVVGELYIAGH
+                     GLARGYLRRPELTAQQFGYAPSLPGERMYRTGDLARFLPDGSIEFMGRADDQIKIRG"
+     CDS_motif       complement(22839..22928)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0008"
+                     /evalue="1.50E-17"
+                     /label="NRPS-A_a6"
+                     /locus_tag="ctg39_34"
+                     /protein_end="869"
+                     /protein_start="839"
+                     /score="55.6"
+                     /tool="antismash"
+                     /translation="PVGVVGELYIAGHGLARGYLRRPELTAQQFG"
+     CDS_motif       complement(23433..23492)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0007"
+                     /evalue="9.00E-10"
+                     /label="NRPS-A_a3"
+                     /locus_tag="ctg39_34"
+                     /protein_end="671"
+                     /protein_start="651"
+                     /score="30.5"
+                     /tool="antismash"
+                     /translation="AYVVYTSGSTGRPKGVEIEHR"
+     CDS_motif       complement(23685..23726)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0006"
+                     /evalue="1.60E-05"
+                     /label="NRPS-A_a2"
+                     /locus_tag="ctg39_34"
+                     /protein_end="587"
+                     /protein_start="573"
+                     /score="18.0"
+                     /tool="antismash"
+                     /translation="LAILKSGGAYVPIDP"
+     PFAM_domain     complement(23970..25310)
+                     /aSDomain="Condensation"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00668.19"
+                     /description="Condensation domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_34_0027"
+                     /evalue="4.40E-109"
+                     /label="ctg39_34"
+                     /locus_tag="ctg39_34"
+                     /protein_end="492"
+                     /protein_start="45"
+                     /score="365.1"
+                     /tool="antismash"
+                     /translation="MSFAQQRLWLLYQLEPGMNHYHIPLAFEFIGELDIPALQRAWIEV
+                     IRRHESLRTRFAAMENAPVQIIEPIDAVQPMRECDLYADDRAVDKYREARRMIDEEAFR
+                     PFDLEHGPPCRGLLIKAGKWENFLLFAFHHIVFDGWSLGVFQRELLTLYSCYSQGKTSP
+                     LPEIPFQYADYAIWQRNWLTEEELDKQLQYWLKTLHHAPSALELPTDRPRSATQTFRGD
+                     AAKLCILEAVVQPLLQLSRREGSTLFMTLLAAFQALLYRYSGQHDFCIGTPIANRGMSE
+                     IEGMIGFFVNTLVIRSDLSSNPTFRELMQQTKKQVLGAYEHQDLPFDQLVQALQPDRET
+                     SHSPLFQVMFAMNDDSFQHMVQSDGLQIKLFPIVDKTSKYDLSLTISHIRDQGLIAELE
+                     YNTDLFDSQTIERMLEHFQHLLESIVLNPDLSVSSLEIMGECERQLLLS"
+     CDS_motif       complement(24255..24374)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0005"
+                     /evalue="4.50E-25"
+                     /label="C67_LCL_14fromHMM"
+                     /locus_tag="ctg39_34"
+                     /protein_end="397"
+                     /protein_start="357"
+                     /score="80.2"
+                     /tool="antismash"
+                     /translation="KKQVLGAYEHQDLPFDQLVQALQPDRETSHSPLFQVMFAMN"
+     aSDomain        complement(24414..25310)
+                     /aSDomain="Condensation"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_34_Condensation_LCL.1"
+                     /domain_subtype="Condensation_LCL"
+                     /evalue="9.60E-107"
+                     /label="ctg39_34_Condensation_LCL.1"
+                     /locus_tag="ctg39_34"
+                     /protein_end="344"
+                     /protein_start="45"
+                     /score="348.1"
+                     /tool="antismash"
+                     /translation="MSFAQQRLWLLYQLEPGMNHYHIPLAFEFIGELDIPALQRAWIEV
+                     IRRHESLRTRFAAMENAPVQIIEPIDAVQPMRECDLYADDRAVDKYREARRMIDEEAFR
+                     PFDLEHGPPCRGLLIKAGKWENFLLFAFHHIVFDGWSLGVFQRELLTLYSCYSQGKTSP
+                     LPEIPFQYADYAIWQRNWLTEEELDKQLQYWLKTLHHAPSALELPTDRPRSATQTFRGD
+                     AAKLCILEAVVQPLLQLSRREGSTLFMTLLAAFQALLYRYSGQHDFCIGTPIANRGMSE
+                     IEGMIGFFVNTLVIRSDLS"
+     CDS_motif       complement(24423..24512)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0004"
+                     /evalue="1.70E-15"
+                     /label="C5_LCL_267-296"
+                     /locus_tag="ctg39_34"
+                     /protein_end="341"
+                     /protein_start="311"
+                     /score="49.3"
+                     /tool="antismash"
+                     /translation="DFCIGTPIANRGMSEIEGMIGFFVNTLVIRS"
+     CDS_motif       complement(24765..24803)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0003"
+                     /evalue="1.80E-06"
+                     /label="C4_LCL_164-176"
+                     /locus_tag="ctg39_34"
+                     /protein_end="227"
+                     /protein_start="214"
+                     /score="20.3"
+                     /tool="antismash"
+                     /translation="QYADYAIWQRNWLT"
+     CDS_motif       complement(24852..24917)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0002"
+                     /evalue="3.70E-12"
+                     /label="C3_LCL_132-143"
+                     /locus_tag="ctg39_34"
+                     /protein_end="198"
+                     /protein_start="176"
+                     /score="38.6"
+                     /tool="antismash"
+                     /translation="FHHIVFDGWSLGVFQRELLTLYS"
+     CDS_motif       complement(25140..25253)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_34_0001"
+                     /evalue="1.20E-18"
+                     /label="C2_LCL_024-062"
+                     /locus_tag="ctg39_34"
+                     /protein_end="102"
+                     /protein_start="64"
+                     /score="59.5"
+                     /tool="antismash"
+                     /translation="HYHIPLAFEFIGELDIPALQRAWIEVIRRHESLRTRFAA"
+     CDS             complement(25442..34456)
+                     /NRPS_PKS="Domain: ACP (317-371). E-value: 1.8e-13. Score:
+                     42.4. Matches aSDomain: nrpspksdomains_ctg39_35_ACP.1"
+                     /NRPS_PKS="Domain: PKS_KS(Hybrid-KS) (392-809). E-value:
+                     7e-170. Score: 557.2. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_PKS_KS.1"
+                     /NRPS_PKS="Domain: PKS_AT (911-1195). E-value: 1.6e-94.
+                     Score: 308.4. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_PKS_AT.1"
+                     /NRPS_PKS="Domain: PP-binding (1284-1351). E-value:
+                     2.7e-12. Score: 38.8. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_PP-binding.1"
+                     /NRPS_PKS="Domain: Aminotran_3 (1514-1832). E-value:
+                     3.4e-50. Score: 162.7. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_Aminotran_3.1"
+                     /NRPS_PKS="Domain: Condensation_LCL (1920-2215). E-value:
+                     1.3e-59. Score: 193.4. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_Condensation_LCL.1"
+                     /NRPS_PKS="Domain: AMP-binding (2377-2784). E-value:
+                     2.4e-116. Score: 380.4. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_AMP-binding.1"
+                     /NRPS_PKS="Domain: PCP (2893-2960). E-value: 2.4e-27.
+                     Score: 86.7. Matches aSDomain:
+                     nrpspksdomains_ctg39_35_PCP.1"
+                     /NRPS_PKS="type: Hybrid PKS-NRPS"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     PKS_AT"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     hyb_KS"
+                     /gene_functions="biosynthetic (rule-based-clusters) NRPS:
+                     Condensation"
+                     /gene_functions="biosynthetic (rule-based-clusters) NRPS:
+                     AMP-binding"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) PP-binding"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1093:Beta-ketoacyl synthase (Score: 105.8; E-value:
+                     3.4e-32)"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg39_35"
+                     /sec_met_domain="Condensation (E-value: 1.9e-52, bitscore:
+                     169.5, seeds: 42, tool: rule-based-clusters)"
+                     /sec_met_domain="AMP-binding (E-value: 5.4e-129, bitscore:
+                     421.7, seeds: 400, tool: rule-based-clusters)"
+                     /sec_met_domain="PP-binding (E-value: 2.4e-16, bitscore:
+                     51.5, seeds: 164, tool: rule-based-clusters)"
+                     /sec_met_domain="PKS_AT (E-value: 1.3e-94, bitscore: 308.4,
+                     seeds: 1682, tool: rule-based-clusters)"
+                     /sec_met_domain="hyb_KS (E-value: 1.4e-172, bitscore:
+                     565.7, seeds: 33, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MFKPEIAAEWDLSRLRIILNGAEPISSELCNEFLDQMAPYGLQRT
+                     SMRPAYGLAEATVAVSISDGDTEFAPIHLDRSLLNIGQEIAISEKASEHTLTFVEVGHA
+                     VDNCAIRICDDHDRILPDKVIGHIQIQGKNVTAGYYNNPETTADMFTADQWVRTGDLGF
+                     SVDGRLVITGRYKDMIIVNGQNIYPHDIERTAEEVAGVELGKIAACGIYNKDRGEDDIV
+                     VFVVSKKKDTHFDSLSESLEDHLFQRGGWKIARVIPIRQMPKTTSGKVQRYKLAQNYAA
+                     SQVEGNNHRSPAPTSTERKSSCLELIMAYLHHHCNAKTNLSEHESFVRFGLDSLEAVRM
+                     IDHVADRLNMALSPALIWDYPTPNKLAQYLDTIASEPSVQEPDADRGSIEDSIAIVGME
+                     GKFPGADGIAAYWELLKGGKSAISDMSDKRKTLCGINPEFRMFGGFLEGIELFDSEFFA
+                     ISPREAACMDPQQRLLLEVTWKAFENANINPAHLKGGATGVFIGASSIDYLYLPKPSET
+                     NAKEPYHVSGGALSIIANRISYFYDFQGPSMCIDSACSSSLVAIHYACQSLLNGECDAA
+                     VAGGVNLLLSASITEGLQEAKMLSEDGTCKTFDDRANGYVRGEGCGVVILKRLKDAIAA
+                     GDRIDAVIKGTAVNQDGRSNGLTAPNGIAQRQVICKAIEQARMKPADIGYVEAHGTGTP
+                     LGDPIEAEAIKEIYGCPSAGYSDDVCYLGSVKTNIGHLEAAAGIAGLIKTVLAIQHGEI
+                     PAHLHMTKLNRYISLDHSRLRIPVETESWIKPVKAAGVSSFGFGGTNAHIIVQEAPARA
+                     DKRPDNAMKSRAHLLTLSSPTLKGLGRLASTYDSYLQHASSEQLNTICGTANTRRTAFL
+                     HRASFVGGTRKEIQEKVRSFSVREVDGIAASLVHSPKIVFMFTGQGSQYANMARGLYES
+                     SDVFRLNMNRCADLVKDRLDYSILDVIFDIENKSAAALLHRTDYTQCALFAIEYSLAQV
+                     WLSLGIEPAAVVGHSVGEYVAACIAGVFSLDDALAIVAERGKLMAQKCDPGAMAAVMGD
+                     TEELESVLRAHPNVEISAINSSNNFVIAGAPNHVAEATDHLQRAGVHTVPVEVNYGFHS
+                     RLVEPMLQDYYDLIKGLKCNSPQIPLVSNVTGEFIGSITAEYWIRHTREAVRFKDALYT
+                     LVNDGCNIFLEIGANAILSRIGQREFNDGVCKWIPSLLKGRDDEYALLEAVGNLYVAGG
+                     QVQFEALYPLDAHECAQLPNYPFDYSNCWLGGHMNPKSPKEEELVKTTPESKIGTAIVM
+                     EIKGIFAELLNQDVARIDENLPLLEMGADSLILMEVIQRVKNIYGVTFSARDFFTEITS
+                     ISKLCTAIESVMPHETSPALTEQLPSPTTGDSPSPASNPMPNESELLGLMSEQLASMER
+                     LIQHQLSFIHNHSLNGSAVQPSSTAIRPESPAASSLPAISEKAWVPFQRWQDQKEESVT
+                     GMQEQYARELVARLADKTKKSKAWIAKHRPVFADYRGASGFRFSTKEVHYLPVVDHAKG
+                     SRFWDMDGNEYIDLTMGFGVNFFGHAPEFIDDAIKGELQNGYALGPQSGIAGEVAELIH
+                     QITGMNRCTFCNTGTEAVMASLRLARAVTGRNMIAMFAGSYHGTYDGVLASMFNRPGSN
+                     GASPMAPGVPAGIAEDVMILEYNNPKSLEIIRSMSGELAAVLVEPVQSRRPDVVPIAFL
+                     EELREITRSSNTALIFDEVITGFRVHLAGFQGISGIRPDMCVYGKILGGGMHIGVVAGS
+                     AKFLDAVDGGQWNFGDRSFPQAETTLIAGTFCKHPITMACTYAVLHHLLESGPELQENV
+                     NDKTAYLVRELNDFFESANIPMKMVHFGSLFRFVYQVNMDLFFYGLLDKGVYIWEGRNC
+                     FLSTEHSDEDIRKLIRIIKDTMTELIDAQMFPGACIPTGQHASGKELIPVSEDQGELWV
+                     LSQLGDQAALACNETVVLSLKGPLRHSLLIEALNRVVARHDSLRVTFDHQGNMLPIRER
+                     IRVDMPVLDLSSETDSSPESAAIDWIRDDTERPFASESMYRCTLLKLTPEWHYFVFTAS
+                     HVIVDGYSIGIILEEMFAAYSSLLKGKLVHLSEPLQLRSYLEWKKELECSEERRANNLY
+                     WLNKIGSKAPLDLPLDRRRPHKKSYSGAIVRHMVDHALADRLNRFSQRNKVTPFVTFLS
+                     AFALLLNRLTNQTDLTVGVPYAQRALSGGSSYVGYAITLLPISIELDEHSDFARLLSQV
+                     KASILEAQEHGEFSFSSVFRNPDASHRLAPLEVVFNYERRVNISEAGDIVVDIIPTPIT
+                     ASKYELSLNVMEFNRNILLDLTYDPNLFQKDTIERFLTYYENILQAIIESSTENAPIAL
+                     VPLLNEADREQLLFVGEPSELPRDHRCLHEVFETQARHRPNAVAAVYDQQQLTYGELNE
+                     RANRLARHLRTLGAGPGVLAAILVERSLDMLVGILGVLKAGAAYVPIDPAYPAERIHFM
+                     MEDAAPAVLLTQSHLLRSLPQHGLATVCLDEERKTIEKLSGEDLKAKLSSTSLAYVIYT
+                     SGSTGKPKGVMISHENVVRLFTSTEPDFGFHEEDVWTLFHSYAFDFSVWEMWGAWFFGG
+                     RLVVVPHLTSRSPAALYHLLEQHNVTILNQTPSAFRPFAQYEDSQDSSKLSLRYIIFGG
+                     EALDLQSLKPWFARHGDRSPQFINMYGITETTVHVTYRRITADDIGPDTGSLIGIPLPD
+                     MKVYVLNRHLQPVPPGVPGEMYVGGAGVATGYLNRAELNRERFVLDPFSNDPDARMYKS
+                     GDLARIRHNGELEYMGRADDQVKIRGFRIESGEIEAALKVHPSVREAVVIAVDDPHGDK
+                     RLIAYVETDQSGDIVPALREHLESRLPAFMIPSLFMRLQSMPLTHNGKIDRDSLPQPGY
+                     ERTDLQPTYVAPRNPAEMKMAAIWEEVLGIKEVGVEDNFFELGGHSLLATRLLSRIREV
+                     FQTELPLYALFDAPTVAGLTSKLEDMGITGMDLNPVLLSELLTELENLPEEEREAVMRE
+                     LPHKEDAWV"
+     aSDomain        complement(25577..25777)
+                     /aSDomain="PCP"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_PCP.1"
+                     /evalue="2.40E-27"
+                     /label="ctg39_35_PCP.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2960"
+                     /protein_start="2893"
+                     /score="86.7"
+                     /tool="antismash"
+                     /translation="EMKMAAIWEEVLGIKEVGVEDNFFELGGHSLLATRLLSRIREVFQ
+                     TELPLYALFDAPTVAGLTSKLED"
+     aSModule        25577..28696
+                     /complete
+                     /domains="nrpspksdomains_ctg39_35_Condensation_LCL.1"
+                     /domains="nrpspksdomains_ctg39_35_AMP-binding.1"
+                     /domains="nrpspksdomains_ctg39_35_PCP.1"
+                     /locus_tags="ctg39_35"
+                     /monomer_pairings="thr -> thr"
+                     /tool="antismash"
+                     /type="nrps"
+     PFAM_domain     complement(25589..25765)
+                     /aSDomain="PP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00550.24"
+                     /description="Phosphopantetheine attachment site"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0043"
+                     /evalue="4.10E-14"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2956"
+                     /protein_start="2897"
+                     /score="52.6"
+                     /tool="antismash"
+                     /translation="AAIWEEVLGIKEVGVEDNFFELGGHSLLATRLLSRIREVFQTELP
+                     LYALFDAPTVAGLTS"
+     PFAM_domain     complement(25859..26083)
+                     /aSDomain="AMP-binding_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF13193.5"
+                     /description="AMP-binding enzyme C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0044"
+                     /evalue="2.60E-12"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2866"
+                     /protein_start="2791"
+                     /score="47.5"
+                     /tool="antismash"
+                     /translation="EIEAALKVHPSVREAVVIAVDDPHGDKRLIAYVETDQSGDIVPAL
+                     REHLESRLPAFMIPSLFMRLQSMPLTHNGKI"
+     CDS_motif       complement(26075..26140)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0017"
+                     /evalue="1.40E-11"
+                     /label="NRPS-A_a8"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2794"
+                     /protein_start="2772"
+                     /score="36.3"
+                     /tool="antismash"
+                     /translation="YMGRADDQVKIRGFRIESGEIEA"
+     aSDomain        complement(26105..27325)
+                     /aSDomain="AMP-binding"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_AMP-binding.1"
+                     /evalue="2.40E-116"
+                     /label="ctg39_35_AMP-binding.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2784"
+                     /protein_start="2377"
+                     /score="380.4"
+                     /specificity="consensus: thr"
+                     /tool="antismash"
+                     /translation="FETQARHRPNAVAAVYDQQQLTYGELNERANRLARHLRTLGAGPG
+                     VLAAILVERSLDMLVGILGVLKAGAAYVPIDPAYPAERIHFMMEDAAPAVLLTQSHLLR
+                     SLPQHGLATVCLDEERKTIEKLSGEDLKAKLSSTSLAYVIYTSGSTGKPKGVMISHENV
+                     VRLFTSTEPDFGFHEEDVWTLFHSYAFDFSVWEMWGAWFFGGRLVVVPHLTSRSPAALY
+                     HLLEQHNVTILNQTPSAFRPFAQYEDSQDSSKLSLRYIIFGGEALDLQSLKPWFARHGD
+                     RSPQFINMYGITETTVHVTYRRITADDIGPDTGSLIGIPLPDMKVYVLNRHLQPVPPGV
+                     PGEMYVGGAGVATGYLNRAELNRERFVLDPFSNDPDARMYKSGDLARIRHNGELEYMGR
+                     ADDQVKIRG"
+     PFAM_domain     complement(26105..27325)
+                     /aSDomain="AMP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00501.27"
+                     /db_xref="GO:0003824"
+                     /db_xref="GO:0008152"
+                     /description="AMP-binding enzyme"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0035"
+                     /evalue="2.00E-105"
+                     /gene_ontologies="GO:0003824: catalytic activity"
+                     /gene_ontologies="GO:0008152: metabolic process"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2784"
+                     /protein_start="2377"
+                     /score="352.8"
+                     /tool="antismash"
+                     /translation="FETQARHRPNAVAAVYDQQQLTYGELNERANRLARHLRTLGAGPG
+                     VLAAILVERSLDMLVGILGVLKAGAAYVPIDPAYPAERIHFMMEDAAPAVLLTQSHLLR
+                     SLPQHGLATVCLDEERKTIEKLSGEDLKAKLSSTSLAYVIYTSGSTGKPKGVMISHENV
+                     VRLFTSTEPDFGFHEEDVWTLFHSYAFDFSVWEMWGAWFFGGRLVVVPHLTSRSPAALY
+                     HLLEQHNVTILNQTPSAFRPFAQYEDSQDSSKLSLRYIIFGGEALDLQSLKPWFARHGD
+                     RSPQFINMYGITETTVHVTYRRITADDIGPDTGSLIGIPLPDMKVYVLNRHLQPVPPGV
+                     PGEMYVGGAGVATGYLNRAELNRERFVLDPFSNDPDARMYKSGDLARIRHNGELEYMGR
+                     ADDQVKIRG"
+     CDS_motif       complement(26228..26317)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0016"
+                     /evalue="1.70E-14"
+                     /label="NRPS-A_a6"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2743"
+                     /protein_start="2713"
+                     /score="45.9"
+                     /tool="antismash"
+                     /translation="PPGVPGEMYVGGAGVATGYLNRAELNRERFV"
+     CDS_motif       complement(26846..26905)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0015"
+                     /evalue="3.40E-11"
+                     /label="NRPS-A_a3"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2537"
+                     /protein_start="2517"
+                     /score="34.8"
+                     /tool="antismash"
+                     /translation="AYVIYTSGSTGKPKGVMISHE"
+     CDS_motif       complement(27098..27139)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0014"
+                     /evalue="1.00E-05"
+                     /label="NRPS-A_a2"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2453"
+                     /protein_start="2439"
+                     /score="18.6"
+                     /tool="antismash"
+                     /translation="LGVLKAGAAYVPIDP"
+     PFAM_domain     complement(27380..28693)
+                     /aSDomain="Condensation"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00668.19"
+                     /description="Condensation domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0037"
+                     /evalue="3.10E-71"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2359"
+                     /protein_start="1921"
+                     /score="240.3"
+                     /tool="antismash"
+                     /translation="IPVSEDQGELWVLSQLGDQAALACNETVVLSLKGPLRHSLLIEAL
+                     NRVVARHDSLRVTFDHQGNMLPIRERIRVDMPVLDLSSETDSSPESAAIDWIRDDTERP
+                     FASESMYRCTLLKLTPEWHYFVFTASHVIVDGYSIGIILEEMFAAYSSLLKGKLVHLSE
+                     PLQLRSYLEWKKELECSEERRANNLYWLNKIGSKAPLDLPLDRRRPHKKSYSGAIVRHM
+                     VDHALADRLNRFSQRNKVTPFVTFLSAFALLLNRLTNQTDLTVGVPYAQRALSGGSSYV
+                     GYAITLLPISIELDEHSDFARLLSQVKASILEAQEHGEFSFSSVFRNPDASHRLAPLEV
+                     VFNYERRVNISEAGDIVVDIIPTPITASKYELSLNVMEFNRNILLDLTYDPNLFQKDTI
+                     ERFLTYYENILQAIIESSTENAPIALVPLLNEADREQLLF"
+     aSDomain        complement(27812..28696)
+                     /aSDomain="Condensation"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_Condensation_LCL.1"
+                     /domain_subtype="Condensation_LCL"
+                     /evalue="1.30E-59"
+                     /label="ctg39_35_Condensation_LCL.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2215"
+                     /protein_start="1920"
+                     /score="193.4"
+                     /tool="antismash"
+                     /translation="LIPVSEDQGELWVLSQLGDQAALACNETVVLSLKGPLRHSLLIEA
+                     LNRVVARHDSLRVTFDHQGNMLPIRERIRVDMPVLDLSSETDSSPESAAIDWIRDDTER
+                     PFASESMYRCTLLKLTPEWHYFVFTASHVIVDGYSIGIILEEMFAAYSSLLKGKLVHLS
+                     EPLQLRSYLEWKKELECSEERRANNLYWLNKIGSKAPLDLPLDRRRPHKKSYSGAIVRH
+                     MVDHALADRLNRFSQRNKVTPFVTFLSAFALLLNRLTNQTDLTVGVPYAQRALSGGSSY
+                     VGYAITLLPISIELD"
+     CDS_motif       complement(28244..28303)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0013"
+                     /evalue="2.30E-05"
+                     /label="C3_LCL_132-143"
+                     /locus_tag="ctg39_35"
+                     /protein_end="2071"
+                     /protein_start="2051"
+                     /score="17.1"
+                     /tool="antismash"
+                     /translation="HVIVDGYSIGIILEEMFAAYS"
+     CDS_motif       complement(28517..28627)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0012"
+                     /evalue="4.10E-10"
+                     /label="C2_LCL_024-062"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1980"
+                     /protein_start="1943"
+                     /score="32.1"
+                     /tool="antismash"
+                     /translation="ACNETVVLSLKGPLRHSLLIEALNRVVARHDSLRVTFD"
+     PFAM_domain     complement(28844..29938)
+                     /aSDomain="Aminotran_3"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00202.20"
+                     /db_xref="GO:0008483"
+                     /db_xref="GO:0030170"
+                     /description="Aminotransferase class-III"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0039"
+                     /evalue="1.40E-48"
+                     /gene_ontologies="GO:0008483: transaminase activity"
+                     /gene_ontologies="GO:0030170: pyridoxal phosphate binding"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1871"
+                     /protein_start="1506"
+                     /score="165.5"
+                     /tool="antismash"
+                     /translation="KEVHYLPVVDHAKGSRFWDMDGNEYIDLTMGFGVNFFGHAPEFID
+                     DAIKGELQNGYALGPQSGIAGEVAELIHQITGMNRCTFCNTGTEAVMASLRLARAVTGR
+                     NMIAMFAGSYHGTYDGVLASMFNRPGSNGASPMAPGVPAGIAEDVMILEYNNPKSLEII
+                     RSMSGELAAVLVEPVQSRRPDVVPIAFLEELREITRSSNTALIFDEVITGFRVHLAGFQ
+                     GISGIRPDMCVYGKILGGGMHIGVVAGSAKFLDAVDGGQWNFGDRSFPQAETTLIAGTF
+                     CKHPITMACTYAVLHHLLESGPELQENVNDKTAYLVRELNDFFESANIPMKMVHFGSLF
+                     RFVYQVNMDLFFYGLLDKGVYIWEGR"
+     aSDomain        complement(28961..29914)
+                     /aSDomain="Aminotran_3"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_Aminotran_3.1"
+                     /evalue="3.40E-50"
+                     /label="ctg39_35_Aminotran_3.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1832"
+                     /protein_start="1514"
+                     /score="162.7"
+                     /tool="antismash"
+                     /translation="VDHAKGSRFWDMDGNEYIDLTMGFGVNFFGHAPEFIDDAIKGELQ
+                     NGYALGPQSGIAGEVAELIHQITGMNRCTFCNTGTEAVMASLRLARAVTGRNMIAMFAG
+                     SYHGTYDGVLASMFNRPGSNGASPMAPGVPAGIAEDVMILEYNNPKSLEIIRSMSGELA
+                     AVLVEPVQSRRPDVVPIAFLEELREITRSSNTALIFDEVITGFRVHLAGFQGISGIRPD
+                     MCVYGKILGGGMHIGVVAGSAKFLDAVDGGQWNFGDRSFPQAETTLIAGTFCKHPITMA
+                     CTYAVLHHLLESGPELQENVNDKTAYLVRELNDFFESA"
+     PFAM_domain     complement(30404..30601)
+                     /aSDomain="PP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00550.24"
+                     /description="Phosphopantetheine attachment site"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0042"
+                     /evalue="1.40E-10"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1351"
+                     /protein_start="1285"
+                     /score="41.3"
+                     /tool="antismash"
+                     /translation="IKGIFAELLNQDVARIDENLPLLEMGADSLILMEVIQRVKNIYGV
+                     TFSARDFFTEITSISKLCTAIE"
+     aSDomain        complement(30404..30604)
+                     /aSDomain="PP-binding"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_PP-binding.1"
+                     /evalue="2.70E-12"
+                     /label="ctg39_35_PP-binding.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1351"
+                     /protein_start="1284"
+                     /score="38.8"
+                     /tool="antismash"
+                     /translation="EIKGIFAELLNQDVARIDENLPLLEMGADSLILMEVIQRVKNIYG
+                     VTFSARDFFTEITSISKLCTAIE"
+     aSModule        30404..33280
+                     /complete
+                     /domains="nrpspksdomains_ctg39_35_PKS_KS.1"
+                     /domains="nrpspksdomains_ctg39_35_PKS_AT.1"
+                     /domains="nrpspksdomains_ctg39_35_PP-binding.1"
+                     /locus_tags="ctg39_35"
+                     /monomer_pairings="mal -> mal"
+                     /tool="antismash"
+                     /type="pks"
+     PFAM_domain     complement(30821..31729)
+                     /aSDomain="Acyl_transf_1"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00698.20"
+                     /description="Acyl transferase domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0038"
+                     /evalue="3.80E-55"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1212"
+                     /protein_start="909"
+                     /score="187.5"
+                     /tool="antismash"
+                     /translation="VFMFTGQGSQYANMARGLYESSDVFRLNMNRCADLVKDRLDYSIL
+                     DVIFDIENKSAAALLHRTDYTQCALFAIEYSLAQVWLSLGIEPAAVVGHSVGEYVAACI
+                     AGVFSLDDALAIVAERGKLMAQKCDPGAMAAVMGDTEELESVLRAHPNVEISAINSSNN
+                     FVIAGAPNHVAEATDHLQRAGVHTVPVEVNYGFHSRLVEPMLQDYYDLIKGLKCNSPQI
+                     PLVSNVTGEFIGSITAEYWIRHTREAVRFKDALYTLVNDGCNIFLEIGANAILSRIGQR
+                     EFNDGVCKWIPSLLKGRDDEYAL"
+     aSDomain        complement(30872..31723)
+                     /ASF="(Methyl)Malonyl-CoA specificity inconclusive"
+                     /ASF="found active site serine: True, scaffold matched
+                     GHGE: True"
+                     /aSDomain="PKS_AT"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_PKS_AT.1"
+                     /evalue="1.60E-94"
+                     /label="ctg39_35_PKS_AT.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1195"
+                     /protein_start="911"
+                     /score="308.4"
+                     /specificity="consensus: mal"
+                     /specificity="PKS signature: Malonyl-CoA"
+                     /specificity="Minowa: mal"
+                     /tool="antismash"
+                     /translation="MFTGQGSQYANMARGLYESSDVFRLNMNRCADLVKDRLDYSILDV
+                     IFDIENKSAAALLHRTDYTQCALFAIEYSLAQVWLSLGIEPAAVVGHSVGEYVAACIAG
+                     VFSLDDALAIVAERGKLMAQKCDPGAMAAVMGDTEELESVLRAHPNVEISAINSSNNFV
+                     IAGAPNHVAEATDHLQRAGVHTVPVEVNYGFHSRLVEPMLQDYYDLIKGLKCNSPQIPL
+                     VSNVTGEFIGSITAEYWIRHTREAVRFKDALYTLVNDGCNIFLEIGANAILSRIGQREF
+                     NDGV"
+     CDS_motif       complement(30977..31012)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0011"
+                     /evalue="4.30E-04"
+                     /label="PKSI-AT-M_m8"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1160"
+                     /protein_start="1148"
+                     /score="13.7"
+                     /tool="antismash"
+                     /translation="YWIRHTREAVRFK"
+     CDS_motif       complement(31040..31072)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0010"
+                     /evalue="4.30E-03"
+                     /label="PKSI-AT-M_m7"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1139"
+                     /protein_start="1128"
+                     /score="9.9"
+                     /tool="antismash"
+                     /translation="PQIPLVSNVTGE"
+     CDS_motif       complement(31355..31477)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0009"
+                     /evalue="3.50E-26"
+                     /label="PKSI-AT-M_m3"
+                     /locus_tag="ctg39_35"
+                     /protein_end="1034"
+                     /protein_start="993"
+                     /score="83.6"
+                     /tool="antismash"
+                     /translation="GIEPAAVVGHSVGEYVAACIAGVFSLDDALAIVAERGKLMAQ"
+     CDS_motif       complement(31484..31549)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0008"
+                     /evalue="1.90E-03"
+                     /label="PKSI-AT-mM_m2"
+                     /locus_tag="ctg39_35"
+                     /protein_end="991"
+                     /protein_start="969"
+                     /score="11.6"
+                     /tool="antismash"
+                     /translation="HRTDYTQCALFAIEYSLAQVWLS"
+     CDS_motif       complement(31673..31720)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0007"
+                     /evalue="1.10E-05"
+                     /label="PKSI-AT-M_m1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="928"
+                     /protein_start="912"
+                     /score="17.9"
+                     /tool="antismash"
+                     /translation="FTGQGSQYANMARGLYE"
+     PFAM_domain     complement(31835..32170)
+                     /aSDomain="KAsynt_C_assoc"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF16197.4"
+                     /description="Ketoacyl-synthetase C-terminal extension"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0045"
+                     /evalue="2.40E-15"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="874"
+                     /protein_start="762"
+                     /score="56.8"
+                     /tool="antismash"
+                     /translation="NRYISLDHSRLRIPVETESWIKPVKAAGVSSFGFGGTNAHIIVQE
+                     APARADKRPDNAMKSRAHLLTLSSPTLKGLGRLASTYDSYLQHASSEQLNTICGTANTR
+                     RTAFLHRAS"
+     aSDomain        complement(32030..33280)
+                     /ASF="found active site cysteine: True, scaffold matched
+                     GSSS: True"
+                     /ASF="found active site histidines: True"
+                     /aSDomain="PKS_KS"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_PKS_KS.1"
+                     /evalue="7.00E-170"
+                     /label="ctg39_35_PKS_KS.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="809"
+                     /protein_start="392"
+                     /score="557.2"
+                     /tool="antismash"
+                     /translation="IAIVGMEGKFPGADGIAAYWELLKGGKSAISDMSDKRKTLCGINP
+                     EFRMFGGFLEGIELFDSEFFAISPREAACMDPQQRLLLEVTWKAFENANINPAHLKGGA
+                     TGVFIGASSIDYLYLPKPSETNAKEPYHVSGGALSIIANRISYFYDFQGPSMCIDSACS
+                     SSLVAIHYACQSLLNGECDAAVAGGVNLLLSASITEGLQEAKMLSEDGTCKTFDDRANG
+                     YVRGEGCGVVILKRLKDAIAAGDRIDAVIKGTAVNQDGRSNGLTAPNGIAQRQVICKAI
+                     EQARMKPADIGYVEAHGTGTPLGDPIEAEAIKEIYGCPSAGYSDDVCYLGSVKTNIGHL
+                     EAAAGIAGLIKTVLAIQHGEIPAHLHMTKLNRYISLDHSRLRIPVETESWIKPVKAAGV
+                     SSFGFGGTNAHIIVQEAPA"
+     PFAM_domain     complement(32180..32536)
+                     /aSDomain="Ketoacyl-synt_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF02801.21"
+                     /description="Beta-ketoacyl synthase, C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0040"
+                     /evalue="1.10E-43"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="759"
+                     /protein_start="640"
+                     /score="147.9"
+                     /tool="antismash"
+                     /translation="AVIKGTAVNQDGRSNGLTAPNGIAQRQVICKAIEQARMKPADIGY
+                     VEAHGTGTPLGDPIEAEAIKEIYGCPSAGYSDDVCYLGSVKTNIGHLEAAAGIAGLIKT
+                     VLAIQHGEIPAHLHMT"
+     CDS_motif       complement(32246..32290)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0006"
+                     /evalue="5.90E-04"
+                     /label="PKSI-KS_m6"
+                     /locus_tag="ctg39_35"
+                     /protein_end="737"
+                     /protein_start="722"
+                     /score="12.2"
+                     /tool="antismash"
+                     /translation="GSVKTNIGHLEAAAGI"
+     CDS_motif       complement(32357..32404)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0005"
+                     /evalue="2.80E-04"
+                     /label="PKSI-KS_m5"
+                     /locus_tag="ctg39_35"
+                     /protein_end="700"
+                     /protein_start="684"
+                     /score="13.0"
+                     /tool="antismash"
+                     /translation="YVEAHGTGTPLGDPIEA"
+     PFAM_domain     complement(32561..33286)
+                     /aSDomain="ketoacyl-synt"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00109.25"
+                     /description="Beta-ketoacyl synthase, N-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0036"
+                     /evalue="6.70E-81"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="632"
+                     /protein_start="390"
+                     /score="271.5"
+                     /tool="antismash"
+                     /translation="DSIAIVGMEGKFPGADGIAAYWELLKGGKSAISDMSDKRKTLCGI
+                     NPEFRMFGGFLEGIELFDSEFFAISPREAACMDPQQRLLLEVTWKAFENANINPAHLKG
+                     GATGVFIGASSIDYLYLPKPSETNAKEPYHVSGGALSIIANRISYFYDFQGPSMCIDSA
+                     CSSSLVAIHYACQSLLNGECDAAVAGGVNLLLSASITEGLQEAKMLSEDGTCKTFDDRA
+                     NGYVRGEGCGVVILKRLKDAI"
+     CDS_motif       complement(32597..32635)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0004"
+                     /evalue="1.70E-04"
+                     /label="PKSI-KS_m4"
+                     /locus_tag="ctg39_35"
+                     /protein_end="620"
+                     /protein_start="607"
+                     /score="14.6"
+                     /tool="antismash"
+                     /translation="FDDRANGYVRGEGC"
+     CDS_motif       complement(32777..32824)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0003"
+                     /evalue="2.60E-05"
+                     /label="PKSI-KS_m3"
+                     /locus_tag="ctg39_35"
+                     /protein_end="560"
+                     /protein_start="544"
+                     /score="16.4"
+                     /tool="antismash"
+                     /translation="GPSMCIDSACSSSLVAI"
+     aSDomain        complement(33344..33505)
+                     /ASF="found active site serine: True"
+                     /ASF="non-beta-branching ACP"
+                     /aSDomain="ACP"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg39_35_ACP.1"
+                     /evalue="1.80E-13"
+                     /label="ctg39_35_ACP.1"
+                     /locus_tag="ctg39_35"
+                     /protein_end="371"
+                     /protein_start="317"
+                     /score="42.4"
+                     /tool="antismash"
+                     /translation="KTNLSEHESFVRFGLDSLEAVRMIDHVADRLNMALSPALIWDYPT
+                     PNKLAQYLDT"
+     aSModule        33344..33505
+                     /domains="nrpspksdomains_ctg39_35_ACP.1"
+                     /incomplete
+                     /locus_tags="ctg39_35"
+                     /tool="antismash"
+                     /type="unknown"
+     PFAM_domain     complement(33347..33496)
+                     /aSDomain="PP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00550.24"
+                     /description="Phosphopantetheine attachment site"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0041"
+                     /evalue="5.80E-08"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="370"
+                     /protein_start="320"
+                     /score="32.9"
+                     /tool="antismash"
+                     /translation="LSEHESFVRFGLDSLEAVRMIDHVADRLNMALSPALIWDYPTPNK
+                     LAQYLD"
+     CDS_motif       complement(33881..33943)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0002"
+                     /evalue="5.40E-05"
+                     /label="NRPS-A_a8"
+                     /locus_tag="ctg39_35"
+                     /protein_end="192"
+                     /protein_start="171"
+                     /score="15.9"
+                     /tool="antismash"
+                     /translation="TGRYKDMIIVNGQNIYPHDIER"
+     PFAM_domain     complement(33914..34429)
+                     /aSDomain="AMP-binding"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00501.27"
+                     /db_xref="GO:0003824"
+                     /db_xref="GO:0008152"
+                     /description="AMP-binding enzyme"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_35_0034"
+                     /evalue="3.50E-29"
+                     /gene_ontologies="GO:0003824: catalytic activity"
+                     /gene_ontologies="GO:0008152: metabolic process"
+                     /label="ctg39_35"
+                     /locus_tag="ctg39_35"
+                     /protein_end="181"
+                     /protein_start="9"
+                     /score="101.6"
+                     /tool="antismash"
+                     /translation="WDLSRLRIILNGAEPISSELCNEFLDQMAPYGLQRTSMRPAYGLA
+                     EATVAVSISDGDTEFAPIHLDRSLLNIGQEIAISEKASEHTLTFVEVGHAVDNCAIRIC
+                     DDHDRILPDKVIGHIQIQGKNVTAGYYNNPETTADMFTADQWVRTGDLGFSVDGRLVIT
+                     GRYKDMIIVN"
+     CDS_motif       complement(34007..34096)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg39_35_0001"
+                     /evalue="5.30E-07"
+                     /label="NRPS-A_a6"
+                     /locus_tag="ctg39_35"
+                     /protein_end="150"
+                     /protein_start="120"
+                     /score="22.0"
+                     /tool="antismash"
+                     /translation="PDKVIGHIQIQGKNVTAGYYNNPETTADMFT"
+     CDS             34718..34945
+                     /locus_tag="ctg39_36"
+                     /transl_table=11
+                     /translation="MGHNDSFWIARRSGRELNKGDRTGRALMNRSVSGEGAPQRFQIHG
+                     LIGYHVHVTQALSVTCGVRAQSFHNRRRSR"
+     CDS             34991..35266
+                     /locus_tag="ctg39_37"
+                     /transl_table=11
+                     /translation="MFRIAADRNRYGNDSAEYAGPEQKNKVLRFVVVQLKYKLVAGTDT
+                     VSLQGMQIHKGIIKDLLVTVKPFLPISCNERDSMYMVLADVSYCLN"
+     CDS             35609..36292
+                     /gene_functions="regulatory (smcogs) SMCOG1008:response
+                     regulator (Score: 185.9; E-value: 1.3e-56)"
+                     /gene_kind="regulatory"
+                     /locus_tag="ctg39_38"
+                     /transl_table=11
+                     /translation="MKILVVEDDKTIATGLEYSLQQDQFDTALCHDVASAKKMLSEDID
+                     QFALCLFDLSLPDGSGYELCKMVKERQDIPVIFLTAIDDEVNVVMGLDMGADDYITKPF
+                     RVRELLSRIKSVLRRYHKPSQAKTIIDIGNVRINTLEGKVYKDRTEILLTALEYRLLLI
+                     FANHIGQVLTRNQLLEQIWDVAGEFVNDNTLTVYIKRLREKLEDEPQQPTLIKTIRGFG
+                     YKVGD"
+     PFAM_domain     35615..35950
+                     /aSDomain="Response_reg"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00072.23"
+                     /db_xref="GO:0000160"
+                     /description="Response regulator receiver domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_38_0047"
+                     /evalue="1.50E-22"
+                     /gene_ontologies="GO:0000160: phosphorelay signal
+                     transduction system"
+                     /label="ctg39_38"
+                     /locus_tag="ctg39_38"
+                     /protein_end="114"
+                     /protein_start="2"
+                     /score="79.8"
+                     /tool="antismash"
+                     /translation="ILVVEDDKTIATGLEYSLQQDQFDTALCHDVASAKKMLSEDIDQF
+                     ALCLFDLSLPDGSGYELCKMVKERQDIPVIFLTAIDDEVNVVMGLDMGADDYITKPFRV
+                     RELLSRIKS"
+     PFAM_domain     36053..36280
+                     /aSDomain="Trans_reg_C"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00486.27"
+                     /db_xref="GO:0000160"
+                     /db_xref="GO:0003677"
+                     /db_xref="GO:0006355"
+                     /description="Transcriptional regulatory protein, C
+                     terminal"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_38_0046"
+                     /evalue="2.70E-24"
+                     /gene_ontologies="GO:0000160: phosphorelay signal
+                     transduction system"
+                     /gene_ontologies="GO:0003677: DNA binding"
+                     /gene_ontologies="GO:0006355: regulation of transcription,
+                     DNA-templated"
+                     /label="ctg39_38"
+                     /locus_tag="ctg39_38"
+                     /protein_end="224"
+                     /protein_start="148"
+                     /score="84.9"
+                     /tool="antismash"
+                     /translation="TEILLTALEYRLLLIFANHIGQVLTRNQLLEQIWDVAGEFVNDNT
+                     LTVYIKRLREKLEDEPQQPTLIKTIRGFGYKV"
+     CDS             36293..37294
+                     /gene_functions="regulatory (smcogs) SMCOG1003:sensor
+                     histidine kinase (Score: 121.7; E-value: 7.7e-37)"
+                     /gene_kind="regulatory"
+                     /locus_tag="ctg39_39"
+                     /transl_table=11
+                     /translation="MLRNREIQLLLAVMGTISAAAIATAAFLSPASLALVVILSLLLMG
+                     SCLVFTRWRYRELEKLSVYLREISSGNDSLDVRDNQEGELSILKNDIYKVTLMLSEQRS
+                     LLQRDKMQLTDAISDISHQLKTPLTSMTVMADLLSSADLPPVKRMEFTHNIRIQLERID
+                     WLVSSLLKLSKIDAKTILFKKEPILVKQLIQKALEPVLIPMDIKEQTVTINGDDNVSFI
+                     GDFNWTCEAVINILKNGVEHTQEGGAIAISFTENALFTEIIIADNGKGIPKEDLPYIFK
+                     RFYRGKHAGEGSIGIGLAMAHSIIASQSGVIDVMSDGKNGTAFRIKIYKQVI"
+     PFAM_domain     36629..36823
+                     /aSDomain="HisKA"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF00512.24"
+                     /db_xref="GO:0000155"
+                     /db_xref="GO:0007165"
+                     /description="His Kinase A (phospho-acceptor) domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_39_0049"
+                     /evalue="4.90E-11"
+                     /gene_ontologies="GO:0000155: phosphorelay sensor kinase
+                     activity"
+                     /gene_ontologies="GO:0007165: signal transduction"
+                     /label="ctg39_39"
+                     /locus_tag="ctg39_39"
+                     /protein_end="177"
+                     /protein_start="112"
+                     /score="42.4"
+                     /tool="antismash"
+                     /translation="LTDAISDISHQLKTPLTSMTVMADLLSSADLPPVKRMEFTHNIRI
+                     QLERIDWLVSSLLKLSKIDAK"
+     PFAM_domain     36977..37276
+                     /aSDomain="HATPase_c"
+                     /aSTool="clusterhmmer"
+                     /database="31.0"
+                     /db_xref="PF02518.25"
+                     /description="Histidine kinase-, DNA gyrase B-, and
+                     HSP90-like ATPase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_ctg39_39_0048"
+                     /evalue="2.40E-15"
+                     /label="ctg39_39"
+                     /locus_tag="ctg39_39"
+                     /protein_end="328"
+                     /protein_start="228"
+                     /score="57.0"
+                     /tool="antismash"
+                     /translation="CEAVINILKNGVEHTQEGGAIAISFTENALFTEIIIADNGKGIPK
+                     EDLPYIFKRFYRGKHAGEGSIGIGLAMAHSIIASQSGVIDVMSDGKNGTAFRIKIY"
+     CDS             complement(37398..37727)
+                     /locus_tag="ctg39_40"
+                     /transl_table=11
+                     /translation="MEYIRQRHILFHRQDGNEIEKLINQADLSPPKDGQLRFVQGIHVC
+                     ILNEHFAASRPIHTPQHMQKCRFPRPRGPNNRDEFPFSHGKRYIIKCCDCRFAFPILFR
+                     QMVDS"
+     CDS             complement(37675..37806)
+                     /locus_tag="ctg39_41"
+                     /transl_table=11
+                     /translation="SNRGGIPPMQVENFFFFIIGFCLSFFYGVYSAASYSLPPSGRE"
+ORIGIN
+        1 ggaagttatt gcttcatggg tttgaatagc cgtgtccaaa tgctttttaa gaacatttct
+       61 aatttccggc gttgctgctt ctgttatggc aaccgccaaa tctttaactc cggatttagc
+      121 cgtaataagc atgtcagagg ccacgatttg atcggacatc ccgttcattt cagtaaggtt
+      181 tttcagcaag taattcatcg ttcattcatc cacctttctg agcaaaatcc atttattgtt
+      241 gtatgcgaga cagaatgttc ttatagtcgg ctatcgcttg agctgaattt tgaacgtcgg
+      301 tttccatcaa tttttttaac tgttcacagg aaaccaaatt gtacatggat gcagttttat
+      361 tcatacaagt gtttttgaaa ttcatgagct catggacttc caaaacctca tgggtggcca
+      421 gttgattatt caacagaaaa tcctcctatc tcgttcatgt aaatttagat acagtttttg
+      481 aatctttaag taatgtgctc taaagcaggg ctaatattca ccatatcgaa agcattgaat
+      541 aattatttgg gatggaaaaa atgctcgtcc gcagttatgc catttttacg cttaacatct
+      601 tcttgataga gcagctgctt aacgatgagg tatttatcct tgaatcatat aaaaaatgga
+      661 atttaggctg tcgcataaac aactcccttt agctgttaat acactgtttg taaacccata
+      721 aggaggttca aaatggcgaa tgttaaggta agtcctacat ttcgaagatt atgcaatcgt
+      781 tttgcagcga ttttgggagg ggagcatgaa attgatccgg ggcctgtctg tttcgtaagc
+      841 agagcaagaa atctgcgagc aactatttta ggcagacgaa caacttctcc tcttgtgcgg
+      901 tatcagttgt tttcgttcga atctttggat aaacagggtc gcgcactttg cctgggagaa
+      961 accgcagttt tccaaaatca agccaatcga ttgattcgaa atctgcagcg gaacggcata
+     1021 aaggtaacag cccttcacaa tcactggtta aatgataacc ctcgattaat gtatatccac
+     1081 tgggagtcca ttgacaatcc aatcgcgttt gcccaaaaaa cgaaacgttc catcgctttc
+     1141 ctaggctaaa caactaataa gcaactgttc tcttttatag gcacaaaagc ttatattcac
+     1201 tgtaaggatg actagaacaa ggggctgtca ctcagcccct tgttgtcatt ctccttccca
+     1261 ttccatgtat gcctgttgat tttttttgcg tattggtttt ttacacaatt gattcgcaat
+     1321 ggtatatccg atgagatacg ctgccgaaga agtatttcca tcgactgtaa aaggtacgat
+     1381 ggacgcatct tcaacaatca aattttgtac gccatgtact tcacctctac gattgacgac
+     1441 tcctccctta gataatgggg ccatacggag aaattcttgt tgatggtgat tatgatcgaa
+     1501 attatcttta ataaattgtt caagcctgtc atcattatca atgatatcga gcgtaggcga
+     1561 taggagttta taagaggaat caatccgtgc aagctcttga gcaatatttc ttatataaat
+     1621 tcgatagatt ctttttatag cctccatatc atctggatct gtgagaaagc cctcgtccgc
+     1681 cgtatggttt tttaaccgtt gtcccacatt gggattatca acgacgatag ggattcccgc
+     1741 ctttttcaac actttagcgg ggccaattcc agatagcatc aacaactgcg ggctattaat
+     1801 tcctgccgat ataattacct tcttgcgaga aaatgcacag acacatttac cgtccttcaa
+     1861 aaattcgact ccaatggcac gttttccgga aaagagaatg cggagagccg ttgtccggaa
+     1921 cattaccgta agtttgcggt tattaacacc ccgaccagtc ggcgtcataa tatccggaga
+     1981 taggaaggca gttgaagaac tttccctacg gccatcggat tgttgatata attgccaacg
+     2041 ggtaaatggc cctaacggag tatcgggatc attatagtca agaattgtgg gataccctgt
+     2101 agctcgctcg atcgcgattg tcagcttgct cgtacatatt gctctccatt aattgaggaa
+     2161 ccgccaccca agagacgccc tgtagtccac tcgaaggagc ggtcatcaat accttcttga
+     2221 ggaacgcctt ctccttgcca aaagtagttc ggaaagaagt tttcttcaag ttccggagca
+     2281 aaggtcgaat ccataatcgg tgcatcttta tcatgatttc cgcctgactc taacacaagt
+     2341 acagaggttt gacggtcgtc agtaagtgtc tttgcgataa cagctccagc cggacctgta
+     2401 cctacaacaa tgtaatcata cgttaaattc tttctcatta gtgatctccc tttaacgatc
+     2461 tgacttattt aggatattat gtcgttcctg caaatgtgcc tatctaagct aaggaaaatt
+     2521 gcaacgattt taggcattcg ccgtgctcta gtataaaaac acaacataga ctactgctat
+     2581 atagaaacag gtagaacgaa ccttcctatt caaaataagg gagagattga tcgcaatgga
+     2641 aatcccaatt tcagggttta tttatgagtc tgaagagaag aacaagcacc attcacataa
+     2701 attatatatt acatcttgga atggaaggcc tgttcatgta cacgattttt ccgggattac
+     2761 ctcggtagat attgggcatc gccatgaata tgccggaaca acagaacctg cgccaaatga
+     2821 cgtgcagcat actcatgagt actatgcaga aaccacattt aatgacggcc atacacatgt
+     2881 catcagcggt agaacaggat ccgctattcc ggttccacag ggaggccata ttcatttatt
+     2941 tcaaggagta acaaccgtaa acggacgcat tcctcatgct catcattata aaggtcaaac
+     3001 aggaattgag attaatcgaa gagctttttg aaacttacat ccctgttaaa gccactgcaa
+     3061 tgccaaaatg aattgctcgg ttatggggcg attcattttt tgaccaaggt gggacaagcc
+     3121 attctagaca tttagccatt ctagaaattt aaatcgaaac agccttaacg ttaacttgtt
+     3181 gacatcacct gctttcaccc ggaggggagt aagtaaccga gactatggca tcgctcgctc
+     3241 aatactactt tgtggctacg agtttcgttt ttattgttca ggttatgctt tcatccgaag
+     3301 ttcgttataa tggatacagt gcgttaggaa aggaatgtat tcatgaagaa agtcatcgta
+     3361 gttggagcag gaattcttgg agcatcaaca gcataccagc tagccaaatt gggggcagat
+     3421 gttcttattg tagaccgcaa cgatagtgga caggctacgg atgccgctgc gggcattatc
+     3481 tgcccatggc tgtcacagcg gcgcaatcag gcctggtacc ggttagccag ggaaggagca
+     3541 cgttattacc ctaagttgat tcaagaactt acaagcgagg gcgaaaccga tactggctat
+     3601 gccagggttg gagcgctttg tattcatgat gatgtagata agctaagaaa gatggaggag
+     3661 cgggcgtata gccgaaaaga agaagcacca gaagtcggca atattactcc gctaaatgaa
+     3721 acagagaccc gtaagcgatt cccgctgctg gcaagaggct atcattccgt tcatattagc
+     3781 ggcgccgccc gtgttgatgg acgagcgctg cgcgatgcgt tgctgcgatc ggcacagcgg
+     3841 aacggagctg ttatgatcca aggagacgcc gtgcttcagt ataaatcgaa acgggtgaca
+     3901 ggggtaatgg taggagatga aagctttgca tccgatattg ttatcgtatg tgcgggggca
+     3961 tgggccaatc cactatttaa gccattgagc cttcattttc aaataagcta ccaaaaggca
+     4021 cagatcatgc atctgcacgt tcccgatcaa caagataccg gctcctggcc gttaattatg
+     4081 ccgccaaccg atcaatacat gctcgcattc aatcagcaaa agatcgtaat cggtgccacc
+     4141 catgaaaatg aggtggaagg ctacgataca agagtaacag caggcggaat gcaggaagtt
+     4201 ctgaataagg gccttacatt ggcgcccgct ttagctaaca gtacggtaca agaggttaga
+     4261 gttggatttc gtccctttac accaggctac cttccggtaa ttggcgctgt gcctggttgg
+     4321 gagggacttt tgacggccaa tggactggga tcatccggtc tgacggcagg tccttatttg
+     4381 ggaagccagt tggcaagaat ggcactcaac atggagctgg atatcaatct tgatgattat
+     4441 gatattcgca aagcaatcag tgaaaatgaa atcaaatagt ttcatgtagt ccacatttaa
+     4501 aagaaacgcc gctagcttct caacttggga gcataacggc gtttttcact ttacatacgt
+     4561 cttgataggg cagatgctta atgaagaatc atccatacct atatcagaca atgatgactt
+     4621 tggaaaccgc atcgattgcg gtatcttgta attatattca aatattctcg atagccccat
+     4681 ctgatataat ggatattacg cttttcatgg attcgatagt ccgactcttt tgatgagtac
+     4741 ggaaaataaa tttataatgt ggggaacgca gagtttggaa tctaatcgct tatcattatt
+     4801 gagaaaccaa tgccaggagg agagcgaggc aatatatgga caagcctaaa atactgatcg
+     4861 tcgaagatga agaaaaaatt gcccgcgtgc tagagctgga gctagcgtat gaaggttatg
+     4921 aggttagcaa ggcattagac ggcctggaag ggttccgcat gtttcaggag cagtactggg
+     4981 atctggtact gctagatgta atgctgcccg gcattagcgg gatcgagctg ctacgtcgca
+     5041 tccgttccca tgacccgcat atcatggtcg tgatgctgag cgctaaggac tccgtagagg
+     5101 ataaagtatc gggcctagat ctcggagcca acgattatgt gacgaagcct ttccagatgg
+     5161 aggagctgtt ggcacgcata cgcgcctcgc tgcgcatgcg gcgtaagact ccggccgccg
+     5221 agatccagcc tgagtggatt acggtcgccg atctgagctt gagcgaacta acgcatgaag
+     5281 taaagcgcgg ggaagaccgg attgaactga cacctcgcga gttcgaccta ctcgcatatc
+     5341 tgatgaagca tgcccgacag gtattgagcc gggagcaatt attggatggc gtgtggggat
+     5401 atggctatta cggagatacg aatattgtgg atgtatatat tcgttacgtt cgccacaagg
+     5461 ttgacaagcc ctatcataca acgttgattc atactgtgcg cggcgtaggc tatgtactga
+     5521 gggatctggg atgaagctta gaaataaaat aaatctttac acagcggtat tgttcatcgt
+     5581 gctcatactg atcgtgaatg cagccattta ttatattttc agcaacatga ttttggatag
+     5641 cgaagcgaac agagtggcgg gtgaagcgca gcaggcgtta acgggaatca atcagacagg
+     5701 caactcaata ccgccggatg atctattgcg ggcctatgtg ccgcttcgcg gcattctcca
+     5761 gatcgtcaat gcggacggaa gccggggcgc ggcggttgcg ccgccagaac tgaaggagct
+     5821 tcgcgagttc cccgttgctt attatcggca ggaagagcgc agcattgtcg acattcaggg
+     5881 cattccgcat gtcttcgtgt cgcttccaat tgtctggcaa ggtggcgagg tagccaatct
+     5941 gcaggtcatg gaaagcctta agtccaccgc tgatatgctc catatcttgc gggtggtgct
+     6001 tattctggtg tccggggttg ccttccttcc tgtcctgatt tcatccaagc tgctaagcaa
+     6061 cttcattacc cggcctatct catcgatgat tgcaacaatg cgggatattc agcagagcgg
+     6121 gcgatttaag cggattccgc tgccgaagaa gtcaaaggac gagctctacc agatgggtat
+     6181 cacgtttaat cgtatgatgg atttgttgga ggtcaattac gagaagcagg gccaattcat
+     6241 ttccaatgca tcccatgagc tgaaaacacc gctcacaatt attgaatcct atgcttccct
+     6301 gttaaaaaga agggggaaag agcagcccga gttgtttgat gaatctgttg aggcgataca
+     6361 ttcggaagcc attcggatga aggatctgac ccagcaattg ctgctgctgg caaagcatga
+     6421 cgagatgtgg acggtcacag tggagaccat tgatctggga cagatgatcg aggagtggat
+     6481 tcgcgctttc cagaaggcct accagcgcga catctcgctg cagcgagaat cagacataat
+     6541 cgtggaaaca gatgttcaaa aatgcaaaca gctgttttat attgtgatgg ataatgctcg
+     6601 caaatatagc gaaggatcaa tcggaatcag tgtcacaaaa gctgggacaa aggcggttgt
+     6661 cgaggttagc gacagcggga tcggtatccc agcggattcg ttggacaaaa tttttgatcg
+     6721 gttctaccgg gtcgacaagg ctagaacaag agcaacgggc ggctttggcc tgggattatc
+     6781 gctggctaag gaaattgtcg aggttctgga ggccgatatt cacatcgaaa gcatggaagg
+     6841 ccgtggtacg aaagttcaaa tttcatttaa gcaggcacaa tgaaggggag tttgtgacac
+     6901 tgctgctatc ttaacgattt ctcgtggtgc tcatttattt ggagcaatct tcgagataat
+     6961 ccgcaaatag ggaggcacat aattgaaaaa agcatggcta ggcacggccg taattgcgtt
+     7021 ttttgccatt gtgatctggc agcttgttcg cctgctctcc tttgccgagc ctttatccgc
+     7081 cgtggaggct gccagcaagg tcaaaaatat gtacaaaggg gagatcgcgg gagtcgtcga
+     7141 gctctcaagc gcctaccggg ttacgatggt gctggatacg ggaacatatg tagttagtat
+     7201 tgaaaagaat aacggaaaaa ttaagggcat ggctaggaca aagaaaaccg cgcttaaacc
+     7261 ggaggccaag ccgcctgctg tgcagtcgga taaacagaag cctcccacgg cggcaaagcc
+     7321 ggagccgaaa aaacgaattt cagaggaaga agcgatggct attgcgctca agacagtgaa
+     7381 cgggaaggtc gatgacattg atctgatcca gtcaggcggc attgcttatt atcttatcga
+     7441 aatagatcag gaagacggcg cggatggaac cgttcagatc aatgcaataa ccggggaagt
+     7501 aaaatccgta acctgggatg attgagcccg gtaccgaatg ttggccgttt ctcatcgatt
+     7561 tctcatttat ctattcctaa atcctcattt tcgttgtcta tagtaagggt aacatctatt
+     7621 gaaggaggca acatagtatg aaacgcaaaa ttattgcagg cgttgcaagt ctgctattgg
+     7681 tcggaggcgc cgtaggtgcg gccgcagccg caggcacggc taacggttct atgaaggatc
+     7741 cgtcacacgg aagccagcaa ctgctgacat cgaaacaggc ggaggagatt gctcttcgac
+     7801 aagtaaatgg agacgtgcgc agcgtagagt tgaaaaaaga gaacggccgg atgttatttg
+     7861 aggtcgaaat cagaacggca ggcagtcagg atgacgacga agtaacattg gatgccgtgt
+     7921 ccggcaaagt gctcaaggtc gaacgggatg aagacaatga tgcgaatgtg cgcgagaatg
+     7981 tacgccgcca aacgcaaaat cgccaggctg ccatttcgaa ggagcaggca gtagccatcg
+     8041 ctcttcagga aacgccgggt aaggtcactg agatcgattc cgacaagaac gtttacgaaa
+     8101 ttgaaattcg caatggaaat cgcgaagttg aatacaagat tgataagtac acgggcaaaa
+     8161 ttgtggaaaa agaggcagat gacgccgacg agcatgagtg ggacaatgat taataatgat
+     8221 cagatgaaag aggggacaag ttccgctctt tgctatttcc ggaagattca atcacgtagc
+     8281 gtggtgcgag acctctttca atgaaaagcg ttgatatgaa ctggcatata gcaatattta
+     8341 tttgatgctt caactgacgc aatcgccaag tattgttcaa gaaatctcat tgaaaaggtc
+     8401 atcgtgtctc gcgcaccata acgccaatcg atgtattgca catagcacat cgattggcgt
+     8461 ttttttgggg gaataagcat gaatttaaac attctccgtc accaaaaaac atactgatgt
+     8521 tatatagaaa catgcttgaa ggggatattg atatccatag aacctcaatt tcaaggttta
+     8581 tttatgaatc cgaagagaag aacatgcatc atgcccatat attatatatt ccatcttgga
+     8641 atggacaacc cgttcacatt cacgatgatt ccgggattac cttggtagat gtcggccatc
+     8701 gccttaaata cgccggaaca acagtaaacg gacgcattca atcctcatat ttatccctta
+     8761 taaaggcaaa acaggaatgg agattaaacg aagatttcgt ccttcattat tcgatgaaga
+     8821 gctggatttg cagcaataat tccgatcgtg ccccatgtaa attcgttacc gctctgatcg
+     8881 gaaaccacac cgccagcttc ctgtactaaa agggatcccg ccatccagtt ataaaactca
+     8941 tcgccgaact cgtaatatcc atccatccgt ccgcaggcgg tgtaggcaag ctggagcgag
+     9001 atggaaccaa gcattcgtac ggcaaatgcc ctaggaatca tgcgagtcag accctttatc
+     9061 gttaattcgg tgacatcaac tgcttttgcc gggaaggaag gaggagttgt agagataatg
+     9121 gcttcgccca gctccttctt agcggcaacg cgaatgggct tgccattcaa aaatgcccct
+     9181 ccgcccgcga tcgcatgaaa taattcgtca tggctcggat cataaacaaa ggaaagcacc
+     9241 ggagccccat tccggattaa gcaaagagac atggcgtaag aatagatccc ttgcaaaaat
+     9301 tgcacggctc cgtcgattgc atcacaaatc cagtattcgc cttcaaattc ggctttctgc
+     9361 tgtttttgcg tctcaaactc cgaagcggac cattggatgt ctggatattt gtcagccagt
+     9421 tcatttctaa tctgattagc agcctgattg ttcgcgaatt cgaattgctt gaataactcg
+     9481 accgcagaat aggcacgctc tccgcgcttg agaatctcat acaaggcagc tcccgcgctt
+     9541 tttaataatt ctccgcagaa atgaatatca atggaggtca ttgtccacat tcctttcttt
+     9601 tcagggtcgt atttataaat actactaata agtcataatg atacatacta aaatgattat
+     9661 caaatgctgt caagcagttg attcttcact ttaaaaatag tagtatttat aaataccatt
+     9721 ataagaaaag ggtgtattca ttgattaatg agctgcgaaa aatcgggctt tccgagttgg
+     9781 aggcgaaatg ctatttggtg cttcatcaag agccgagaat ctctggctat gaagtagcca
+     9841 aaagggtatc cgtatcccga acaaatgtat atgcagcgct ccggtcgtta acggataaag
+     9901 gaatatgtcg tatgatcgaa tccgatcccg tcatgtatga tgccgtgcca atcgatcaat
+     9961 tagtgaagct gctgcaatcc gaatttgagc acacgagtca tttattgtta gagcaactat
+    10021 cactccctcc gcaatctcca ccatcttttt atagctggaa agggggaagt gcaatcgaga
+    10081 gcgcaattcg acggctcgct gccaacgcga ctaagagcat agtcgttgat gtatgggccg
+    10141 aagacattca ttgggtagaa aatgctctaa tcaaagcaga gcaaagggga gtagccgtaa
+    10201 ctttgatttc gatcggcgca gtgaatagca gtctaaagaa tgtgctcgtt cataaacgaa
+    10261 acgacgaatg gataaacgta gaatcaagaa agttttccat gctctgcgat aattcagcag
+    10321 cacttctcgg aagctttggt cagcaatttg cgccgtcgct gctggaaacc aaccatccct
+    10381 cgctcactga attacttcaa aatgccttct atcatgatat tgtgatggaa cgaatcgagc
+    10441 ttgactttaa ccgagaactg tcccagaaat atggagaaca ttatgagcaa atccttcgca
+    10501 tatacaaatc atatttttaa acgtcatcgt atgttaacgt agctgccctc atctgcgaag
+    10561 gcagcttttt cgcgtttaaa agtgccccgg caaaatacgt aacccaaaat attcttgtac
+    10621 gtataatgat aataattgtg aagtcatgca tattgaacaa tcttatcaaa gtcgagggaa
+    10681 gacatctgat gaatgaagca atcattgatc atgccaatgc agcgtatcag catgctgagg
+    10741 agaaatcagc acaatatttt gcagtactcc atgaacagtt aaagaagaag acttacatca
+    10801 ctagtttatc cgaagatatt cgattgtgga aaaagaacca ttttcctcgt cattcatggt
+    10861 tgtctatctt ttcaaagacc aagaaaaagc cgtctacgaa ggaatatcac cgatatattc
+    10921 aatggctgga tcagtcaggt aaattagaga attacttgca tcgtagtgtt tcttatatgt
+    10981 atatgagaga tctcggcaag actctggatt cgcctgatac acaggcaaaa atttcacgtt
+    11041 tcgttgaaga tatcaagcag cagctaacta aacctatccg taatcgtgaa gagattcagc
+    11101 cagagttgat gagcgcagct agattatatc gatgggctca gaaggaaggt attgaagaag
+    11161 aaattatatg ggtcatcaac aagcttgacg ctgtatcctc ccatattccg aaggaaatga
+    11221 atgcagaaca tgcccagcgt aagctgatta aaatcataat cggggttgtc cttcatgtga
+    11281 aggacaatat ggacgacaac actccagcac tagagcgttc caagcaactc ggcgaagcga
+    11341 tcagactggg atacagctat ggactgacct atccgtacat tgacgatctt ctagattctg
+    11401 gagcattaac taccgaagaa caagaacaat actctaacat gattcgagaa gcgctgctta
+    11461 caggagtggt gccggatatc ggggaatggc aagggaagca caacgaaatc atttatttta
+    11521 ttcattccga actgcgggag gcattcaaat atattaagga atatcaaagt cctctgacgg
+    11581 aatcccattt ttttgagcaa tcctatgtgt ttttttgcgc ccagaacata gatcgtgtca
+    11641 agaatctagc aaatgcaaat tatacgaatg aagagcttta tatacccgtc atattaaaat
+    11701 catcatcttc acgcttgatc gtccgctctg ttattcgtgc gcctgaggat gcaggatttg
+    11761 aacagcgcac cttttattat ggaatttata atcaactggc ggatgatttt gcagatatgc
+    11821 tcgatgactt gcaagaggga gcggtaacgc cctataccta ttatgtaaag taccgtcaac
+    11881 aacgaccgga tctcattaac ccatttgaat tatactggac agttatctcc cacatcattc
+    11941 attatgttca tcactctgac accgctacgc gtgaggtaat attggatcgg gcaatcaata
+    12001 gcttgaagcg ctgcaaggag cgtgtcggtg ccgcgaagta tgaagaaatc atgaatattt
+    12061 tcgcagttgg agattcagcc tttcatctac ttattcaaca aatggtgcaa caggcagatg
+    12121 acgtggattt cttcgacaag ctgcttcgag atcaactcgt tcttcagctt gcgaataacc
+    12181 ggaaagaaaa ggaacatttc caggctttga ttgcaacgat tcggaaagag attgacagca
+    12241 tactgcactt gtccaagcct agctcgcttc cgatagagga tccgctattt gatgcggcca
+    12301 attacagtct caatggagat ggaaaacgaa tacgtccgat attgacttgg gtaatgggcg
+    12361 tgaatgagta tgggctgcag ccgacagcac tcgtgcccct gctaagatca ttggaattta
+    12421 tgcatacggc ttccttgatc tttgatgatc ttccgtcaca ggacaatgca gctacacgaa
+    12481 gaggaagagc aaccttgcac tgtgtatatg acagcgccac agcggagctt accgctctat
+    12541 tgttaattca aaaggctatt caggaacaat catccctaga taactttgat gctgcgaccg
+    12601 tcctgaagct aattcagtat tcggcacgca aagcagaaga attatgcagg ggccaatcca
+    12661 tggatctgca atcaaaaggc atgcggctga ccttagagca aatgaatgcg atttgctact
+    12721 ataagacagg tgttgccttc gaagcatccc tagttatgcc tgctattctt gccaaggctc
+    12781 cagaaggcga ggttgccgta ttgaagaaat ttgcctatca tgcaggcatt gcttttcaaa
+    12841 ttaaagatga tttgctcgat atagaagggg atatgaacgt gcttgggaaa ccggttggac
+    12901 aggatatgga gaacaacaac tcgaattttg tatccatcct aggtgcaaat gaggcaagaa
+    12961 agatgatgtg ggagcactac tgtctggccg cggaagcgtt gcatgaattg ccgcgaaata
+    13021 ttgctttcct gaagcatctg ttacattatc tcgtaaatcg attacgctaa taaagggtat
+    13081 ccccagaatc tatctaatcc tatgtaaatg ataagaatct ggggaactat ttgttttacc
+    13141 acatgaaata agttatatga tttcgattat tcttcttatc attgcgcact cgcaaccttc
+    13201 tcgacatcag aagctttcac gaaggcgaag cggtggttga aatagattcg gtagaacatt
+    13261 tctttgccct taatgtgctt attggttgca taagggtctt tcgtgaatac tggggcgtcg
+    13321 taataatcgc cattgacctt atcaacggca acataggatt gcccctgggc aatcgagtat
+    13381 tgcagcggtg ccagctcatt cggcttcata tcagcaggat aagccgctgc ttccgggtag
+    13441 gccgcaccat agaccggaat agaagccgcg cctgcttttg gagtgattag ctctcctatg
+    13501 cccgcaactg cattgcttcc tgacgggtta tagaaccatg ccttctgtcc gccgtaccag
+    13561 attgcagtcc aatttccaag ctcgcctgcg aacgagaagg tttgccctgt cgttgcttta
+    13621 gcgcctatgc tgagtccgtc tttcttgtct tgaacggcaa gggcagggtc atcaaggaga
+    13681 tcagcgtcaa atttaggctc cttgtataaa taaacgaagt tcgtcggctg aagaggcgca
+    13741 tccttgacta atggcaaatt actcttaaaa ttaggcttga ttgttacgat gtccttgagg
+    13801 cgatgcacgg tgccaagcgg tgctccaacc agctccatgt agtgttccca atcccagaat
+    13861 gggccaggat cctgatgcat tgccgatgtt cgcttcggag taagccccgg tatttcattg
+    13921 tgaccaataa tatgagcgcg atcaagcgga atatcatatt tttcgcctaa ataatgaacg
+    13981 agtgcggcag aagaacggta cagcctttca gtaaaccagg tcgctccctc catcgcatat
+    14041 ccttcatgct caatgccaat ggaatgcata ttgaagtagt agttgccagc atgccatggg
+    14101 atatctttgt tgttgaccat ttgtgtaaca tcgccatcga aggaacgaac aacataatga
+    14161 gcggcgacac tctttttggg atttgcaaat atacctattg tatcacggta cgtttcttcg
+    14221 gtatcatgaa tgacaatata tcggatagca ggtccgaatt taggacgatc tgctagatcg
+    14281 tagttggaat agtctgatgg gtcaatcccg atctgctgat aggctgcagg aatagatctg
+    14341 catggaagaa ggcgagggca gtccgcattt ttcgttatcg ttgaacgcag gtgcagggtt
+    14401 tgaatcgttt caacgttggg cttgacattt ctggctggca tccgaagcga ttgtccttct
+    14461 ggcgtctttc gcgaaagccc ttgctgaatt gaatggtaga cttgatccgc aaaatcctga
+    14521 gcgtaataca attcttcaga gccgctgtat ttggcaatag caccatacca atcggaatcc
+    14581 gatacaggca gtttgcctgc gatgtccttc gcatactttg ccagcagagc agctccgcct
+    14641 cgaatgttct ctacaggatc cttcttcaga aagattggat ttatcttcag gagttgagct
+    14701 gctttaggga gagtatgatg gctcgaatcg tcaaacgatt ctagtgtact cccttggtca
+    14761 gcggttcgat tctgttcttc tggctgctgc ttcggtacat cagtcaaatg cataatgccg
+    14821 aacccacccg atgtgcttgg ctcgccatta tggtgctccc accgcgtaag gttataggag
+    14881 actgacatca aaatatccac cggtacaccg aattccttag ccgcagattc gaaggcttgt
+    14941 tgcagcgaat tcgacatgtc ttgctccgca tagacagaag gtacagcatt gaaaggaaca
+    15001 ggtagtgcag gcgtgaatcc tgcggtcgcc aacgaggcga ctgcgagtgt aagcgacagc
+    15061 tttctccatt ggattgtgtg aagtagtttc aattaatccc ctcccataac ataatcatca
+    15121 taaaactgtg acaccgcttt caaaaaacga tgggcatccg catatcgatt ttccttctat
+    15181 atcaccacca ttccatataa aggaattgat aactattata ttgtctttca attaaaattt
+    15241 tcaatatatt tttaattcac gaaatatttt ttcattgcat gcttaatagt caacatcaca
+    15301 ctaatccgtt atacggaggc agaagtcaag tagatcgata gtgtgcatag tttatatata
+    15361 cactaaatac tatattgaca ccaatcgaaa taatgtatat attgtgtatg tacactagat
+    15421 attataaaga caagagcatc gaggtgagaa atcctgaaaa ttattatttc caacgcatca
+    15481 aacgatccga tttacatcca aatattgaac caaatcaggc aaagcattct gagcggagag
+    15541 ctacgtgctg gggacagtct tccttcgatt aggcaactgg ccaaggattt gcaagtcagc
+    15601 gttatcacaa ccaaacgtgt atatgaagag ctggagaagg agaagttaat cgactcagtt
+    15661 gtaggcaagg gatccttcgt atcaggggcc aataaagatt tcattcggga gcagcgtatg
+    15721 aaacaattag aagaaaaaat gatagagatc attcgtgaaa gcaaggaatt aagcatgagc
+    15781 caacaagatg taattgatca tataaagcta ttgttcgagg aggaacacac accatgaatg
+    15841 caatcgagat atgtaattta tcgaaatcat accctcattt caccgttgat cagatatctt
+    15901 tggatgtgaa acagggctac attaccggtc tgattggtcc caatggtgta gggaagagca
+    15961 ccttgatcaa gatgatgctt ggcatgattc gacctgattc cggaagcgta aagatactcg
+    16021 gctgtaagat gcctaggcaa gaaatagaaa tcaagcagcg catcggcatc gtgtcggatg
+    16081 attgcttcta ttacgaacat cttacgattc atgacatgaa gaaaatgatc gcaccttttt
+    16141 ataaaaaatg gaacgaacag aagtttaaca gctatctaga gcagttcgaa ctgtccccga
+    16201 aaaagaaaat tgaacagtta tccaagggga tgaaggtgaa gtgttcccta gcttttgcgt
+    16261 tatcgcatga tgccgaactc ctcatcatgg atgagccaac ctctggactt gatcctatat
+    16321 tccgcagaga gatgctcgat ctgcttgcag agatgatgca gaatgagaga aattcgatta
+    16381 ttttctccac ccacatcaca accgatctgg atcggattgc cgactacatt gctttcatta
+    16441 atcgaggaaa actcgtattt aatgaagcga aagatacggt attcgagaga tacgccattg
+    16501 taaaaggcga cctagagctt ctcgattccg atattcgcaa taaattcatc gggattcgtg
+    16561 agacatctgt tggctttgaa ggattagtag ataacagaac ggaggccgag catttattcg
+    16621 gaaattatgc cctactagat aagccaacct tagaagacat catgtatttc accgccaagg
+    16681 gaggatgcgt acatgcttaa cttgcttcgg aaagatttca tcgctttgaa aagctcactg
+    16741 tggacaactc tcatgtatct tgttgtattc agtgttgttt ttatacctaa gcattcatca
+    16801 tcaatccacc ttgtgggtat ctatacggct ttcggtacac tcagtctcgc tacgatgatc
+    16861 gacatcaaaa accataacca taatttcctg gttacattgc cggttagccg caagcaaatc
+    16921 atcaaagcga aatacattac ggccattata tgtacacttt ttggggttat tgcttcttat
+    16981 agcattcatt cgcttgttca aatgacatac ccagggctta acaagcccga cttaacggtc
+    17041 atggatatac taggaccagc tgccatcgta attgccatga ctgctattta tttgccgctt
+    17101 ttttacacgc tgagcaaaaa aggaacgtct attatcaatg gtgttttctt cttaatcctt
+    17161 atctttatag cgcagccgac agcattgatg atgaatatga tccacgataa tggtttacaa
+    17221 agtaatccaa cactatacct tattctgact ggcattttgc tgttgttcat tgcttcctac
+    17281 ttcttaactg cagctatgtt cacgagaaaa gacttataag agactttgct gttgcatcat
+    17341 caaacgatat tcgaaaaggg gaaataggac agaatgcata ctcaaaaagg tcgtcccagt
+    17401 cgaataaagg gcgtcttttc aggaaaataa atctactcct gttcgtaatg aaaggactga
+    17461 aacgtaatgc acgcgagaga aaatcaaact aggaaatggt tgggtttgtt gctcgccgga
+    17521 tgggcaacag tagttgctgc tctgtttcta gcttcatctt ccggtgatgt tactttacag
+    17581 ttgttcggtc catcaatgca tgcccaatat gtggtcaagg gtcttgtaat gagcgggctt
+    17641 gttgttccta ttattttgta tttatatcag tatgtctatc ggatgactgg tatgaaaccc
+    17701 cagacgccgg tatatgcctg gagaagggga tatcacttta taactggagg tctcttggca
+    17761 attgcattgg ctgcattgag tcttattatt gccagtgctc aagggtggat tgtctttgaa
+    17821 aaatggcagg cccccgatca gtggtttgtt gcgctgctca ttaatgcatt atatgcattt
+    17881 ttatatgaag ctttgccaga agaactaggg ctgcgagggt tcctttatga tgtcttgcgt
+    17941 catcgattcc cagcttggct gtccgtatta tttcaaacct tactatttgt gtctgttacg
+    18001 acagcggttg ccttaataca agcgttcatt gggcttgcac ccggagtttc gcttgacatc
+    18061 ttttacatcg taatcatttt ttgttttgga ataggcttgc agttgctccg tttatggacc
+    18121 ggaagtctct gggcgtcaat tggttttcac cttacatact tagaaattat gcgatttgtc
+    18181 tttctcccag atgcatatcg cgtaccacca atcttaacct accaagaatc agaacctgga
+    18241 ctcggcgctc tattcgctat cgccacgctg caattcggga gcattatcat atcgctcgtt
+    18301 atacgaagta cgattcatat catacggaaa aaacatatca ctcgaacagg tgaattgagc
+    18361 aaatgaaatt tatgatatgt ctatacctga tttacatgat taattagtat tcaaatcaaa
+    18421 tggttagatt gcatatacaa aaatcagtac agttgaagag agcgaactac gctctcttca
+    18481 tttctttctg ggacttacat tccttatttt ccaaggtgaa aaaacggatt cccttgcaaa
+    18541 ttcaaatcga atggcaacgc ctttttctga caagttcttc ttttttatga gaacaggtag
+    18601 ttctaatact gcagttaata gatccctgtt gtctgtatcg ggagattctt ttcttttcat
+    18661 catccgatat gtcgttccgc tctccatctc ctgtagaaag tagtttaccg tttcagaatg
+    18721 cgcaccttca gacactgctg taaggaggtt aaaatcacgt tgagacaatg cttcaataaa
+    18781 tacttccgag agcctctcgg gcggcaagct acgtaaaaaa tcctctattt tcccagcagc
+    18841 cgtgtatacc atcacctgat gcaataagtc tggatgaaag gatcgatgcg tactgctgcc
+    18901 taaaaaatgt acgcagaagt gtccagaaaa accattgtct ggaatcccgt cgccgccatg
+    18961 aggcatccca ttcatagaag cagcaatttt cttattgtca tctgtaacga ctactattgc
+    19021 tttccgattc cagctccaat gatcatcata cacctgcttc attgtcttcg tgtcctcttt
+    19081 ggttagcggc tgcacatcgg catgcctgct tcccgcacga cgctggacac ggaatttcaa
+    19141 ccctttctcc atatcaataa tcgagaacat gctttttctc ggaagaagtg cttttgcttc
+    19201 attccaaggg ataatcgtcc cataatgacg ttctcttaat gaatcagcat gtgccagtaa
+    19261 ctgcttcgct gctttggaag taaggataag acgtgttgat tctgcttcat tccataggac
+    19321 accagatcgc tccatacgga aatttcttgt cctattattt tctgtgatcg ttacataaat
+    19381 atcggagtat atagggcgat gttctgtttt ttcttccatg ctatcctgcc ataaacgaat
+    19441 ggcttcctta cttttcaaaa ccattttatg ttcatatgtt gcggaggggc ttgtccttac
+    19501 acttatgatc atttctgtag atggcgcctt gtagtcagca cggacgatca tgctgctatc
+    19561 cgaaaaatag gtaaggagga gaaggaatat catggagcgg gtcacgattg agatcatttt
+    19621 caagcctcca aataactgat gtttgtgaaa attaatcttt ctgggtcttc atcctgaata
+    19681 actagaaatt ggatgatgca tgtgtagaat tcttcttatt taggattttt attcaaccat
+    19741 cctttatata cagtggcacg gcgtatattt taataaaaaa atgataaact gagcgatcac
+    19801 atatacacct cagcctattc aatactattg aaaagttcaa caagggcgtg aagtacctaa
+    19861 agtaaattaa aaagtcgatt ccttatcatc gggtcgggaa acgacttttc ctttcttcca
+    19921 ctgttatagg cgataaacca acgggataca aaggggagtc tgctgaaaaa aatttcagca
+    19981 gactccacat gttccagcat tcatgtttta cttgcgtaaa tagtttcggt attgacgcat
+    20041 tcgatttctt ttctaattgt cgacaataac tgctctggat gagcgtgcaa gaaaaagtgt
+    20101 cctcccggga gcagcttgct tgaaaaatcg gcgttggtca agatccgcca ggatgtcagc
+    20161 gattgtttgg acagaaattc gtcgtcttgt ccgcctaatg caacgatggg acaaggtacg
+    20221 gtgcctcgtg tatattcata agtttcgcaa accgaaaagt cggccctcag ggaaggggac
+    20281 aaaagatcca gcaactcctc gtcatcaatc agctcttctg gcattccccc gttcagacga
+    20341 agccgcttac ggaattcttc ttcgggcaaa tcatgaatgg gcgataccgg actttgtaca
+    20401 aacggagcat tcaatcccgc gacaataagc ttgagcggag gacgattcaa gctcctcgat
+    20461 agtaagatcg acaattcata tgccaataag gctcccatac tgtaaccaaa cagaatatac
+    20521 ggtttatcca ataaaggcct catcgcatgc gagactgctt ccaacagcga cggcatgctt
+    20581 gtgtgggcag gttcgcgcag tctcgcgcct ctgcccggat actgaactgc acaaacctca
+    20641 gcgaatgctg gcacatattc atgccatgat cggaaaatgg acgcgtttcc tccagcataa
+    20701 ggcaaacaaa acagccttat tgcggcttgc ggattctcct ttttgcgaac gaaccatttg
+    20761 ctacttgtat caaacgcgct tgcatcgttc atcttcagct cgtttacaga tgtatggcat
+    20821 tttgattgct ggcataatcc aatcaaggtt cgaagctctc cttcgaacct tcgagctaga
+    20881 ttttcgatcg tttgcttatg gtggacattt tcactgtagg acaagcttat gtgcaggcag
+    20941 cctgacgtca ccattgccgc cacgtcaata tagtgaaccc gttcggaatc tggcgcaata
+    21001 tcctgtcctg ccgtatccgc aaccagcgtg aataaagctt cctctctctt gctcctttca
+    21061 acattgaatt gccccaaata attaaagctc atcattggtc gtggaagctt gcgaagctga
+    21121 ttcgaaatac cgtcattttc ggtcatatag cgcagtaagc catagccgat tccgcgatga
+    21181 ggaattcgat gaagccgctc ctttaccgcc tgaatatccg cgtttatatc tgcgctttct
+    21241 ttcacttcga gcatgaatgg atacatgttc gtaaaccaac ctactgtacg agagatatca
+    21301 atgtccgtga ctaattcttc tctaccatgc ccctccatat ggataaacaa ctttctttct
+    21361 cccgaccatc cagagacagc gcggccgagc gcagccaaca aaatagcgtc aatttgcgcg
+    21421 ccgaatgctg atggagcctc cttcaacaga atccgtgttt catcagaaga caaatttgat
+    21481 accgcaactg ccatagatgc tgtcgtattt gctccgtctg ggcaatcaag cggaattagg
+    21541 ggaagggggg agttgacttg atgtaaccag tattccagct ctgcccgcag ttgatccgtg
+    21601 tcggcaaaag ctgcaaggct gcgtgcccaa tctcgatatg aagcggtttt cgccggcaag
+    21661 gatacggatt cgccggctat taattgctga cagctcgtgt ataaatcatc cagcaaaatg
+    21721 cgccatgaaa caccatctat cgccagatga tggataatca atgccagttt tcccgcttgt
+    21781 ccggcgccac agtcaaaata gatggcccgc agcagcatgc cttcgcttaa atcgaagcag
+    21841 gtttgagcct ctgaaatcgc ggctgcaaaa gcatctgcct gtaggctcgc aggctgattg
+    21901 caaagatcga tgcgcttcag aggcgatacg tccgtaaaag cggcatatgc ctgttcccaa
+    21961 cccgatcggc ccattgtaaa tcggaggcgc agcgcatcat ggtgagccac tacatgggcg
+    22021 agcgctctct gcaggacttc atagcttatt tgggaattca cggacaaaat cagggactga
+    22081 ttgaaatgct cgggaacgga catctcctcg aataaccagc gctgaatcgg tgtaagcggc
+    22141 agcgagcccg ccacttctcg ctgcccgcaa tcgcgcggat cgggcgactt cagtgcttcc
+    22201 aatacgggag ccagctccgc gatcgattga tattgaaaaa gatatttagg cctcatttcg
+    22261 agtcccactt gacgtacttt gcctgcaatt tgagtgctta aaatggagtc gccgcccaaa
+    22321 ctgaaataat tatcatggat gctgataggt tcaataccga gcacctgcga ccaaatgtca
+    22381 gccaactttt tttcggtccg cgttcgggga ggtacatatt cctctttgtc tgtgaaattc
+    22441 ggcgacggca acgcattgcg atccacttta ccattaggcg tcatagggag agcctccata
+    22501 acgacgaaag ccgcaggaac catatatttt ggaagccggg tctgcacatg cagccgaagc
+    22561 tcgtttaaat ccaatccgtg agtggtattg gctgacggga tcacgtacgc aatcagccgt
+    22621 ttttcctctg gttgatgctc ctttaccgca acgatcgcct gctcaacggc cgggtggagc
+    22681 gtaagtgccg cctcgatttc gccaggttca atgcgatatc ctcttatttt tatctgatcg
+    22741 tcggcgcgac ccataaattc aatcgagccg tctggcaaaa aacgggcaag atcgccagtt
+    22801 cgatacattc gttcccctgg aagagaaggg gcgtacccga actgctgggc cgtaagttcg
+    22861 ggccttcgca gataaccgcg ggccagaccg tggcctgcaa tgtataattc gccgacaacg
+    22921 ccgacaggaa cgggatggtg ctgccgatcc aacaaataaa ttctcatatt tgcgatcggg
+    22981 cggccaatag tcggtgctgt aagctccgcg gaagacctgg attttgcagg cacttggcat
+    23041 gatgtggtga caacggttcc ttcgcttggt ccgtaatgat tgaacaggag aaacggcaaa
+    23101 gtttctggcg gaaaataacg cagtctatcc cccccggtaa gcatacatcg cagcgagcac
+    23161 gcgtcaggcc agttcaaaga gacaaccgcc tcagccagcg gcgtgggtaa aaagctgacg
+    23221 gtaatgcgct cattcacgag ccagtcacgg aggcgttccg gatccaagcg ggtttcctcg
+    23281 tccggaatat gaatagaggc gccgctggcc aaatagggcc acagctccca gacagaagcg
+    23341 tcaaaagcgg gaccggccag cattgtcgcc cgatcgctgc tggataagcg atacgcgctc
+    23401 tgatgccaag acactaaatt aagcaagctg cgatgttcga tttcgactcc cttagggcga
+    23461 cccgtcgaac cggaagtgta aacgacatag gccaaattgc cgggggcagc accgctgtcg
+    23521 ggagccaatt gatcgtcatc ttgcggaatg atgccgaatc cgtccaacag aagaacggtc
+    23581 aaattcgtgt gccgtacccg ctctgcatgc cgctcttgag tcaacagtac atgaatttgg
+    23641 gcatcttcga tcatataagc gatccgttcg tcagggtaag ccggatcgat tggtacatag
+    23701 gccccgccgg atttcaatat tgcgagcaat ccgatcattt gctcggctga acggtcggcc
+    23761 aacaatccta ccagtacttc cggaccgatg cccagccgct gcagatggcg ggccatccgg
+    23821 ttcgcgcgaa tgttgacatc ccgataggtg aactgctcgg cgccggatgt caccgcaatc
+    23881 gcattcggga ataaggaagc ttgtttctct acaatttcat ggatgcacat atcgctcgca
+    23941 taagcggctt ctgtccgatt ccatgtcgat aacagaagct gccgctcgca ttcgcccata
+    24001 atctccaggc tgcttacgga caagtcggga ttgagcacga tgctttccaa tagatgttga
+    24061 aaatgctcca gcatcctctc tatggtctgc gaatcaaaaa gatccgtgtt gtactccagt
+    24121 tcggcaatga gtccttgatc cctgatatgg cttatcgtca aggagagatc atatttcgac
+    24181 gtcttatcga cgatcggaaa tagctttatc tgcagcccgt ccgattgcac catatgctga
+    24241 aacgaatcgt cattcatcgc gaacataact tggaataacg gactatggct cgtttcgcga
+    24301 tcgggttgca gcgcctgcac cagttgatcg aagggaagat cctgatgctc atatgcgccc
+    24361 agcacctgtt tcttagtttg ctgcatcagt tcgcggaatg tcgggttact ggaaagatcg
+    24421 cttctgatta cgagcgtatt tacgaaaaag ccaatcattc cttctatttc cgacattccg
+    24481 cgattggcta ttggagtgcc gatgcaaaag tcgtgctgtc ccgaatagcg ataaagcaaa
+    24541 gcttgaaaag ctgccaacaa tgtcataaac aatgttgagc cctcccgacg gctcaattgc
+    24601 aggagcggct gcactacggc ttccaatatg cacaatttag cggcatcgcc ccggaacgtt
+    24661 tgcgtagcgg atcggggacg atccgtgggc agctctaatg ccgaaggagc atgatgcagg
+    24721 gtcttcaacc aatattgcaa ttgcttatcc aattcttctt ccgtcaacca attgcgctgc
+    24781 caaatcgcat aatccgcata ctggaaggga atctcgggca gaggagacgt ctttccctgc
+    24841 gagtagcagg aataaagcgt tagcagttcc cgttgaaata cacccagtga ccaaccgtcg
+    24901 aacacgatgt gatggaaggc aaacaggaga aaattctccc atttgccggc tttgatgagc
+    24961 aagccccggc acggaggccc gtgctccaag tcgaacggcc tgaaagcctc ctcatcgatc
+    25021 atgcggcgag cttcccggta tttgtccacg gctcggtcat ctgcatacag atcgcattct
+    25081 ctcattggtt gaacggcgtc gatcggttca atgatttgta ccggtgcatt ttccatcgct
+    25141 gcaaagcgcg ttctcaacga ttcgtggcgt cggatgactt cgatccatgc ccgctgtaag
+    25201 gccggtatgt ccaactcccc gataaattcg aacgctaacg gaatatgata atgattcatg
+    25261 cccggttcaa gctgataaag cagccataat ctttgttgag caaatgacat aacggatccc
+    25321 gccaggttcc ttgactgcgg ttttatgggc ggtttacgag gtgttttgtc cttggcgagc
+    25381 cggtctgcca acactctttg ctgctcggga gtcaacgagg ctaaacgatc ccgcaaatcc
+    25441 gtcataccca agcatcctcc ttatgaggca gttcacgcat aacagcttcc cgttcttctt
+    25501 cgggcaagtt ttccagctca gtcagcagtt cggacaggag aaccggattc aaatccatcc
+    25561 ccgttattcc catgtcttca agcttggagg ttaacccagc aacagtaggc gcatcgaaca
+    25621 gggcatacaa agggagctct gtctggaata cttcccgaat gcgggagaga agtcgggtag
+    25681 cgagcaaaga gtggcctcca agctcgaaaa agttatcttc cactcccact tcttttattc
+    25741 cgagcacttc ttcccagatc gcggccattt tcatttcagc cggattgcgc ggcgccacat
+    25801 aggtcggctg cagatccgtt ctttcgtaac caggctgcgg aagcgaatcg cgatcgattt
+    25861 taccgttatg ggtaagaggc attgattgca gcctcataaa gagagaaggg atcatgaaag
+    25921 caggcagcct gctttcaagg tgctcccgca gcgctggcac gatatcgccc gattgatccg
+    25981 tttctacata agcaatcagc cgcttgtctc catgcggatc atcgaccgca ataacgacag
+    26041 cttcccttac ggacgggtgt accttcagag ctgcttcgat ttctccagat tcgatgcgaa
+    26101 atcctcgtat ttttacctga tcatccgcac gccccatata ttcgagttca ccattatggc
+    26161 gtatgcgtgc cagatcgccg cttttgtaca tgcgcgcatc aggatcattg gaaaacggat
+    26221 cgagaacgaa gcgctcccta ttcaattctg cccggttcaa ataccctgta gcgactccag
+    26281 ctccccctac gtacatttcg ccaggcacgc ccggaggtac aggctgcaaa tggcggttaa
+    26341 gcacgtacac cttcatgtcc ggaagcggaa ttccgattaa gcttcccgtg tctggcccga
+    26401 tatcatcggc tgtaattcgg cggtaggtaa catgtaccgt cgtttccgtg atgccgtaca
+    26461 tattgataaa ttggggtgaa cgatcgccgt gacgagcgaa ccaaggcttt aatgattgta
+    26521 aatccagcgc ttctccgcca aaaataatat aacgcaggct taatttggac gagtcttgcg
+    26581 aatcctcgta ttgagcgaat ggccgaaatg ccgacggtgt ctggttgagg atggtaacat
+    26641 tgtgctgttc cagcaagtga tataaggcag ccggcgagcg gctcgtcaga tgcggcacga
+    26701 ccaccaaccg tccgccgaag aaccaggcgc cccacatttc ccaaaccgaa aagtcgaaag
+    26761 cataggagtg aaacaaggtc caaacatcct cttcatgaaa accgaaatcg ggttcggtgg
+    26821 acgtaaacaa tcgaacgacg ttctcatgcg aaatcattac gccctttggc ttcccggtgg
+    26881 aaccagaggt gtaaatcacg taagcaagac tggtggaaga cagtttcgct ttcaaatctt
+    26941 cgccggataa tttttctatc gttttccgct cttcatccaa gcacaccgtt gcgaggccat
+    27001 gctgcggcaa ggagcgcaat agatgagact gggtaaggag aacggccggc gctgcgtctt
+    27061 ccatcataaa gtggatgcgt tccgcagggt atgcggggtc aattggcaca taagcggcgc
+    27121 ccgctttgag cacgccgagg atgccaacga gcatgtccag agaacgctcg actaatattg
+    27181 ctgccagcac gccaggccct gcaccgagcg tacgcaaatg acgcgcgagc cgattggccc
+    27241 tttcatttaa ttctccgtag gttagctgct gttgatcata tacggcggca acagcattgg
+    27301 gcctatgccg agcctgggtc tcgaacactt catgcaggca gcgatgatcg cgcggaagct
+    27361 ccgacggttc tccgacaaaa agcaactgtt cccgatctgc ttcgttaagg agaggaacca
+    27421 gcgcgattgg cgcattttcg gtggacgatt caataatggc ttgcaatata ttttcgtaat
+    27481 aggttaaaaa acgttcgatc gtatcttttt ggaacagatt cggatcatac gtcagatcca
+    27541 aaagaatatt tcggttgaat tccatgacgt tgagactgag ttcatatttc gatgccgtaa
+    27601 tgggagtagg gatgatatcg acgacaatat cgccagcctc cgagatattg actcttcgtt
+    27661 catagttaaa aacgacttca agaggtgcta gccgatgcga ggcatcggga ttccggaata
+    27721 cgctgctgaa tgaaaattcg ccgtgctcct gggcctccaa aattgaagcc ttcacctgac
+    27781 ttagcaaacg cgcaaaatca gaatgttcat ccaattcgat ggatatcggc aataatgtga
+    27841 tggcatatcc aacatagctg gatccgccag acagagctcg ctgggcataa ggtaccccaa
+    27901 cggtcagatc cgtttgattt gtcaaacgat tgagaagcaa agcaaaggcg cttaaaaacg
+    27961 ttacgaaagg agtgaccttg ttgcgctgcg aaaagcggtt cagccgatcg gcaagcgcat
+    28021 gatcgaccat atgccggaca atggcgccac tatagctttt tttatgcggc cgccttctat
+    28081 caagcggcaa atccaagggc gctttgctac ctattttgtt caaccaatac aggttattgg
+    28141 ctcgacgctc ctcgctgcat tccaactctt ttttccattc caagtaactt cttaattgta
+    28201 aaggctcaga caaatgaacg agcttgcctt tcaacaatga ggaataggcg gcgaacattt
+    28261 cttcaagaat aatgccaata gagtatccgt ccacgatgac gtgacttgcg gtaaatacga
+    28321 aataatgcca ttcgggcgtc aattttagca gcgtgcagcg atacatgctt tccgatgcaa
+    28381 atgggcgctc cgtgtcatcg cgaatccaat ctattgcagc agattctggg ctcgaatccg
+    28441 tttcggaact cagatccagc accggcatat cgacccgaat tctctcccga attggcaaca
+    28501 tattaccttg atgatcgaat gttacccgca aggaatcatg tcgcgccacg accctgttca
+    28561 gtgcctctat caacagagaa tggcggagcg ggcctttaag ggaaagtact acggtttcat
+    28621 tgcatgcgag ggccgcctga tcgcctagct gcgaaagcac ccataactcc ccctgatcct
+    28681 cggaaacggg gatgagttcc ttaccggagg catgctgccc agttggaata caggcgccag
+    28741 gaaacatttg ggcgtcaata agctccgtca tcgtatcctt gataatccgt attaactttc
+    28801 ggatgtcttc gtcggaatgc tccgtcgaca ggaagcagtt gcgtccttcc cagatataaa
+    28861 cgcccttatc cagcaagcca tagaaaaaca aatccatgtt cacttgatag acgaaccgga
+    28921 aaagggagcc gaagtgaacc attttcatgg gaatattcgc ggattcgaaa aaatcgttca
+    28981 attcgcgcac caagtaggct gtcttatcat tgacgttctc ttgtaattcc gggccggatt
+    29041 ccagcagatg atgcagaacg gcatacgtac aagccatcgt aatgggatgc ttgcagaacg
+    29101 tgcccgcgat taaggttgtt tcggcttgcg ggaaagagcg gtcaccaaaa ttccattgcc
+    29161 ctccgtccac ggcatccaaa aacttcgcac tgccggccac tactccaata tgcatgcctc
+    29221 cgccaaggat tttgccgtac acgcacatat ccggtcgaat ccccgatatg ccctggaacc
+    29281 cagcaagatg aactctgaag ccggtaatca cttcatcaaa tatcagcgcc gtattactgc
+    29341 tccgcgtgat ttcgcgaagc tcttccaaaa acgctatggg cacgacgtca ggacgacggc
+    29401 tttgaacagg ctcgaccagt actgctgcca gctcgccgga catggatcgg ataatctcca
+    29461 gcgatttcgg attattatat tcaagaatca tgacgtcttc cgcaatcccg gcaggaacgc
+    29521 ctggcgccat aggcgaagct ccgttagatc cgggacgatt gaacatgctg gccagtacgc
+    29581 cgtcatacgt gccgtgatac gatcccgcga acatggcgat catatttctg ccagttacgg
+    29641 cgcgcgcaag cctgagggaa gccattaccg cttccgtccc ggtattgcaa aaggtgcatc
+    29701 tgttcatacc ggtaatctgg tgaatgagct cggctacttc tcccgcgatc ccggattgcg
+    29761 gccctagtgc atatccgttt tggagctcgc ccttaatagc atcatcgata aactcgggag
+    29821 cgtgaccgaa aaaatttacc ccgaagccca ttgttaaatc gatatattca tttccgtcca
+    29881 tatcccaaaa acgcgaacct ttcgcgtgat cgacaaccgg caaataatga acttcttttg
+    29941 tggaaaacct gaatcccgat gcaccgcgat aatcagcgaa cacggggcga tgcttggcta
+    30001 tccacgcttt cgattttttt gttttatcgg ccaatcgcgc cacaagctct ctggcatact
+    30061 gttcttgcat gcccgttacg ctttcttctt tctgatcctg ccatctttga aagggaaccc
+    30121 aggctttttc agagattgcc ggcagtgaag atgcggctgg ggattccggt cggatcgccg
+    30181 ttgaacttgg ctgaacagct gatccattca gcgaatgatt gtggatgaaa gataattgat
+    30241 gctgaatgag gcgttccatg gaagccagtt gttcgctcat taagccgagc agctctgatt
+    30301 cgttgggcat cggattggag gccggggacg gcgaatcgcc ggttgtcggg cttggcaatt
+    30361 gttcggtcag cgctggcgac gtttcatgcg gcataaccga ttcgatggcg gtgcatagct
+    30421 tggaaatact cgtaatttcg gtgaaaaaat cgcgcgctga aaaggttact ccgtatatat
+    30481 tttttaccct ttgaatcact tccatcagaa tgagcgagtc ggcgcccatt tccaataaag
+    30541 gcagattctc atcgattctt gcaacgtctt gattcagcag ctcagcaaat attcccttga
+    30601 tctccataac aatagcagtt ccgattttgc tttctggggt tgttttcacc aactcttcct
+    30661 cctttggcga tttcggattc atatgaccgc ctagccagca atttgaataa tcaaatggat
+    30721 aattcggcaa ttgcgcacat tcatgagcgt ccaacgggta gagcgcctca aattggactt
+    30781 gtccgccagc gacatacaga ttgcctacag cttcgagcag ggcatattca tcatcccttc
+    30841 cttttaagag agaaggaatc catttacaaa cgccatcatt gaattcccgc tgtccaatcc
+    30901 gggacagtat ggcatttgca ccgatttcca gaaagatatt gcacccgtca tttaccaatg
+    30961 tatataaagc gtctttgaac cgaacagctt cccgcgtatg cctgatccaa tactcggcgg
+    31021 tgattgaccc gataaattcg ccagttacgt tagagacaag tgggatttgg ggagaattac
+    31081 atttcaatcc ttttatgaga tcgtaatagt cttgcagcat tggctcgact aatcgtgaat
+    31141 gaaatccata gttcacctca acaggtacgg tatggacgcc tgctcgttgc aggtgatctg
+    31201 ttgcttcggc cacatgattc ggcgcgcctg caatgacaaa gttattactg ctattaatgg
+    31261 cggagatttc aacgttcgga tgggcgcgaa gcacgctttc caactcctcc gtatctccca
+    31321 tgactgccgc cattgctcca ggatcgcact tctgcgccat gagctttcct cgctcggcaa
+    31381 ctatagccaa agcatcatca agagaaaata cccctgcaat gcatgccgcc acatattcgc
+    31441 ccacgctgtg tccgacaacc gcagctggtt cgattccaag cgatagccat acttgtgcta
+    31501 aagagtactc gatcgcgaaa agagcgcact gcgtatagtc tgtgcgatgt agaagggctg
+    31561 ctgcagattt attttctata tcaaaaatga catccagtat agagtaatcc aaacgatcct
+    31621 ttactaaatc ggcgcatcga ttcatgttca agcgaaacac atctgagctt tcatacaagc
+    31681 cgcgggccat gtttgcatat tgacttcctt gtcccgtaaa catgaagacg attttcggag
+    31741 aatggacaag gctggctgca ataccgtcga cctcgcgaac ggagaagctc cggactttct
+    31801 cttgtatctc ttttcgtgtg ccgccaacaa atgaagctct gtgcaggaat gctgttcggc
+    31861 gtgtattggc cgttccgcag atagtgttta attgctccga ggatgcatgc tgtaaatagg
+    31921 aatcgtatgt ggaagcgagt ctacccagtc ctttaagagt aggggatgat aatgtcaaca
+    31981 gatgcgctct cgatttcatg gcattgtcag gtcgcttgtc ggcacgggca ggcgcctctt
+    32041 gcacaataat gtgtgcattc gtaccgccaa atccgaacga gctgaccccg gccgctttta
+    32101 caggcttgat ccagctttcc gtttcaacag ggatgcggag gcgggaatga tcgagactaa
+    32161 tgtatcgatt tagcttggtc atgtgtaaat gggcaggaat ttcgccgtgc tgaatcgcca
+    32221 gcaccgtttt gatcagtccg gcaatgccgg cagcagcttc aagatgtccg atattcgttt
+    32281 tgacggaacc gaggtagcag acgtcgtcgc tgtacccggc agacggacaa ccataaatct
+    32341 ctttaattgc ttctgcttcg atgggatcgc ccagaggggt accggtgcca tgagcctcta
+    32401 catagccgat gtccgcaggt ttcatccgcg cctgctcgat tgctttgcat atcacttgtc
+    32461 tttgcgcaat tccgttaggc gcggttaagc cgttgctgcg cccgtcttga ttaacggccg
+    32521 ttcctttaat gacagcgtca atccggtctc cggctgcaat cgcgtccttc aaacgcttta
+    32581 agataacgac cccgcagcct tctccgcgga cataaccatt ggccctgtcg tcgaacgtct
+    32641 tgcatgttcc gtcctctgac aacattttag cttcctgcaa tccttccgtg atgctagcgg
+    32701 aaagcaatag gtttacccct ccggctacag ccgcatcgca ttctccgttc agcaggcttt
+    32761 ggcatgcata atgaatggct actaatgacg acgagcaagc agaatcgata cacatgctcg
+    32821 gaccctggaa atcataaaaa tacgaaatcc gattggcgat tatgctcaac gctccgcccg
+    32881 acacatgata cggctctttc gcattcgttt cgcttggctt tggcagatag agataatcga
+    32941 tggaactggc ccctataaat acgcctgttg caccgccctt gagatgagcc ggattgatgt
+    33001 tggcattttc gaatgctttc catgtcacct ccagcaacag ccgttgttgg ggatccatgc
+    33061 atgccgcctc tcttggggag atggcgaaga attcactgtc gaatagttcg atgccctcta
+    33121 gaaatcctcc gaacatgcga aattcgggat ttatgccgca caacgttttc cttttgtcgc
+    33181 tcatgtcgga aatcgcgctt tttccgccct tcaagagctc ccaatatgcc gcgataccgt
+    33241 ccgccccagg aaatttccct tccatgccga cgatagcgat tgaatcctcg atcgatccgc
+    33301 gatccgcatc tggctcttgg acggaaggct cgcttgcgat cgtgtctaag tattgtgcaa
+    33361 gcttattcgg cgtcggatag tcccagatca aggcagggga cagtgccatg tttaaccgat
+    33421 cggcaacatg atcgatcatt ctgacggctt ctaacgaatc caggccgaat ctgacaaaag
+    33481 attcatgttc gctcaggttg gtcttggcat tgcaatgatg atgcaaataa gccatgatca
+    33541 gctccaggca tgaagatttt cgctctgtcg aagtaggggc agggctcctg tggttgtttc
+    33601 cctccacctg tgaagcggca taattctggg ccaatttgta cctctgcact ttaccgcttg
+    33661 tcgttttcgg catttgccga atcggtatta cccgcgcgat tttccagcct ccacgctgaa
+    33721 ataaatggtc ttccagactt tcggacaacg agtcgaagtg cgtatctttt tttttgctga
+    33781 cgacaaatac gacgatatca tcctcgcctc tatctttgtt gtatataccg caggcggcga
+    33841 ttttccctaa ttccacgccc gcgacttctt ccgctgtccg ttcaatatca tgcggataaa
+    33901 tattctggcc gttcacgata atcatatctt tgtaacgtcc ggtaataacc agccttccat
+    33961 ctacggaaaa gcctaaatct cccgttctga cccattgatc cgccgtgaac atgtcagcag
+    34021 tcgtttccgg gttattgtaa taaccggcag ttacattttt cccttgtatt tgaatatggc
+    34081 cgattacctt atctggtaga atgcgatcat gatcatcgca aattcggatt gcacagttat
+    34141 caactgcatg accaacttca acaaaggtaa gtgtatgttc agaggctttc tccgatatag
+    34201 caatctcttg accaatgttc aacaagctgc gatccaggtg gataggcgca aattcagtgt
+    34261 cgccatctga tatggagacg gcaaccgttg cctcggccag accgtaagcc ggcctcatgc
+    34321 ttgtccgctg caatccgtac ggcgccatct gatccaaaaa ctcattgcac agctctgacg
+    34381 aaatgggttc agcgccattt aaaataattc tcagtctaga taaatcccac tcggcggcaa
+    34441 tctcgggctt gaacattttc agaaagtatt tgtatccgaa attaggggaa gaagtgatgg
+    34501 taatgttgtg gtcattgatt tttttgaacc aaagcgtcgg tcttcgtata aacacggatg
+    34561 taggcataat acattgattt acgcctttga tgagcggggt gatatggaag acgattaggc
+    34621 ccaggtcgtg agttaacggc atccatgaca aaaatgagtc gtcatccctt gtcccgaacc
+    34681 ggttattgat cgctctcgtg ttgatgtata cattttcatg ggtcacaacg actccttttg
+    34741 gattgcccgt cgatccggaa gagaactgaa taaaggcgat cgaacgggac gagccttgat
+    34801 gaatcgttcc gtgagcgggg agggagcccc tcaacgtttc cagatacacg gtcttatcgg
+    34861 ctatcatgtc catgtcacgc aagctttgtc cgttacctgc ggcgtgcgtg cgcaatcttt
+    34921 ccacaacagg cgaagaagcc gctagatagg ggttttggag tgtatcccag attttaaaaa
+    34981 acttgttttt atgttccgca ttgctgccga ccgaaacagg tacggcaatg attccgccga
+    35041 gtatgcaggc ccagaacaaa aaaataaagt gctccgattc gtcgtcgttc aattgaaata
+    35101 caagctcgtc gccggcacgg ataccgtgag cttgcaaggt atgcaaatac ataagggcat
+    35161 tatcaaagat ttgcttgtaa ctgtaaaacc gttcttgccg atctcctgta atgagcgtga
+    35221 ctccatgtac atggttctcg cggacgtctc ttactgcctg aattagcgca gatttggatt
+    35281 cgttcattga atatcctcct ttgtgaaagt aaaagggact tttgcgacga cggaaatctt
+    35341 tctttttcag taaaatgaat gtaaaccatg aaatggttat catcatttac aacccttatt
+    35401 ctagtttatg atacaaaaaa tgtatatcaa tgattatgtc gtaatttgaa tttttatgtc
+    35461 aaaataaaca taaatttttc ttaagcataa tattaatctt gctaattaag catgaaacct
+    35521 cttcccatca gaaaatgata gagtatataa tgtcgtcgac aacaagatga aagaatgaat
+    35581 ttaatcatag agtaaggatg atcggttaat gaaaatatta gttgtagaag atgataaaac
+    35641 gatcgcgact ggactggaat actccctgca gcaggatcaa tttgataccg ctttgtgcca
+    35701 tgatgtcgca tcggctaaga aaatgcttag tgaagacatt gatcaatttg cgttatgcct
+    35761 gtttgatttg tcgctaccag acggaagcgg atatgaactg tgtaaaatgg tgaaggagcg
+    35821 gcaagatatt ccggttatct tcttaactgc aattgacgat gaagtcaatg tcgtcatggg
+    35881 gctggatatg ggagccgatg attatattac gaagcctttt cgagttcgcg agctactgtc
+    35941 acggatcaag tctgtgttgc ggagatacca taaaccatca caggcaaaaa caatcattga
+    36001 catcggaaat gtacgcatca atacgctaga aggcaaagtg tacaaagatc ggactgaaat
+    36061 cctattgacc gcattagaat accggttgtt actgatcttt gccaatcata tcgggcaggt
+    36121 tcttacgaga aatcagcttt tggagcagat ttgggatgtg gcaggcgaat tcgtgaacga
+    36181 taatacgcta accgtgtata tcaagagact gcgggaaaag ctggaggatg agccgcagca
+    36241 accgacgttg attaaaacga tccgcggatt cggctacaag gttggtgatt agatgctccg
+    36301 caatcgagaa atacaactcc tattggcagt catgggcaca atcagcgcag cagcgatcgc
+    36361 taccgccgct tttttatcgc ctgcttcatt agcacttgtt gtcatcctgt cacttctgct
+    36421 tatgggaagc tgcttggtat ttacaagatg gagataccgc gagcttgaga agctttctgt
+    36481 ctatttgcgt gaaatcagca gcggcaatga ttcgctcgac gtacgcgata accaagaagg
+    36541 cgagctcagc attttaaaaa acgacatata caaagtgaca cttatgctat ccgagcagcg
+    36601 atcgctgctg cagcgagaca aaatgcaatt gacggacgcc atttcggata tttcgcatca
+    36661 gctcaaaacg ccgcttacct ctatgacggt aatggcggat ttgttaagca gcgctgatct
+    36721 gccgccagtc aaaagaatgg aattcaccca caatattcgc attcagttgg aacggattga
+    36781 ttggcttgta tcgtcacttt taaagctatc gaaaattgat gccaaaacaa ttctattcaa
+    36841 aaaagagcca atattggtca aacagcttat ccagaaggcg ttagaacctg tcctgattcc
+    36901 gatggatatt aaggaacaga cggttacgat caacggagat gacaacgtct catttattgg
+    36961 tgatttcaat tggacatgtg aagcggtcat taatattttg aaaaatggag tcgagcatac
+    37021 gcaggaaggc ggagcaatcg ccatttcatt tacagaaaat gcgctattca cggaaattat
+    37081 tattgccgat aacggcaagg gcatcccgaa agaagatttg ccgtacattt ttaaacggtt
+    37141 ttatagaggg aagcatgcag gagaggggag tatcggcatc ggtctagcta tggctcatag
+    37201 tattatcgca agccagagcg gagtgatcga tgtgatgagc gacggtaaaa acggtactgc
+    37261 gtttcggatt aaaatttata agcaggtcat ttaaccgaaa gtgactaaat cgtcactttc
+    37321 acagtcactg gatagtcatg ttggacagat aaaatgatat ccatcagcaa cgctatggag
+    37381 gttataacat ggaaatttta cgaatcgacc atctgtctaa acaatatggg aaaggcgaat
+    37441 cggcagtcac agcacttgat gatgtatctt tttccgtgcg aaaaggggaa ttcgtcgcga
+    37501 ttattgggcc ctctgggtcg gggaaatcga cacttctgca tatgctgggg ggtgtggatc
+    37561 ggccgactag cggcaaagtg ttcgttgagg atacagacat gtatgccttg gacgaaacgc
+    37621 agctggccat ctttcggcgg agacaaatcg gcttgattta tcagtttttc aatctcattc
+    37681 ccgtcctgac ggtggaagag aatatgacgc tgccgaatat actccataaa aaaaactaag
+    37741 acaaaaacca ataataaaaa aaaaaaaatt ctctacctgc attgggggta ttcctcctct
+    37801 gttcga
+//

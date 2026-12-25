@@ -1,0 +1,21 @@
+PubMLST rMLST Species Identification
+========================================
+Input assembly: JABFOR01.1-Contigs.fasta
+Run date (UTC): 2026-12-16T09:42:25.060103+00:00
+Input SHA-256: 2dd57b02278e76f94be8766267abf994b6221b4c4bb796e10d476cc576e508b4
+
+Taxonomic predictions
+----------------------------------------
+Prediction 1
+  Rank: SPECIES
+  Taxon: Paenibacillus alvei
+  Support: 100%
+  Taxonomy: Bacillota > Bacilli > Bacillales > Paenibacillaceae > Paenibacillus > Paenibacillus alvei
+
+Output files
+----------------------------------------
+rmlst_response.json  Complete API response
+run_metadata.json   Input checksum and run metadata
+rmlst_summary.txt   Human-readable taxonomic report
+
+API endpoint: https://rest.pubmlst.org/db/pubmlst_rmlst_seqdef_kiosk/schemes/1/sequence

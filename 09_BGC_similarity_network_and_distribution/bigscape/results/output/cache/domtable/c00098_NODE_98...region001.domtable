@@ -1,0 +1,17 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Condensation         PF00668.20   457 c00098_NODE_98...region001_ORF1:gid::pid::loc:2:2870:strand:- -            956  5.9e-130  434.0   1.6   1   1  1.7e-133  7.4e-130  433.7   1.6     3   457   214   646   212   646 0.97 Condensation domain
+AMP-binding          PF00501.28   423 c00098_NODE_98...region001_ORF1:gid::pid::loc:2:2870:strand:- -            956   1.1e-67  228.5   0.0   1   1     2e-69   9.2e-66  222.2   0.0     1   269   666   945   666   954 0.89 AMP-binding enzyme
+PP-binding           PF00550.25    67 c00098_NODE_98...region001_ORF1:gid::pid::loc:2:2870:strand:- -            956   5.9e-17   61.8   0.0   1   1   2.8e-20   1.2e-16   60.7   0.0     2    67   132   196   131   196 0.95 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 c00098_NODE_98...region001_ORF1:gid::pid::loc:2:2870:strand:- -            956   3.3e-12   47.2   0.0   1   1   2.2e-15     1e-11   45.7   0.0     1    76    28   103    28   103 0.91 AMP-binding enzyme C-terminal domain
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/c00098_NODE_98...region001.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/c00098_NODE_98...region001.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/c00098_NODE_98...region001.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:38:30 2020
+# [ok]

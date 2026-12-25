@@ -1,0 +1,16 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Condensation         PF00668.20   457 c00110_NODE_11...region001_ORF1:gid::pid::loc:2:1970:strand:+ -            656  9.1e-132  440.0   0.0   1   1    2e-135  1.2e-131  439.6   0.0     4   457   211   642   209   642 0.98 Condensation domain
+PP-binding           PF00550.25    67 c00110_NODE_11...region001_ORF1:gid::pid::loc:2:1970:strand:+ -            656   4.8e-16   58.9   0.0   1   1   2.5e-19   1.5e-15   57.3   0.0     2    66   128   191   127   192 0.94 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 c00110_NODE_11...region001_ORF1:gid::pid::loc:2:1970:strand:+ -            656   4.4e-10   40.4   0.0   1   1   1.8e-13   1.1e-09   39.2   0.0     1    76    26    99    26    99 0.92 AMP-binding enzyme C-terminal domain
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/c00110_NODE_11...region001.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/c00110_NODE_11...region001.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/c00110_NODE_11...region001.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:33:42 2020
+# [ok]

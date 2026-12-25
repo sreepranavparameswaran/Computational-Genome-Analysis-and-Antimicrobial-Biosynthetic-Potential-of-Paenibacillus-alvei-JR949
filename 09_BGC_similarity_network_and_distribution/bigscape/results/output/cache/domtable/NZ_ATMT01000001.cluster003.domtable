@@ -1,0 +1,18 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Condensation         PF00668.20   457 NZ_ATMT01000001.cluster003_ORF1:gid::pid::loc:0:3852:strand:+ -           1283    5e-177  589.2   0.1   1   2   2.9e-56   1.3e-52  179.0   0.1   256   457     1   194     1   194 0.97 Condensation domain
+Condensation         PF00668.20   457 NZ_ATMT01000001.cluster003_ORF1:gid::pid::loc:0:3852:strand:+ -           1283    5e-177  589.2   0.1   2   2  8.1e-126  3.7e-122  408.3   0.0     2   455   842  1273   841  1275 0.98 Condensation domain
+AMP-binding          PF00501.28   423 NZ_ATMT01000001.cluster003_ORF1:gid::pid::loc:0:3852:strand:+ -           1283  2.1e-104  349.5   0.0   1   1  6.2e-108  2.8e-104  349.1   0.0     1   423   214   652   214   652 0.88 AMP-binding enzyme
+PP-binding           PF00550.25    67 NZ_ATMT01000001.cluster003_ORF1:gid::pid::loc:0:3852:strand:+ -           1283   3.2e-16   59.4   0.0   1   1   2.1e-19   9.2e-16   58.0   0.0     2    67   762   825   761   825 0.95 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 NZ_ATMT01000001.cluster003_ORF1:gid::pid::loc:0:3852:strand:+ -           1283   1.6e-11   45.0   0.0   1   1   1.1e-14   4.8e-11   43.5   0.0     1    76   660   733   660   733 0.91 AMP-binding enzyme C-terminal domain
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/NZ_ATMT01000001.cluster003.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/NZ_ATMT01000001.cluster003.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/NZ_ATMT01000001.cluster003.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:31:59 2020
+# [ok]

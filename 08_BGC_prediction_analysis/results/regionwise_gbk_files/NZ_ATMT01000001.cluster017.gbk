@@ -1,0 +1,137 @@
+LOCUS       NZ_ATMT01000082         3818 bp    DNA     linear   CON 08-APR-2017
+DEFINITION  Paenibacillus alvei TS-15 PAALTS15_77, whole genome shotgun
+            sequence.
+ACCESSION   NZ_ATMT01000082
+VERSION     NZ_ATMT01000082
+KEYWORDS    .
+SOURCE      Paenibacillus alvei TS-15
+  ORGANISM  Paenibacillus alvei TS-15
+            Bacteria; Firmicutes; Bacilli; Bacillales; Paenibacillaceae;
+            Paenibacillus.
+FEATURES             Location/Qualifiers
+     gene            complement(<1..3817)
+                     /locus_tag="PAALTS15_RS24610"
+                     /pseudo=""
+     CDS             complement(<1..3817)
+                     /locus_tag="PAALTS15_RS24610"
+                     /inference="COORDINATES: protein motif:HMM:PF00668.18"
+                     /note="incomplete; too short partial abutting assembly gap;
+                     missing stop; Derived by automated computational analysis
+                     using gene prediction method: Protein Homology."
+                     /note="smCOG:
+                     SMCOG1047:phosphopantetheine-binding_domain-containing_prot
+                     ein (Score: 33.0; E-value: 8.9e-10);"
+                     /pseudo=""
+                     /codon_start=1
+                     /transl_table=11
+                     /product="non-ribosomal peptide synthetase"
+                     /translation="MAGVEYVAPRTELENRLAGIWQSVLGVEKVGVKDNFFDLGGHSLK
+                     ATMLMARMHKELNVNVPLRIIFQAPTLEQLAQAVAGMEQQLYASIEPVEARAYYPLSSA
+                     QKRMYILNQLRGASLGYNMPGVYAVEGPLATERLEQAFRALIARHESLRTSFEMVDGEP
+                     VQRVHDQVPFVVERKRLTQVESRLFKAETSQGAGEPSEAERIADMAKQVESFVRPFDLE
+                     QAPLLRVGLIEVEENHHLLLFDMHHIISDGVSMNVLVQEFARLYEGDSLPELRIQYKDY
+                     AAWQQSLAQSETMQKQEAFWMETFTGDIPVLELPTDYARPAVQSFEGDDITFDVSSEVT
+                     ASLQRIAAETGATMYMVLLAAYTALLSKYTRQEDIVVGTPIAGRPHADLEPLIGMFVGT
+                     LAMRNYPEGERTFTEFVSDVKERALKAFENQDYPFEELVEKLDVRKDLSRNPLFDAMFV
+                     MQNTETTDVRLGDLEFAPYGTEHKAAKFDLTLHAVETDGDGGLIFTLQYRTALFRKETM
+                     ERMANHFICLLQSVADQPEQRLSKLSILPEPERQCLIYGFNDTEAAYPEAKTIHGLFEE
+                     QVEKTPERVAVVFGEERLTYRELNERAEQLARALRQQGVQPDALVGLLTERSLDMIVGI
+                     LGILKAGGAYVPLDPDYPEERIRYMLEDCGAKLLVTQKKLAELAGMFTGTILEDELVDE
+                     LCVVATKVKKKAGAEANLGTVATSSWHGNEERNVRADHLAYVIYTSGTTGKPKGVLIEH
+                     RQVVRLLFTDRSRFDFGDTDVWTLFHSYCFDFSVWEMYGALLYGGRLVIIPKQTAQDPA
+                     AYLQVLKQEQVTIVNQTPTAFYHLADEELRCTDKRLSVRKVIFGGEALEPLQLKRFREK
+                     YPETQLINMYGITETTVHVTYKELTEDDLGLSKSNIGSPIPTLTAYVLDAARQPVPIGI
+                     PGELYVGGAGVARGYLNRSELTTERFVDHPFIAGERVYRTGDLARWLPDGNLEYLGRID
+                     HQVKIRGYRIELGEIETQLLRHEQVKETIVLARKSAAGDPHLCAYVVVTGEHGELDVAE
+                     LRRYLGQHLPSYMIPSFFVALERMPLTSNGKIDRQALPSPEGQAVTGVEYVAPRTEQEA
+                     QLAEVWQRVLGLDRVGAKDNFFDLGGHSLKATTLVAQMHKELSVNVPLRFVFQFPTLEQ
+                     MAQEIAGMEQQLYAAIEPVEARAYYPLSSAQKRMYILNQLEGAALGYNMPGAYTIEGVL
+                     DANRLEQAFCGLIARHESLRTSFAMVDGEPVQRVHEQLPFTIEVERL"
+                     /sec_met="Type: nrps"
+                     /sec_met="Domains detected: Condensation (E-value: 3e-95,
+                     bitscore: 304.8, seeds: 42); AMP-binding (E-value:
+                     3.9e-133, bitscore: 430.0, seeds: 400); PP-binding
+                     (E-value: 1.3e-19, bitscore: 56.8, seeds: 164)"
+                     /sec_met="Kind: biosynthetic"
+     source          1..3818
+                     /organism="Paenibacillus alvei TS-15"
+                     /mol_type="genomic DNA"
+                     /strain="TS-15"
+                     /isolation_source="tomoto soil"
+                     /db_xref="taxon:1117108"
+                     /country="USA:VA"
+     cluster         1..3818
+                     /note="Cluster number: 17"
+                     /note="Detection rule(s) for this cluster type: nrps:
+                     ((Condensation & AMP-binding) or (Condensation & A-OX) or
+                     cluster(Condensation,AMP-binding));"
+                     /cutoff=20000
+                     /extension=20000
+                     /product="nrps"
+                     /contig_edge="True"
+ORIGIN
+        1 ccagacgctc cacttctatc gtaaacggaa gctgctcatg cacgcgctgc accggttccc
+       61 cgtctaccat ggcaaacgat gtccgcagcg attcatgccg ggcaatcaat ccgcagaatg
+      121 cctgttccag ccggttcgca tcgagcactc cttctatcgt gtatgcccct ggcatgttgt
+      181 agcccaatgc tgctccttcc aactggttca ggatgtacat ccgcttttgc gccgaggaca
+      241 gcgggtaata cgctcttgcc tctacgggct cgatcgctgc atacaactgc tgctccatgc
+      301 cggcaatctc ctgcgccatt tgttccagcg ttgggaactg gaagacgaac cgcagcggca
+      361 cattcacgct caattccttg tgcatctgcg ccaccagcgt cgtcgctttc agcgaatggc
+      421 ctcccaagtc gaagaaatta tccttcgccc cgactcgatc gagccccaga acccgctgcc
+      481 atacctccgc caactgtgct tcctgctcgg ttcgcggcgc cacatactct acgcccgtta
+      541 ccgcctgtcc ctccggcgac ggcagcgcct gacggtcgat ctttccgttc gacgtcagcg
+      601 gcatccgttc cagcgccacg aagaatgacg gaatcatata gctcggcaag tgctgcccca
+      661 agtaacggcg cagttccgct acatccaact ctccatgttc tccggtcacg accacatagg
+      721 cacacaaatg cgggtctccg gcggcactct tgcgagccag cacgatcgtt tcctttacct
+      781 gctcgtgcct cagcagctgc gtctcgattt ccccgagttc aatccggtaa ccacggattt
+      841 tcacctggtg atcgatccgg cccaaatatt ccaggttccc gtccggcagc caccgcgcca
+      901 aatccccagt tcggtatacg cgctcgcccg caataaacgg atgatccacg aaccgctcgg
+      961 tggttagctc tgaacggttc agataccctc tcgctacgcc ggctccgcct acatacagct
+     1021 cgcctgggat gccgatcggc accggttgcc gcgccgcatc cagcacatac gccgttaacg
+     1081 tcggaatcgg ggatccaatg ttgctcttgc ttagcccgag atcgtcctcc gtcagttctt
+     1141 tgtacgtgac gtgcaccgtc gtttccgtaa tgccatacat attgattaac tgcgtctccg
+     1201 gatatttctc gcggaaccgc ttcaactgca atggctccag cgcttctcct ccgaagatca
+     1261 ctttcctgac gctgaggcgc ttgtccgtac aacgcaattc ttcgtctgct agatgataga
+     1321 aggcggtcgg cgtctgattc acgatcgtga cctgttcctg cttcaatact tgcaaatagg
+     1381 cggctggatc ctgcgccgtc tgcttcggga tgataactag tctgcctcca tacagcagcg
+     1441 ccccgtacat ctcccatacg gagaagtcga agcagtacga atggaacagc gtccatacat
+     1501 ctgtgtcccc gaagtcaaac cgtgaccgat ccgtaaacag cagccgcacg acctgacggt
+     1561 gctcgatcag cactcctttt ggctttccgg tcgttcctga cgtatatatg acgtacgcta
+     1621 aatggtctgc ccgtacgttc cgctcttcat tgccatgcca tgagcttgta gctactgtgc
+     1681 ccaagttcgc ttctgcccct gctttcttct tcaccttagt tgcaaccacg cacagctcat
+     1741 ctactagctc gtcttcaagt atcgttccag tgaacatgcc ggcgagctcc gccagtttct
+     1801 tctgcgtcac gagcagcttc gctccgcaat cctccagcat gtaccgaatc cgctcctccg
+     1861 gataatccgg gtcgagcggc acatacgcgc ctccggcttt caagatgccg agaatgccta
+     1921 ctatcatatc caaagagcgc tccgtcagca gaccaacgag agcgtccggc tgcacgccct
+     1981 gctgccttag tgcccgcgcc agctgctcgg cccgttcgtt cagctcccgg tacgtcaatc
+     2041 gctcttcccc aaacaccaca gccacccgtt ccggtgtctt ctccacctgc tcttcaaaca
+     2101 gcccgtggat cgtcttcgct tctggataag cggcttcggt atcgttgaat ccgtatatca
+     2161 aacactggcg ctccggctcc ggcaaaatgg agagcttact tagccgctgc tccggctgat
+     2221 ccgcgacact ctgcagcaaa cagataaagt ggttcgccat ccgttccatc gtttctttgc
+     2281 ggaacaacgc cgtgcgatat tgcagcgtaa atatcagtcc gccatcgccg tccgtttcca
+     2341 cagcatgcag cgtcaagtca aacttggccg ccttatgctc cgtgccatac ggcgcaaatt
+     2401 ccagatcgcc gagccgcacg tccgtcgtct ccgtattctg catgacgaac atcgcgtcaa
+     2461 atagcggatt gcggcttaaa tccttgcgta catccagctt ctcgaccagt tcctcgaacg
+     2521 gatagtcttg gttctcgaac gctttcagcg cgcgctcctt cacgtcgctc acgaactccg
+     2581 tgaacgttcg ctctccctct gggtagttcc gcatcgccag cgtaccgacg aacattccga
+     2641 tcaacggctc cagatccgca tgcggccgtc ccgcaatcgg cgtgccgacg acgatatctt
+     2701 cctgtctcgt atacttggac agcagcgccg tatacgccgc cagcagcacc atgtacatcg
+     2761 ttgctccggt ctctgcagca attcgctgca agcttgcagt cacctctgaa ctaacatcaa
+     2821 aggtaatatc gtctccttcg aagctctgca ctgcagggcg cgcataatcc gtcggcagct
+     2881 ccaataccgg gatatcgccc gtaaacgtct ccatccagaa cgcttcctgc ttctgcattg
+     2941 tctcgctttg ggccagcgac tgctgccacg ctgcataatc tttgtattga atccgcagct
+     3001 ccggcaagct atctccttca tacaagcgcg caaattcctg aacaagcacg ttcatcgaaa
+     3061 ccccgtcgga aataatatga tgcatatcga acaggagcag atgatggttc tcttccactt
+     3121 cgatcagtcc tacacgcaat agcggcgctt gctccaaatc aaacggacgc acgaacgact
+     3181 ccacctgctt ggccatatcc gcgatacgtt ccgcctccga cggctccccg gctccctgtg
+     3241 aagtttctgc cttaaacaga cggctttcga cctgcgtcag acgcttcctc tcaaccacga
+     3301 aaggcacctg atcgtgcacg cgctgcaccg gctctccatc caccatctca aacgaggtgc
+     3361 gcagcgattc atggcgcgca atcaatgccc ggaacgcttg ctccagccgc tccgtagcga
+     3421 gtggcccttc taccgcatat acccccggca tattgtaacc gagcgaagca cccctcaatt
+     3481 ggttcaggat atacatccgt ttctgagcag aggagagcgg ataatacgct cttgcttcca
+     3541 ccggctcgat cgacgcatac agctgctgct ccatccccgc aaccgcctgc gccagttgtt
+     3601 ccagcgtcgg cgcctggaag atgatccgca gcggtacgtt tacattcaat tccttatgca
+     3661 tccgagccat cagcatcgtc gctttcagcg agtggcctcc aagatcgaag aagttgtcct
+     3721 tcaccccgac cttttccacg ccgagaacgc tttgccaaat gcccgccaac cggttctcca
+     3781 actccgtacg gggcgccaca tactccacgc cagccatc
+//

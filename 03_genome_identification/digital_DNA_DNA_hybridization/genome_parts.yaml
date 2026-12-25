@@ -1,0 +1,507 @@
+--- 
+About: >
+  This file (in computer-readable YAML format) lists all genome parts
+  used in your GGDC run. Use it to verify that the GGDC results are 
+  based on the correct data. This is not trivial as genome parts might be
+  duplicated or missing from uploaded FASTA files, and wrong GenBank
+  accession might have been chosen.
+---
+- name: targetGenome
+  parts:
+  - name: JABFOR010000001_1
+    base-pairs: 375907
+    percent-GC: 46.115129540019204
+  - name: JABFOR010000002_2
+    base-pairs: 314454
+    percent-GC: 47.26859890476827
+  - name: JABFOR010000003_3
+    base-pairs: 276076
+    percent-GC: 47.56878540691694
+  - name: JABFOR010000004_4
+    base-pairs: 270932
+    percent-GC: 46.07096983744999
+  - name: JABFOR010000005_5
+    base-pairs: 235057
+    percent-GC: 45.129053803970955
+  - name: JABFOR010000006_6
+    base-pairs: 216341
+    percent-GC: 47.52820778308319
+  - name: JABFOR010000007_7
+    base-pairs: 207108
+    percent-GC: 47.84653417540607
+  - name: JABFOR010000008_8
+    base-pairs: 197175
+    percent-GC: 47.9797134525168
+  - name: JABFOR010000009_9
+    base-pairs: 167800
+    percent-GC: 47.207389749702024
+  - name: JABFOR010000010_10
+    base-pairs: 143839
+    percent-GC: 45.51616738158636
+  - name: JABFOR010000011_11
+    base-pairs: 141192
+    percent-GC: 47.93897671256162
+  - name: JABFOR010000012_12
+    base-pairs: 136216
+    percent-GC: 45.85144182768544
+  - name: JABFOR010000013_13
+    base-pairs: 126242
+    percent-GC: 43.52988704234724
+  - name: JABFOR010000014_14
+    base-pairs: 123440
+    percent-GC: 47.56237848347375
+  - name: JABFOR010000015_15
+    base-pairs: 119807
+    percent-GC: 46.93214920664068
+  - name: JABFOR010000016_16
+    base-pairs: 118386
+    percent-GC: 46.94558478198436
+  - name: JABFOR010000017_17
+    base-pairs: 112967
+    percent-GC: 44.88301893473315
+  - name: JABFOR010000018_18
+    base-pairs: 102867
+    percent-GC: 45.98462091827311
+  - name: JABFOR010000019_19
+    base-pairs: 92693
+    percent-GC: 45.251529241690314
+  - name: JABFOR010000020_20
+    base-pairs: 92508
+    percent-GC: 46.036018506507546
+  - name: JABFOR010000021_21
+    base-pairs: 92319
+    percent-GC: 46.47688991431883
+  - name: JABFOR010000022_22
+    base-pairs: 89609
+    percent-GC: 45.36151502639244
+  - name: JABFOR010000023_23
+    base-pairs: 89566
+    percent-GC: 45.1722751937119
+  - name: JABFOR010000024_24
+    base-pairs: 87580
+    percent-GC: 45.301438684631194
+  - name: JABFOR010000025_25
+    base-pairs: 87213
+    percent-GC: 45.62737206609106
+  - name: JABFOR010000026_26
+    base-pairs: 85286
+    percent-GC: 46.94674389700537
+  - name: JABFOR010000027_27
+    base-pairs: 84704
+    percent-GC: 45.73337740838685
+  - name: JABFOR010000028_28
+    base-pairs: 71058
+    percent-GC: 47.174139435390806
+  - name: JABFOR010000029_29
+    base-pairs: 65247
+    percent-GC: 42.89239352000858
+  - name: JABFOR010000030_30
+    base-pairs: 65054
+    percent-GC: 46.97020936452793
+  - name: JABFOR010000031_31
+    base-pairs: 62541
+    percent-GC: 47.44567563678227
+  - name: JABFOR010000032_32
+    base-pairs: 59725
+    percent-GC: 44.44202595228129
+  - name: JABFOR010000033_33
+    base-pairs: 59131
+    percent-GC: 47.47932556527033
+  - name: JABFOR010000034_34
+    base-pairs: 58727
+    percent-GC: 43.887819912476374
+  - name: JABFOR010000035_35
+    base-pairs: 56076
+    percent-GC: 44.311291818246666
+  - name: JABFOR010000036_36
+    base-pairs: 53525
+    percent-GC: 46.340962167211586
+  - name: JABFOR010000037_37
+    base-pairs: 50344
+    percent-GC: 43.051803591291915
+  - name: JABFOR010000038_38
+    base-pairs: 48621
+    percent-GC: 46.1282162028753
+  - name: JABFOR010000039_39
+    base-pairs: 47719
+    percent-GC: 45.76793310840546
+  - name: JABFOR010000040_40
+    base-pairs: 47032
+    percent-GC: 45.719935363157
+  - name: JABFOR010000041_41
+    base-pairs: 46156
+    percent-GC: 46.139180171591995
+  - name: JABFOR010000042_42
+    base-pairs: 42453
+    percent-GC: 42.6188961910819
+  - name: JABFOR010000043_43
+    base-pairs: 41573
+    percent-GC: 40.401221946936715
+  - name: JABFOR010000044_44
+    base-pairs: 41521
+    percent-GC: 46.32595554056983
+  - name: JABFOR010000045_45
+    base-pairs: 41170
+    percent-GC: 45.3558416322565
+  - name: JABFOR010000046_46
+    base-pairs: 39982
+    percent-GC: 46.77855034765645
+  - name: JABFOR010000047_47
+    base-pairs: 39916
+    percent-GC: 49.00791662491232
+  - name: JABFOR010000048_48
+    base-pairs: 39280
+    percent-GC: 44.19806517311609
+  - name: JABFOR010000049_49
+    base-pairs: 38577
+    percent-GC: 40.954454726909816
+  - name: JABFOR010000050_50
+    base-pairs: 37055
+    percent-GC: 45.456753474564835
+  - name: JABFOR010000051_51
+    base-pairs: 36276
+    percent-GC: 48.56930201786305
+  - name: JABFOR010000052_52
+    base-pairs: 35429
+    percent-GC: 45.75912388156595
+  - name: JABFOR010000053_53
+    base-pairs: 34962
+    percent-GC: 51.035409873577024
+  - name: JABFOR010000054_54
+    base-pairs: 34639
+    percent-GC: 46.814284477034555
+  - name: JABFOR010000055_55
+    base-pairs: 31800
+    percent-GC: 42.70125786163522
+  - name: JABFOR010000056_56
+    base-pairs: 31158
+    percent-GC: 46.556261634251236
+  - name: JABFOR010000057_57
+    base-pairs: 30596
+    percent-GC: 46.13348150084978
+  - name: JABFOR010000058_58
+    base-pairs: 29798
+    percent-GC: 45.39566413853279
+  - name: JABFOR010000059_59
+    base-pairs: 29653
+    percent-GC: 44.32266549758878
+  - name: JABFOR010000060_60
+    base-pairs: 27417
+    percent-GC: 49.224933435459754
+  - name: JABFOR010000061_61
+    base-pairs: 27344
+    percent-GC: 49.70377413692218
+  - name: JABFOR010000062_62
+    base-pairs: 25645
+    percent-GC: 46.85903684928836
+  - name: JABFOR010000063_63
+    base-pairs: 25150
+    percent-GC: 36.640159045725646
+  - name: JABFOR010000064_64
+    base-pairs: 24463
+    percent-GC: 47.59432612516862
+  - name: JABFOR010000065_65
+    base-pairs: 24257
+    percent-GC: 42.20225089664839
+  - name: JABFOR010000066_66
+    base-pairs: 23694
+    percent-GC: 44.445851270363804
+  - name: JABFOR010000067_67
+    base-pairs: 18986
+    percent-GC: 47.29800905930686
+  - name: JABFOR010000068_68
+    base-pairs: 18461
+    percent-GC: 44.70505389740534
+  - name: JABFOR010000069_69
+    base-pairs: 16692
+    percent-GC: 41.403067337646775
+  - name: JABFOR010000070_70
+    base-pairs: 14746
+    percent-GC: 48.853926488539265
+  - name: JABFOR010000071_71
+    base-pairs: 13960
+    percent-GC: 45.18624641833811
+  - name: JABFOR010000072_72
+    base-pairs: 13549
+    percent-GC: 47.22857775481585
+  - name: JABFOR010000073_73
+    base-pairs: 13054
+    percent-GC: 42.70721617894898
+  - name: JABFOR010000074_74
+    base-pairs: 11918
+    percent-GC: 42.68333613022319
+  - name: JABFOR010000075_75
+    base-pairs: 11813
+    percent-GC: 50.92694489122154
+  - name: JABFOR010000076_76
+    base-pairs: 10073
+    percent-GC: 40.76243423012012
+  - name: JABFOR010000077_77
+    base-pairs: 10065
+    percent-GC: 54.53551912568306
+  - name: JABFOR010000078_78
+    base-pairs: 9956
+    percent-GC: 44.777018883085574
+  - name: JABFOR010000079_79
+    base-pairs: 9826
+    percent-GC: 45.450844697740685
+  - name: JABFOR010000080_80
+    base-pairs: 8194
+    percent-GC: 40.27337075909202
+  - name: JABFOR010000081_81
+    base-pairs: 7987
+    percent-GC: 38.63778640290472
+  - name: JABFOR010000082_82
+    base-pairs: 7246
+    percent-GC: 48.21970742478609
+  - name: JABFOR010000083_83
+    base-pairs: 6958
+    percent-GC: 56.625467088243745
+  - name: JABFOR010000084_84
+    base-pairs: 6561
+    percent-GC: 40.87791495198903
+  - name: JABFOR010000085_85
+    base-pairs: 6474
+    percent-GC: 38.50787766450417
+  - name: JABFOR010000086_86
+    base-pairs: 6386
+    percent-GC: 50.26620732853116
+  - name: JABFOR010000087_87
+    base-pairs: 6272
+    percent-GC: 38.04209183673469
+  - name: JABFOR010000088_88
+    base-pairs: 5375
+    percent-GC: 58.325581395348834
+  - name: JABFOR010000089_89
+    base-pairs: 5233
+    percent-GC: 36.78578253391936
+  - name: JABFOR010000090_90
+    base-pairs: 4983
+    percent-GC: 57.05398354404977
+  - name: JABFOR010000091_91
+    base-pairs: 4722
+    percent-GC: 37.335874629394326
+  - name: JABFOR010000092_92
+    base-pairs: 4568
+    percent-GC: 46.05954465849387
+  - name: JABFOR010000093_93
+    base-pairs: 3845
+    percent-GC: 40.83224967490247
+  - name: JABFOR010000094_94
+    base-pairs: 3265
+    percent-GC: 55.865237366003065
+  - name: JABFOR010000095_95
+    base-pairs: 3027
+    percent-GC: 49.45490584737364
+  - name: JABFOR010000096_96
+    base-pairs: 3011
+    percent-GC: 52.806376619063435
+  - name: JABFOR010000097_97
+    base-pairs: 2961
+    percent-GC: 47.07868963188112
+  - name: JABFOR010000098_98
+    base-pairs: 2871
+    percent-GC: 58.51619644723093
+  - name: JABFOR010000099_99
+    base-pairs: 2586
+    percent-GC: 47.48646558391338
+  - name: JABFOR010000100_100
+    base-pairs: 2489
+    percent-GC: 45.27922860586581
+  - name: JABFOR010000101_101
+    base-pairs: 2463
+    percent-GC: 36.297198538367844
+  - name: JABFOR010000102_102
+    base-pairs: 2431
+    percent-GC: 37.55656108597285
+  - name: JABFOR010000103_103
+    base-pairs: 2348
+    percent-GC: 36.499148211243615
+  - name: JABFOR010000104_104
+    base-pairs: 2319
+    percent-GC: 40.70720137990513
+  - name: JABFOR010000105_105
+    base-pairs: 2248
+    percent-GC: 42.48220640569395
+  - name: JABFOR010000106_106
+    base-pairs: 2131
+    percent-GC: 46.26935710933834
+  - name: JABFOR010000107_107
+    base-pairs: 2115
+    percent-GC: 48.794326241134755
+  - name: JABFOR010000108_108
+    base-pairs: 2059
+    percent-GC: 40.74793589120932
+  - name: JABFOR010000109_109
+    base-pairs: 1971
+    percent-GC: 55.45408422120751
+  - name: JABFOR010000110_110
+    base-pairs: 1833
+    percent-GC: 56.41025641025641
+  - name: JABFOR010000111_111
+    base-pairs: 1790
+    percent-GC: 44.80446927374302
+  - name: JABFOR010000112_112
+    base-pairs: 1757
+    percent-GC: 44.906089926010246
+  - name: JABFOR010000113_113
+    base-pairs: 1687
+    percent-GC: 55.30527563722585
+  - name: JABFOR010000114_114
+    base-pairs: 1666
+    percent-GC: 53.301320528211285
+  - name: JABFOR010000115_115
+    base-pairs: 1618
+    percent-GC: 47.03337453646477
+  - name: JABFOR010000116_116
+    base-pairs: 1557
+    percent-GC: 43.35260115606936
+  - name: JABFOR010000117_117
+    base-pairs: 1311
+    percent-GC: 46.14797864225782
+  - name: JABFOR010000118_118
+    base-pairs: 1282
+    percent-GC: 48.049921996879874
+  - name: JABFOR010000119_119
+    base-pairs: 1249
+    percent-GC: 52.92233787029624
+  - name: JABFOR010000120_120
+    base-pairs: 1216
+    percent-GC: 48.108552631578945
+  - name: JABFOR010000121_121
+    base-pairs: 1212
+    percent-GC: 40.34653465346535
+  - name: JABFOR010000122_122
+    base-pairs: 1171
+    percent-GC: 38.087105038428696
+  - name: JABFOR010000123_123
+    base-pairs: 1116
+    percent-GC: 58.15412186379928
+  - name: JABFOR010000124_124
+    base-pairs: 968
+    percent-GC: 46.38429752066116
+  - name: JABFOR010000125_125
+    base-pairs: 916
+    percent-GC: 58.07860262008734
+  - name: JABFOR010000126_126
+    base-pairs: 851
+    percent-GC: 56.169212690951824
+  - name: JABFOR010000127_127
+    base-pairs: 847
+    percent-GC: 60.920897284533645
+  - name: JABFOR010000128_128
+    base-pairs: 841
+    percent-GC: 59.80975029726516
+  - name: JABFOR010000129_129
+    base-pairs: 839
+    percent-GC: 58.76042908224076
+  - name: JABFOR010000130_130
+    base-pairs: 776
+    percent-GC: 50.77319587628866
+  - name: JABFOR010000131_131
+    base-pairs: 759
+    percent-GC: 42.16073781291173
+  - name: JABFOR010000132_132
+    base-pairs: 704
+    percent-GC: 45.3125
+  - name: JABFOR010000133_133
+    base-pairs: 656
+    percent-GC: 38.8719512195122
+  - name: JABFOR010000134_134
+    base-pairs: 631
+    percent-GC: 38.82725832012678
+  - name: JABFOR010000135_135
+    base-pairs: 613
+    percent-GC: 51.060358890701465
+  - name: JABFOR010000136_136
+    base-pairs: 607
+    percent-GC: 45.46952224052718
+  - name: JABFOR010000137_137
+    base-pairs: 571
+    percent-GC: 53.239929947460595
+  - name: JABFOR010000138_138
+    base-pairs: 548
+    percent-GC: 36.496350364963504
+  - name: JABFOR010000139_139
+    base-pairs: 545
+    percent-GC: 50.45871559633027
+  - name: JABFOR010000140_140
+    base-pairs: 529
+    percent-GC: 48.20415879017013
+  - name: JABFOR010000141_141
+    base-pairs: 514
+    percent-GC: 54.280155642023345
+  - name: JABFOR010000142_142
+    base-pairs: 508
+    percent-GC: 54.724409448818896
+  total:
+    base-pairs: 6143934
+    percent-GC: 46.184708364380214
+- name: refGenbank0
+  parts:
+  - name: NZ_AMBZ01000001_1
+    base-pairs: 1431183
+    percent-GC: 46.82028783181466
+  - name: NZ_AMBZ01000002_2
+    base-pairs: 881196
+    percent-GC: 46.64580865096982
+  - name: NZ_AMBZ01000003_3
+    base-pairs: 715171
+    percent-GC: 46.137497185987684
+  - name: NZ_AMBZ01000004_4
+    base-pairs: 680734
+    percent-GC: 47.35197595536582
+  - name: NZ_AMBZ01000005_5
+    base-pairs: 486517
+    percent-GC: 45.48926347897401
+  - name: NZ_AMBZ01000006_6
+    base-pairs: 475344
+    percent-GC: 45.20052845938941
+  - name: NZ_AMBZ01000007_7
+    base-pairs: 390833
+    percent-GC: 45.74229914055364
+  - name: NZ_AMBZ01000008_8
+    base-pairs: 368968
+    percent-GC: 45.56736627566618
+  - name: NZ_AMBZ01000009_9
+    base-pairs: 308130
+    percent-GC: 45.08032324019083
+  - name: NZ_AMBZ01000010_10
+    base-pairs: 211742
+    percent-GC: 47.3316583389219
+  - name: NZ_AMBZ01000011_11
+    base-pairs: 139836
+    percent-GC: 44.79104093366515
+  - name: NZ_AMBZ01000012_12
+    base-pairs: 129668
+    percent-GC: 44.487460283184745
+  - name: NZ_AMBZ01000013_13
+    base-pairs: 114617
+    percent-GC: 46.087404137257124
+  - name: NZ_AMBZ01000014_14
+    base-pairs: 77061
+    percent-GC: 42.7427622273264
+  - name: NZ_AMBZ01000015_15
+    base-pairs: 54808
+    percent-GC: 44.146839877390164
+  - name: NZ_AMBZ01000016_16
+    base-pairs: 52355
+    percent-GC: 47.04994747397574
+  - name: NZ_AMBZ01000017_17
+    base-pairs: 8189
+    percent-GC: 44.07131517889852
+  - name: NZ_AMBZ01000018_18
+    base-pairs: 9193
+    percent-GC: 46.04590449254868
+  - name: NZ_AMBZ01000019_19
+    base-pairs: 6177
+    percent-GC: 44.66569532135341
+  - name: NZ_AMBZ01000020_20
+    base-pairs: 6368
+    percent-GC: 38.72487437185929
+  - name: NZ_AMBZ01000021_21
+    base-pairs: 5630
+    percent-GC: 43.801065719360565
+  total:
+    base-pairs: 6553720
+    percent-GC: 46.17339465219753

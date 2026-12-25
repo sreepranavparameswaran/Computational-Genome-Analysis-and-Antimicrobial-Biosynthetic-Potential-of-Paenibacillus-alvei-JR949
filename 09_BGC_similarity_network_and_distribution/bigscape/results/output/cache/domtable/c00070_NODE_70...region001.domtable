@@ -1,0 +1,29 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Condensation         PF00668.20   457 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951    2e-253  841.0   6.2   1   3    3e-109  1.3e-105  353.7   3.2    10   456     1   434     1   435 0.97 Condensation domain
+Condensation         PF00668.20   457 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951    2e-253  841.0   6.2   2   3  4.6e-101   2.1e-97  326.7   0.0     2   438  1027  1458  1026  1465 0.95 Condensation domain
+Condensation         PF00668.20   457 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951    2e-253  841.0   6.2   3   3   2.7e-50   1.2e-46  159.4   0.7     6   435  1496  1917  1492  1928 0.85 Condensation domain
+AMP-binding          PF00501.28   423 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951   1.4e-90  303.9   0.0   1   1     5e-94   2.3e-90  303.2   0.0     1   422   455   840   455   841 0.90 AMP-binding enzyme
+AMP-binding_C        PF13193.6     76 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951   1.8e-11   44.9   0.8   1   1   8.4e-15   3.8e-11   43.8   0.8     1    76   849   922   849   922 0.92 AMP-binding enzyme C-terminal domain
+PP-binding           PF00550.25    67 c00070_NODE_70...region001_ORF1:gid::pid::loc:1:5854:strand:- -           1951   3.8e-09   36.8   0.0   1   1   2.5e-12   1.1e-08   35.3   0.0     6    64   955  1010   951  1010 0.94 Phosphopantetheine attachment site
+Condensation         PF00668.20   457 c00070_NODE_70...region001_ORF3:gid::pid::loc:5938:9214:strand:- -           1091   7.6e-99  331.4   0.0   1   1  2.3e-102   1.1e-98  331.0   0.0     1   453     8   450     8   453 0.96 Condensation domain
+AMP-binding          PF00501.28   423 c00070_NODE_70...region001_ORF3:gid::pid::loc:5938:9214:strand:- -           1091   2.4e-94  316.3   0.0   1   1   7.4e-98   3.3e-94  315.9   0.0     1   423   475   880   475   880 0.88 AMP-binding enzyme
+PP-binding           PF00550.25    67 c00070_NODE_70...region001_ORF3:gid::pid::loc:5938:9214:strand:- -           1091   2.6e-12   46.9   0.0   1   1   1.3e-15     6e-12   45.7   0.0     2    63   990  1048   989  1052 0.92 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 c00070_NODE_70...region001_ORF3:gid::pid::loc:5938:9214:strand:- -           1091   3.6e-06   27.9   0.0   1   1   2.2e-09   9.7e-06   26.5   0.0     1    76   888   961   888   961 0.87 AMP-binding enzyme C-terminal domain
+AMP-binding          PF00501.28   423 c00070_NODE_70...region001_ORF4:gid::pid::loc:9247:12460:strand:- -           1070     1e-96  324.2   0.0   1   1  3.1e-100   1.4e-96  323.7   0.0     1   423    25   414    25   414 0.88 AMP-binding enzyme
+Condensation         PF00668.20   457 c00070_NODE_70...region001_ORF4:gid::pid::loc:9247:12460:strand:- -           1070   3.5e-92  309.5   0.2   1   1   1.2e-95   5.3e-92  308.9   0.2     3   452   599  1050   597  1054 0.90 Condensation domain
+AMP-binding_C        PF13193.6     76 c00070_NODE_70...region001_ORF4:gid::pid::loc:9247:12460:strand:- -           1070   3.8e-11   43.8   0.0   1   1   1.7e-14   7.8e-11   42.8   0.0     1    76   422   495   422   495 0.91 AMP-binding enzyme C-terminal domain
+PP-binding           PF00550.25    67 c00070_NODE_70...region001_ORF4:gid::pid::loc:9247:12460:strand:- -           1070   1.6e-09   38.0   0.0   1   1   8.3e-13   3.7e-09   36.8   0.0     3    64   524   582   522   585 0.93 Phosphopantetheine attachment site
+Nitroreductase       PF00881.24   170 c00070_NODE_70...region001_ORF5:gid::pid::loc:12492:13512:strand:- -            339   8.7e-11   42.2   0.0   1   1   6.3e-15   1.1e-10   41.8   0.0     1   169   155   334   155   335 0.94 Nitroreductase family
+Hexapep              PF00132.24    36 c00070_NODE_70...region001_ORF6:gid::pid::loc:13540:13972:strand:- -            143   3.3e-10   39.3   8.3   1   1   2.5e-11   4.5e-07   29.3   1.9     1    35    61    95    61    96 0.95 Bacterial transferase hexapeptide (six repeats)
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/c00070_NODE_70...region001.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/c00070_NODE_70...region001.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/c00070_NODE_70...region001.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:44:02 2020
+# [ok]

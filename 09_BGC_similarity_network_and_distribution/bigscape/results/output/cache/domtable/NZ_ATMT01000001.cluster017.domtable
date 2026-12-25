@@ -1,0 +1,19 @@
+#                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                                                    accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----                                          -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Condensation         PF00668.20   457 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272  1.7e-160  534.7   0.0   1   2  1.2e-141  5.2e-138  460.5   0.0     4   456    98   553    95   554 0.94 Condensation domain
+Condensation         PF00668.20   457 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272  1.7e-160  534.7   0.0   2   2     8e-24   3.6e-20   72.1   0.0     4    86  1190  1271  1187  1272 0.96 Condensation domain
+AMP-binding          PF00501.28   423 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272  7.8e-114  380.5   0.0   1   1  2.4e-117  1.1e-113  380.1   0.0     1   423   574   995   574   995 0.86 AMP-binding enzyme
+PP-binding           PF00550.25    67 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272   2.6e-33  114.2   0.0   1   2   1.3e-18   5.6e-15   55.4   0.0     2    67    16    79    15    79 0.95 Phosphopantetheine attachment site
+PP-binding           PF00550.25    67 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272   2.6e-33  114.2   0.0   2   2     8e-19   3.6e-15   56.1   0.0     2    67  1108  1171  1107  1171 0.95 Phosphopantetheine attachment site
+AMP-binding_C        PF13193.6     76 NZ_ATMT01000001.cluster017_ORF1:gid::pid::loc:0:3817:strand:- -           1272   1.6e-11   45.0   0.1   1   1   1.3e-14   5.7e-11   43.2   0.0     1    76  1003  1079  1003  1079 0.90 AMP-binding enzyme C-terminal domain
+#
+# Program:         hmmscan
+# Version:         3.2.1 (June 2018)
+# Pipeline mode:   SCAN
+# Query file:      /home/output/example_output/cache/fasta/NZ_ATMT01000001.cluster017.fasta
+# Target file:     /usr/src/BiG-SCAPE/Pfam-A.hmm
+# Option settings: hmmscan --domtblout /home/output/example_output/cache/domtable/NZ_ATMT01000001.cluster017.domtable --cut_tc --cpu 0 /usr/src/BiG-SCAPE/Pfam-A.hmm /home/output/example_output/cache/fasta/NZ_ATMT01000001.cluster017.fasta 
+# Current dir:     /home
+# Date:            Tue Feb  4 17:54:12 2020
+# [ok]
